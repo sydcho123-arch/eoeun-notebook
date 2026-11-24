@@ -1,0 +1,8 @@
+exec(open('mk12.py').read().split("# ---------- 중1 B반 11/12")[0])
+add('m2_toing','중2','2026-11-17','to부정사','To+v / v-ing - O 자리','4블록 1회차',[
+ sc('① To+ⓥ만 가능',['want, wish, hope, plan, decide, ask,','promise, need, expect, agree, order, force …','!ⓞ 자리에 to+v만 써요'],ex=[E('Syd^S_S planned^V_V to+fly^O to+the+sky.','Syd는 하늘로 날아가기로 계획했다. (flying ✗)',size=34),E('I^S_S promised^V_V to+meet^O her.','나는 그녀를 만나기로 약속했다. (meeting ✗)',size=34)]),
+ sc('② ⓥ-ing만 가능',['put off, postpone, mind, enjoy, finish,','avoid, give up, deny, keep, stop, suggest, quit …','!ⓞ 자리에 v-ing만 써요'],ex=[E('She^S_S gave+up^V_V finding^O a+key.','그녀는 열쇠를 찾는 것을 포기했다. (to find ✗)',size=34),E('They^S_S kept^V_V driving^O a+taxi.','그들은 계속 택시를 운전했다. (to drive ✗)',size=34)]),
+ sc('③ 둘 다 가능 ( = )',['like, love, hate, start, continue, begin','!to+v / v-ing 모두 OK, 뜻이 같아요'],ex=[E('Syd^S_S hated^V_V eating+/+to+eat^O pizza.','Syd는 피자 먹는 것을 싫어했다.',size=32),E('He^S_S continued^V_V studying+/+to+study^O history.','그는 역사를 계속 공부했다.',size=32)]),
+ sc('④ 둘 다 가능, 뜻이 달라요 ( ≠ )',['remember, try, forget, regret','!서로 변경 불가 !','to+v와 v-ing의 뜻이 달라져요'],ex=[E('Jack^S_S tried^V_V to+kill+/+killing^O a+woman.','to kill : 죽이려고 애썼다 / killing : 죽여 보았다',size=30),E('She^S_S regretted^V_V to+write+/+writing^O a+letter.','to write : 쓰게 되어 유감이었다 / writing : 쓴 것을 후회했다',size=28)]),
+ Q('She enjoyed ____ pizza.','(그녀는 피자 먹는 것을 즐겼다.)',['to eat','eating','eat'],1,'enjoy → v-ing만 가능'),
+ sc('핵심 정리',['to+v만: want, plan, decide, promise …','v-ing만: enjoy, finish, avoid, give up …','like·love·hate·start·begin·continue → 둘 다 OK','!remember·try·forget·regret → 뜻이 달라 변경 불가'],hold=2)],12)

@@ -1,0 +1,270 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../fonts/node_modules/@fontsource/gaegu/400.css">
+<link rel="stylesheet" href="../fonts/node_modules/@fontsource/gaegu/700.css">
+<link rel="stylesheet" href="../fonts/node_modules/@fontsource/noto-sans-kr/500.css">
+<link rel="stylesheet" href="../fonts/node_modules/@fontsource/noto-sans-kr/700.css">
+<style>
+  /* ===== 필기장 공통 규칙 (모의고사 지문분석 규칙 이식) =====
+     S=빨강 / V=파랑 (메인절만 밑줄, 종속절은 밑줄 없음)
+     선행사 명사=초록, 그것을 꾸미는 구/절 전체=[ ]  (중첩 시 바깥 { })
+     문법 태그=약어만, 단어 바로 아래 / 직독직해=파랑, 조각 바로 아래 */
+  :root{
+    --paper:#FFFDF6; --line-soft:#E8E0C6; --margin:#E39B9B;
+    --ink:#2E2A22; --ink-soft:#6B6250; --ink-faint:#9A8F76;
+    --accent:#8A6D3B; --accent-strong:#5C4726;
+    --subj:#C23B3B; --verb:#2A5FA5; --antc:#3F8F5F;
+    --tag-bg:#EFE6D2; --tag-ink:#5E5440;
+    --box:#F3EAD4; --border:#E1D3B0;
+  }
+  *{ box-sizing:border-box; }
+  html,body{ margin:0; padding:0; }
+  body{ background:#E8E2CF; font-family:"Noto Sans KR","Noto Sans CJK KR",sans-serif; color:var(--ink); }
+
+  .sheet{
+    width:210mm; height:297mm; margin:0 auto; position:relative; overflow:hidden;
+    background-color:var(--paper);
+    background-image:repeating-linear-gradient(var(--paper) 0px, var(--paper) 35px, var(--line-soft) 36px, var(--line-soft) 37px);
+    background-position:0 86px;
+    padding:15mm 15mm 16mm 26mm;
+  }
+  .sheet::before{ content:""; position:absolute; left:20mm; top:0; bottom:0; width:1.6px; background:var(--margin); opacity:.75; }
+  .sheet::after{ content:""; position:absolute; left:0; right:0; top:0; height:4mm; background:var(--paper); }
+  .page-tag{ position:absolute; top:9mm; right:15mm; font-family:"Gaegu"; font-weight:700; font-size:16px; color:var(--ink-soft); z-index:3; }
+
+  h1.main-title{
+    font-family:"Gaegu"; font-weight:700; font-size:50px; color:var(--accent-strong);
+    margin:0; letter-spacing:1px; display:inline-block;
+    border-bottom:4px solid var(--accent); padding-bottom:2px;
+  }
+  p.subtitle{ font-family:"Gaegu"; font-weight:700; font-size:22px; color:var(--ink-soft); margin:10px 0 6px; }
+
+  .legend{ display:flex; flex-wrap:wrap; gap:4px 14px; font-size:14px; font-weight:700; color:var(--ink-soft); margin:0 0 14px; }
+  .legend i{ display:inline-block; width:11px; height:11px; border-radius:50%; margin-right:5px; vertical-align:-1px; }
+
+  /* S / V / 선행사 / 괄호 */
+  .msubj{ color:var(--subj); font-weight:700; text-decoration:underline; text-decoration-thickness:2.5px; text-underline-offset:6px; }
+  .mverb{ color:var(--verb); font-weight:700; text-decoration:underline; text-decoration-thickness:2.5px; text-underline-offset:6px; }
+  .antc{ color:var(--antc); font-weight:700; }
+  .bracket{ color:var(--accent-strong); font-weight:700; }
+  b.s{ color:var(--subj); } b.v{ color:var(--verb); }
+
+  /* 단어 바로 아래 태그 (약어만) */
+  .wstack{ position:relative; display:inline-block; margin:0 1px; line-height:1.3; }
+  .wstack .tag{
+    position:absolute; left:50%; transform:translateX(-50%); top:100%; margin-top:3px;
+    font-size:14px; font-weight:700; line-height:1.15; border-radius:5px; padding:1px 6px;
+    white-space:nowrap; background:var(--tag-bg); color:var(--tag-ink);
+    box-shadow:0 1px 2px rgba(46,42,34,.15);
+  }
+  /* 공식 안의 약어 */
+  .sg{ font-size:.8em; font-weight:700; color:var(--ink-soft); }
+  .ab{ font-size:.78em; font-weight:700; background:var(--tag-bg); color:var(--tag-ink); border-radius:5px; padding:1px 6px; margin:0 2px; white-space:nowrap; }
+
+  /* 조각(duo): 영어 + 바로 아래 직독직해 */
+  .flow{ margin:0; font-size:0; }
+  .duo{ display:inline-block; vertical-align:top; margin:0 12px 2px 0; }
+  .duo .en{ display:block; font-size:25px; font-weight:500; line-height:1.35; padding-bottom:21px; white-space:nowrap; }
+  .duo .kr{ display:block; margin-top:0; font-size:17px; font-weight:700; line-height:1.3; color:var(--verb); white-space:nowrap; }
+  .duo .kr .slash{ color:var(--ink-faint); margin:0 3px; }
+  .natural{ font-size:18px; font-weight:700; color:var(--ink-soft); margin:0; line-height:1.3; }
+  .natural::before{ content:"⇒ "; color:var(--accent); }
+
+  /* 1페이지 */
+  .sec{ margin-bottom:10px; }
+  .sec-title{ font-family:"Gaegu"; font-weight:700; font-size:27px; color:var(--ink); margin-bottom:0; }
+  .sec-title .num{ display:inline-flex; width:30px; height:30px; border-radius:50%; align-items:center; justify-content:center;
+    background:var(--accent); color:#fff; font-size:18px; margin-right:9px; vertical-align:2px; }
+  .formula{ font-size:24px; font-weight:500; margin:0 0 2px 38px; }
+  .note{ font-size:17px; font-weight:500; color:var(--ink-soft); margin:2px 0 8px 38px; line-height:1.45; }
+  .ex{ margin-left:38px; position:relative; margin-bottom:2px; }
+  .ex-mark{ font-family:"Gaegu"; font-weight:700; font-size:21px; color:var(--ink-soft); position:absolute; left:-36px; top:4px; }
+
+  /* 2페이지 */
+  .formula-block{ background:rgba(138,109,59,.08); border:2px dashed var(--accent); border-radius:14px; padding:10px 22px 12px; margin:0 0 16px; }
+  .formula-main{ font-size:28px; font-weight:700; }
+  .formula-sub{ font-size:24px; font-weight:500; margin-top:4px; }
+  .formula-note{ font-family:"Gaegu"; font-weight:700; font-size:20px; color:var(--accent-strong); margin-top:4px; }
+  .case-grid{ display:flex; gap:20px; margin-bottom:6px; }
+  .case-box{ flex:1; min-width:0; }
+  .case-title{ font-family:"Gaegu"; font-weight:700; font-size:19px; background:var(--box); display:block; padding:4px 10px; border-radius:8px; margin-bottom:6px; white-space:nowrap; }
+  .case-flow{ font-size:22px; font-weight:700; margin:2px 0 4px; }
+  .flow-label{ font-family:"Gaegu"; font-weight:700; font-size:18px; color:var(--ink-soft); margin:0 4px; }
+  .pair-list{ list-style:none; margin:0 0 8px; padding:4px 0 4px 16px; border-left:2px solid var(--ink-soft); font-size:21px; font-weight:500; line-height:1.45; }
+  .ex-block{ border-left:2px solid var(--ink-soft); padding:6px 0 6px 16px; margin-bottom:6px; }
+  .ex-block p{ margin:1px 0; font-size:19px; font-weight:500; }
+  .plus-sign{ font-size:22px; color:var(--ink-soft); margin:0 0 2px 14px; line-height:1.1; }
+  .result-stack .rs{ margin-bottom:6px; }
+  .cap{ font-family:"Gaegu"; font-weight:700; font-size:18px; color:var(--accent-strong); margin:0; }
+
+  .footer-mark{ position:absolute; bottom:9mm; right:15mm; font-family:"Gaegu"; font-weight:700; font-size:16px; color:var(--ink-soft); opacity:.8; }
+
+  @media print{
+    body{ background:#fff; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+    .sheet{ page-break-after:always; break-after:page; }
+    .sheet:last-child{ page-break-after:auto; }
+    @page{ margin:0; }
+  }
+
+  :root{ --hl:#A33C8F; }
+  .ssubj{ color:var(--subj); font-weight:700; }
+  .sverb{ color:var(--verb); font-weight:700; }
+  .wave{ text-decoration:underline wavy var(--verb); text-decoration-thickness:1.6px; text-underline-offset:6px; }
+  .mbox{ border:2px solid var(--verb); border-radius:6px; padding:0 5px; }
+  .concl{ color:var(--hl); font-weight:700; font-size:19px; margin:0 0 2px 0; }
+  .concl::before{ content:"⇒ "; }
+  .mvlist{ display:inline-block; vertical-align:middle; border-left:3px solid var(--ink-soft); padding-left:9px; line-height:1.3; font-size:.85em; margin:0 4px; }
+  .mvlist>span{ display:block; }
+  .sub{ font-size:.62em; font-weight:700; color:var(--ink-soft); }
+  .fm{ display:inline-block; text-align:center; vertical-align:top; }
+  .fm .lb{ display:block; font-size:.62em; font-weight:700; color:var(--ink-soft); line-height:1.1; }
+  .mv-grid{ display:grid; grid-template-columns:auto 60px auto; column-gap:14px; align-items:center; margin:12px 0 4px 38px; }
+  .mv-grid .w{ font-size:38px; font-weight:700; line-height:1.6; padding-bottom:26px; }
+  .mv-grid .ar{ font-size:30px; color:var(--ink-soft); text-align:center; }
+  .mv-grid .m{ font-family:"Gaegu"; font-weight:700; font-size:26px; color:var(--ink-soft); }
+  .mv-grid .gap{ height:16px; grid-column:1/-1; }
+  .mv-wrap{ border-left:4px solid var(--ink-soft); padding-left:14px; margin-left:14px; }
+  .star{ font-size:22px; font-weight:700; margin:12px 0 0 38px; line-height:1.6; }
+  .star::before{ content:"★ "; color:var(--accent); }
+  .pn{ display:flex; gap:14px; align-items:center; margin:6px 0 4px 38px; }
+  .pn-list{ border-left:3px solid var(--hl); border-right:3px solid var(--hl); padding:2px 18px; font-size:24px; font-weight:500; line-height:1.55; }
+  .pn-list div span{ display:inline-block; min-width:70px; }
+  .pn-list .dash{ min-width:30px; color:var(--ink-soft); }
+  .whose{ font-family:"Gaegu"; font-weight:700; font-size:34px; color:var(--hl); }
+  .rowf{ font-size:25px; font-weight:500; margin:8px 0 2px 38px; }
+  .sm{ font-size:17px; font-weight:700; color:var(--ink-soft); margin:0 0 6px 38px; }
+  .item{ margin:0 0 12px 0; }
+  .item .num2{ display:inline-flex; width:30px; height:30px; border:2px solid var(--ink-soft); border-radius:50%; align-items:center; justify-content:center; font-size:17px; font-weight:700; margin-right:8px; }
+  .item .t{ font-size:23px; font-weight:500; }
+  .item .u{ margin-left:40px; font-size:21px; font-weight:500; color:var(--ink-soft); }
+  .wr{ display:inline-grid; grid-template-columns:auto auto auto; column-gap:12px; align-items:center; font-size:24px; font-weight:500; margin:2px 0 4px 38px; }
+  .wr .br{ border-left:3px solid var(--ink-soft); padding-left:10px; line-height:1.35; }
+  .wr .br2{ border-left:3px solid var(--ink-soft); padding-left:10px; line-height:1.35; }
+  .arrow{ color:var(--ink-soft); font-size:.9em; }
+  .exline{ font-size:22px; font-weight:500; margin:0; padding-bottom:24px; }
+
+  /* 짝 표현(both-and / either-or / neither-nor): 분홍 네모 + 두 네모를 잇는 선, A·B는 주황 */
+  :root{ --pair:#D9731E; }
+  .cw{ display:inline; border:2.5px solid var(--hl); border-radius:6px; padding:0 6px; margin:0 3px; color:var(--hl); font-weight:700; }
+  .ab.pa{ color:var(--pair); }
+  .wstack .tag.pa{ color:var(--pair); }
+  .corr-svg{ position:absolute; left:0; top:0; width:100%; height:100%; pointer-events:none; z-index:2; overflow:visible; }
+  .ex.hasc{ margin-top:20px; }
+  .fbox div.hasc{ margin-top:16px; }
+  .msubj.ulbg{ text-decoration:none; padding-bottom:6px; background:linear-gradient(var(--subj),var(--subj)) 0 100%/100% 2.5px no-repeat; }
+</style>
+<style>
+  .sheet .ex{ margin-bottom:22px; }
+  .sheet .duo .en{ line-height:1.5; padding-bottom:32px; }
+  .sheet .duo{ margin-bottom:10px; }
+  .sheet .duo .kr{ line-height:1.45; }
+  .sheet .natural{ margin-top:6px; line-height:1.45; }
+  .sheet .concl{ margin:6px 0 14px; }
+  .sheet .formula{ margin:6px 0 10px 38px; }
+  .sheet .note{ margin:4px 0 16px 38px; }
+  .sheet .sec{ margin-bottom:26px; }
+  .sheet .sec-title{ margin-bottom:8px; }
+  .sheet .wr{ margin:6px 0 14px 38px; }
+</style>
+<style>
+  .sheet .lbl{ display:flex; gap:14px; align-items:baseline; margin:4px 0 8px; }
+  .lbl .box{ font-family:"Noto Sans KR"; font-weight:700; font-size:24px; border:2.5px solid var(--ink); border-radius:6px; padding:0 10px; background:#fff; white-space:nowrap; }
+  .lbl .desc{ font-size:19px; font-weight:700; color:var(--ink-soft); line-height:1.4; }
+  .lbl .desc b{ color:var(--hl); }
+  .blk{ display:grid; grid-template-columns:150px 1fr; column-gap:12px; align-items:center; margin:0 0 6px 8px; padding:6px 0; border-top:1px dashed var(--border); }
+  .blk .ic{ display:flex; gap:6px; align-items:center; justify-content:center; flex-wrap:wrap; }
+  .blk .ic .tx{ font-family:"Gaegu"; font-weight:700; font-size:20px; color:var(--hl); }
+  .ap{ width:34px; height:34px; display:block; }
+  .bundle{ display:inline-flex; gap:2px; align-items:center; border:2.5px solid var(--ink); border-radius:16px 16px 10px 10px; padding:4px 6px 2px; background:#fff; }
+  .bundle .ap{ width:26px; height:26px; }
+  .arrdn{ font-size:20px; color:var(--ink-soft); line-height:1; text-align:center; }
+  .col1{ display:flex; flex-direction:column; align-items:center; gap:2px; }
+  .lists{ display:flex; gap:10px; align-items:center; }
+  .lst{ border-left:3px solid var(--ink-soft); padding-left:10px; font-size:20px; font-weight:500; line-height:1.45; }
+  .lst div{ white-space:nowrap; }
+  .lst .m{ font-family:"Gaegu"; font-weight:700; font-size:.82em; color:var(--ink-soft); margin-right:6px; }
+  .go{ font-size:24px; color:var(--ink-soft); }
+  .hd{ font-family:"Gaegu"; font-weight:700; font-size:27px; margin:6px 0 2px; }
+  .hd .rd{ color:#C23B3B; margin-left:10px; }
+  .wstack .tag.rt{ background:#FBE4E4; color:#B03030; }
+</style>
+<style>
+  .fbox{ border-left:3px solid var(--ink-soft); padding:2px 0 2px 12px; margin:4px 0 8px 38px; }
+  .fbox div{ font-size:23px; font-weight:500; line-height:1.55; }
+  .sheet .ex{ margin-bottom:22px; }
+  .sheet .duo .en{ line-height:1.35; padding-bottom:22px; }
+</style><style>
+  .nn{ font-size:1.18em; font-weight:700; }
+  .sfx{ font-size:.66em; font-weight:700; margin-left:1px; position:relative; top:-.04em; }
+  .msubj .wstack, .mverb .wstack{ text-decoration:underline; text-decoration-thickness:2.5px; text-underline-offset:6px; }
+</style><style>
+  .circ{ display:inline-block; border:3px solid var(--ink); border-radius:50%; padding:0 12px; margin:0 2px; }
+  .tf{ padding-bottom:50px; }
+  .ex.tb .duo .en{ padding-bottom:46px; }
+  .wstack .tag.rt{ background:#FBE4E4; color:#B03030; }
+  .tsvg{ position:absolute; left:0; top:0; width:100%; height:100%; pointer-events:none; z-index:2; overflow:visible; }
+  .ulist{ display:inline-block; border-left:3px solid var(--ink-soft); padding:2px 0 2px 14px; margin:4px 0 8px 38px; font-size:24px; font-weight:500; line-height:1.55; }
+  .sverb.wave .wstack{ text-decoration:underline wavy var(--verb); text-decoration-thickness:1.6px; text-underline-offset:6px; }
+  .sverb.wave .wstack .tag{ margin-top:11px; }
+</style><style>
+  .rbox{ display:inline; border:2.5px solid #B03030; border-radius:6px; padding:0 6px; margin:0 2px; }
+  .rwave{ text-decoration:underline wavy #B03030; text-decoration-thickness:1.8px; text-underline-offset:7px; }
+  .res{ color:var(--hl); font-weight:700; }
+  .xm{ color:#B03030; font-weight:700; margin-left:6px; }
+  .frow{ font-size:25px; font-weight:500; line-height:1.5; margin:0 0 14px; }
+  .frow .st{ display:block; margin:2px 0 0 0; font-size:18px; font-weight:700; color:#B03030; }
+  .fgrp{ border-left:3px solid var(--ink-soft); padding:6px 0 0 16px; margin:8px 0 20px 38px; }
+  .vlist{ display:flex; flex-wrap:wrap; gap:6px 26px; font-size:26px; font-weight:500; margin:6px 0 8px 38px; }
+  .xline{ font-size:25px; font-weight:500; line-height:1.5; margin:0 0 4px; }
+  .xline .xm{ font-size:25px; }
+</style></head><body><div class="sheet"><span class="page-tag">1 / 3</span><h1 class="main-title"><span class="br">&lt;</span>처음과 끝 <span class="circ">V</span><span class="br">&gt;</span></h1><p class="subtitle">시제 규칙 · (V)의 종류</p><div class="legend">
+    <span><i style="background:var(--subj)"></i>주어(S)</span>
+    <span><i style="background:var(--verb)"></i>동사(V) · 해석</span>
+    <span><i style="background:var(--tag-bg);border:1px solid var(--border)"></i>태그(단어 아래)</span>
+    <span><i style="background:transparent;border:2px dotted var(--verb)"></i>물결 = 강조</span></div><div class="sec"><div class="sec-title">시제</div>
+<div class="fgrp">
+<div class="frow"><b class="s">S</b> + <b class="v">V</b> <span class="res">⇒ 현재시제</span></div>
+<div class="frow"><b class="s">S</b> + <b class="v">V</b> + <span class="rwave">미래 시간 표현</span> <span class="res">⇒ 미래시제</span></div>
+<div class="frow"><b class="s">S</b> + <span class="mvlist" style="font-size:.8em"><span>will</span><span>be going to</span></span> + <b class="v">V</b> <span class="res">⇒</span> 사용 <span class="xm" style="margin-left:0">X</span><span class="st">★ 미래 사용 X <span class="sg">(시험 기준)</span></span></div>
+<div class="frow"><b class="s">S</b> + be<b class="v">V</b> + <b class="v">V</b>-ing <span class="res">⇒</span> 사용 <span class="xm" style="margin-left:0">X</span><span class="st">★ 진행형 사용 X <span class="sg">(시험 기준)</span></span></div>
+</div></div>
+<div class="sec"><div class="sec-title"><span class="circ" style="font-size:.85em;padding:0 9px">V</span>의 종류</div>
+<div class="vlist"><span>Start</span><span>Leave</span><span>Arrive</span><span>Begin</span><span>Stop</span><span>Finish</span><span>Depart</span><span>…</span></div></div><span class="footer-mark">어은 영어공부방</span></div>
+<div class="sheet"><span class="page-tag">2 / 3</span><h1 class="main-title"><span class="br">&lt;</span>처음과 끝 <span class="circ">V</span><span class="br">&gt;</span></h1><p class="subtitle">Start</p><div class="legend">
+    <span><i style="background:var(--subj)"></i>주어(S)</span>
+    <span><i style="background:var(--verb)"></i>동사(V) · 해석</span>
+    <span><i style="background:var(--tag-bg);border:1px solid var(--border)"></i>태그(단어 아래)</span>
+    <span><i style="background:transparent;border:2px dotted var(--verb)"></i>물결 = 강조</span></div><div class="sec"><div class="sec-title">Start</div>
+<div class="ex tb"><span class="ex-mark">ex)</span><p class="flow"><span class="duo"><span class="en"><span class="msubj">Syd</span> <span class="sverb wave"><span class="wstack"><span class="tag rt">현재</span>starts</span></span></span><span class="kr">Syd는 시작한다</span></span><span class="duo"><span class="en">a class.</span><span class="kr">수업을</span></span></p><div class="natural">Syd는 수업을 시작한다.</div></div>
+<div class="ex tb"><span class="ex-mark">ex)</span><p class="flow"><span class="duo"><span class="en"><span class="msubj">Syd</span> <span class="sverb wave">starts</span></span><span class="kr">Syd는 시작한다</span></span><span class="duo"><span class="en">a class</span><span class="kr">수업을</span></span><span class="duo"><span class="en"><span class="rbox"><span class="wstack"><span class="tag rt">미래</span>two days later</span></span>.</span><span class="kr">이틀 뒤에</span></span></p><div class="natural">Syd는 이틀 뒤에 수업을 시작한다.</div></div>
+<div class="ex"><span class="ex-mark">⇒</span><p class="xline"><span class="msubj">Syd</span> <span class="mvlist" style="font-size:.85em"><span>will</span><span>is going to</span></span> <span class="mverb">start</span> ~ <span class="xm">(X)</span> <span class="sg">시험 기준</span></p></div><div class="ex" style="margin-top:14px"><span class="ex-mark">⇒</span><p class="xline"><span class="msubj">Syd</span> <span class="mverb">is starting</span> a class <span class="xm">(X)</span> <span class="sg">시험 기준</span></p></div></div><span class="footer-mark">어은 영어공부방</span></div>
+<div class="sheet"><span class="page-tag">3 / 3</span><h1 class="main-title"><span class="br">&lt;</span>처음과 끝 <span class="circ">V</span><span class="br">&gt;</span></h1><p class="subtitle">Arrive</p><div class="legend">
+    <span><i style="background:var(--subj)"></i>주어(S)</span>
+    <span><i style="background:var(--verb)"></i>동사(V) · 해석</span>
+    <span><i style="background:var(--tag-bg);border:1px solid var(--border)"></i>태그(단어 아래)</span>
+    <span><i style="background:transparent;border:2px dotted var(--verb)"></i>물결 = 강조</span></div><div class="sec"><div class="sec-title">Arrive</div>
+<div class="ex tb"><span class="ex-mark">ex)</span><p class="flow"><span class="duo"><span class="en"><span class="msubj">She</span> <span class="sverb wave"><span class="wstack"><span class="tag rt">현재</span>arrives</span></span></span><span class="kr">그녀는 도착한다</span></span><span class="duo"><span class="en">at the airport.</span><span class="kr">공항에</span></span></p><div class="natural">그녀는 공항에 도착한다.</div></div>
+<div class="ex tb"><span class="ex-mark">ex)</span><p class="flow"><span class="duo"><span class="en"><span class="msubj">She</span> <span class="sverb wave">arrives</span></span><span class="kr">그녀는 도착한다</span></span><span class="duo"><span class="en">at the airport</span><span class="kr">공항에</span></span><span class="duo"><span class="en"><span class="rbox"><span class="wstack"><span class="tag rt">미래</span>tomorrow</span></span>.</span><span class="kr">내일</span></span></p><div class="natural">그녀는 내일 공항에 도착한다.</div></div>
+<div class="ex" style="margin-top:6px"><span class="ex-mark">⇒</span><p class="xline"><span class="msubj">She</span> <span class="mvlist" style="font-size:.85em"><span>will</span><span>is going to</span></span> <span class="mverb">arrive</span> <span class="xm">(X)</span> <span class="sg">시험 기준</span></p></div><div class="ex" style="margin-top:14px"><span class="ex-mark">⇒</span><p class="xline"><span class="msubj">She</span> <span class="mverb">is arriving</span> at the airport <span class="xm">(X)</span> <span class="sg">시험 기준</span></p></div></div><span class="footer-mark">어은 영어공부방</span></div>
+<script>
+window.drawT=function(){
+  document.querySelectorAll('.tsvg').forEach(e=>e.remove());
+  document.querySelectorAll('.sheet').forEach(sh=>{
+    const R=sh.getBoundingClientRect(), g={};
+    sh.querySelectorAll('.wstack[data-t]').forEach(e=>{(g[e.dataset.t]=g[e.dataset.t]||[]).push(e)});
+    let d='';
+    Object.values(g).forEach(a=>{ if(a.length<2)return;
+      const t1=a[0].querySelector('.tag').getBoundingClientRect(), t2=a[1].querySelector('.tag').getBoundingClientRect();
+      const y1=t1.bottom-R.top, y2=t2.bottom-R.top;
+      if(Math.abs(y1-y2)<20){
+        const x1=t1.left+t1.width/2-R.left, x2=t2.left+t2.width/2-R.left, y=Math.max(y1,y2);
+        d+=`M${x1} ${y+3} V${y+11} H${x2} V${y+3} `;
+      } else {
+        const xr=R.width-70, ya=(t1.top+t1.bottom)/2-R.top, yb=(t2.top+t2.bottom)/2-R.top;
+        d+=`M${t1.right-R.left+6} ${ya} H${xr} V${yb} H${t2.right-R.left+6} `;
+      }
+    });
+    if(d) sh.insertAdjacentHTML('beforeend','<svg class="tsvg"><path d="'+d+'" fill="none" stroke="#B03030" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></svg>');
+  });
+};
+document.fonts.ready.then(()=>setTimeout(window.drawT,100));
+</script></body></html>
