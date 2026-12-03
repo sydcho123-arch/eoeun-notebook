@@ -14,3 +14,9 @@
 4. 빠진 id마다 read_asset(slug, id, max_bytes=4194304) → 저장된 파일을 `<repo>/a/<id>.<확장자>` 로 복사 (png/jpg/mp4/pdf/mp3 등 content_type 기준)
 5. `python3 sync.py build ...` → "ok N assets"
 6. git add -A, commit, `git -c push.negotiate=true push origin main`
+
+## 밤 자동 갱신 비교 도구 (nightly.py, 2026-12-03)
+- `python3 nightly.py check <code> <app.html> <journal_dir>` → 빠진 회차·문구 차이·중복·빠진 필기장·교재 차이·대기 교재를 JSON으로 보여 줌
+- `python3 nightly.py patch <code> <app.html> <journal_dir> <out.html>` → 빠진 회차(진도·숙제)만 채운 새 HTML. 바뀐 게 없으면 NOCHANGE
+- journal_dir: ArtifactData list(out_dir=...)로 받은 classSessions / classNotebooks / classes 폴더
+- 중3 A반은 없어진 반(2026-12-03 선생님 확인) — 대상 아님
