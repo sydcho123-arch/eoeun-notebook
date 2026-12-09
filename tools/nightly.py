@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """밤 자동 갱신용: 클래스저널(JSON 폴더)과 반 앱 HTML을 비교하고, 빠진 회차를 채운 새 HTML을 만든다.
 
-사용법
-  python3 nightly.py check <code> <app.html> <journal_dir>
-  python3 nightly.py patch <code> <app.html> <journal_dir> <out.html>
+사용법 (2026-12-09부터 앱 자료는 data.js — Artifact read path="data.js")
+  python3 nightly.py check <code> <data.js> <journal_dir>
+  python3 nightly.py patch <code> <data.js> <journal_dir> <out/data.js>
+  (예전 방식처럼 DATA가 든 index.html을 넘겨도 됨)
 
 journal_dir 안에는 ArtifactData list(out_dir=...)로 받은
   classSessions/<code>_c*.json, classNotebooks/<code>_*.json, classes/<code>.json 이 있어야 한다.
@@ -17,12 +18,21 @@ from collections import Counter
 
 MARK = 'const DATA = '
 
+MARK_JS = 'window.NB_DATA = '
+
 def load_app(path):
+    """반 앱의 자료 읽기. 2026-12-09부터 자료는 data.js(window.NB_DATA = {...};)에 있음.
+    data.js를 넘기는 것이 기본이고, 예전처럼 DATA가 들어 있는 index.html도 읽을 수 있음."""
     h = open(path, encoding='utf8').read()
-    i = h.find(MARK)
-    if i < 0:
-        raise SystemExit('DATA 없음: ' + path)
-    i += len(MARK)
+    if h.startswith(MARK_JS):
+        i = len(MARK_JS)
+    else:
+        i = h.find(MARK)
+        if i < 0:
+            raise SystemExit('DATA 없음: ' + path)
+        i += len(MARK)
+        if h[i:i+1] != '{':
+            raise SystemExit('이 앱은 자료가 data.js에 있습니다. index.html 대신 data.js를 넘기세요: ' + path)
     d, end = json.JSONDecoder().raw_decode(h, i)
     return d, h, i, end
 

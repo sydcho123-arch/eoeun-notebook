@@ -1,6 +1,8 @@
 import re,os,sys,shutil,json
 from PIL import Image,ImageDraw,ImageFont
 # 사용법: python3 sync.py need|build <반코드> "<반 이름>" "<짧은이름>" <라이브 index.html> <저장소 폴더>
+# 2026-12-09부터: <라이브 index.html> 자리에 data.js를 넘기면 저장소의 data.js만 갱신(index.html은 그대로).
+#   매일 밤에는 data.js 모드가 기본. 앱 index.html을 받을 수 있을 때(4MB 이하)는 index.html 모드도 함께 돌려 게임 코드도 맞춤.
 mode,code,label,short,live,repo=sys.argv[1:7]
 s=open(live,encoding='utf-8').read()
 ids=sorted(set(re.findall(r'/_blob/([0-9a-f]{32})',s)))
@@ -10,6 +12,13 @@ miss=[i for i in ids if i not in have]
 if mode=='need':
     print('\n'.join(miss));print('MISSING',len(miss),file=sys.stderr);sys.exit(0)
 if miss: sys.exit('missing %d: 먼저 read_asset으로 받아 a/<id>.<확장자> 로 넣기'%len(miss))
+if s.startswith('window.NB_DATA = '):
+    json.loads(s[len('window.NB_DATA = '):].rstrip().rstrip(';'))  # 깨진 파일이면 여기서 멈춤
+    s=re.sub(r'/_blob/([0-9a-f]{32})',lambda m:'a/'+have[m.group(1)],s)
+    open(f'{repo}/data.js','w',encoding='utf-8').write(s)
+    print('ok data.js',len(ids),'assets');sys.exit(0)
+if 'const DATA = {' in s:
+    sys.exit('이 index.html에 아직 DATA가 들어 있습니다(예전 방식). data.js로 나눈 앱만 받습니다')
 s=re.sub(r'/_blob/([0-9a-f]{32})',lambda m:'a/'+have[m.group(1)],s)
 head=f'''<meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
