@@ -1,9 +1,35 @@
 import re,os,sys,shutil,json
 from PIL import Image,ImageDraw,ImageFont
-# 사용법: python3 sync.py need|build <반코드> "<반 이름>" "<짧은이름>" <라이브 index.html> <저장소 폴더>
+# 사용법: python3 sync.py need|build|prune <반코드> "<반 이름>" "<짧은이름>" <라이브 index.html> <저장소 폴더>
 # 2026-12-09부터: <라이브 index.html> 자리에 data.js를 넘기면 저장소의 data.js만 갱신(index.html은 그대로).
 #   매일 밤에는 data.js 모드가 기본. 앱 index.html을 받을 수 있을 때(4MB 이하)는 index.html 모드도 함께 돌려 게임 코드도 맞춤.
 mode,code,label,short,live,repo=sys.argv[1:7]
+if mode=='prune':
+    # 2026-12-12 선생님 승인: 저장소 a/ 안에서 어떤 html·js·json·css에도 이름이 안 나오는 옛 파일을 정리.
+    # build 다음에 돌린다. 'apply'를 붙여야 실제로 지우고, 없으면 목록만 보여 준다.
+    # 안전장치: data.js가 깨졌거나, 지울 것이 a/ 파일의 40% 넘게 또는 150개 넘게 나오면 아무것도 지우지 않고 멈춘다.
+    apply=len(sys.argv)>7 and sys.argv[7]=='apply'
+    dj=f'{repo}/data.js'
+    if not os.path.exists(dj): sys.exit('PRUNE 멈춤: data.js 없음')
+    t=open(dj,encoding='utf-8').read()
+    if not t.startswith('window.NB_DATA = '): sys.exit('PRUNE 멈춤: data.js 형식이 다름')
+    json.loads(t[len('window.NB_DATA = '):].rstrip().rstrip(';'))
+    txt=''
+    for root,ds,fs in os.walk(repo):
+        if '/.git' in root or root==f'{repo}/a' or root.startswith(f'{repo}/a/'): continue
+        for f in fs:
+            if f.endswith(('.html','.js','.json','.css','.webmanifest')):
+                txt+=open(os.path.join(root,f),encoding='utf-8',errors='ignore').read()
+    files=sorted(os.listdir(f'{repo}/a'))
+    orph=[f for f in files if f not in txt and f.split('.')[0] not in txt]
+    size=sum(os.path.getsize(f'{repo}/a/{f}') for f in orph)
+    print('\n'.join(orph))
+    if orph and (len(orph)>150 or len(orph)>len(files)*0.4):
+        sys.exit(f'PRUNE 멈춤: 지울 것이 너무 많음 {len(orph)}/{len(files)} — 사람이 확인할 것')
+    if apply:
+        for f in orph: os.remove(f'{repo}/a/{f}')
+    print(('PRUNED' if apply else 'WOULD_PRUNE'),len(orph),'files',round(size/1e6,1),'MB',file=sys.stderr)
+    sys.exit(0)
 s=open(live,encoding='utf-8').read()
 ids=sorted(set(re.findall(r'/_blob/([0-9a-f]{32})',s)))
 os.makedirs(f'{repo}/a',exist_ok=True)
