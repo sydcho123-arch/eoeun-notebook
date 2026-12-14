@@ -38,6 +38,10 @@ miss=[i for i in ids if i not in have]
 if mode=='need':
     print('\n'.join(miss));print('MISSING',len(miss),file=sys.stderr);sys.exit(0)
 if miss: sys.exit('missing %d: 먼저 read_asset으로 받아 a/<id>.<확장자> 로 넣기'%len(miss))
+if os.path.basename(live) in ('sets.js','img.js','game.js'):  # 2026-12-14부터 index.html을 나눈 파일들
+    s=re.sub(r'/_blob/([0-9a-f]{32})',lambda m:'a/'+have[m.group(1)],s)
+    open(f'{repo}/'+os.path.basename(live),'w',encoding='utf-8').write(s)
+    print('ok',os.path.basename(live),len(ids),'assets');sys.exit(0)
 if s.startswith('window.NB_DATA = '):
     json.loads(s[len('window.NB_DATA = '):].rstrip().rstrip(';'))  # 깨진 파일이면 여기서 멈춤
     s=re.sub(r'/_blob/([0-9a-f]{32})',lambda m:'a/'+have[m.group(1)],s)
