@@ -10,3 +10,4 @@
 ### 도구
 - `tools/nightly.py check|patch <code> <data.js> <저널 폴더> [out/data.js]`
 - `tools/sync.py need|build <code> "<반 이름>" "<짧은이름>" <data.js 또는 index.html> <저장소>`
+- `tools/keepcheck.py <반> <올릴 폴더>` : 올리기 전 「섞임 검사」 — 다른 대화에서 고친 것이 지워지지 않았는지 확인, 「통과」여야 올림 (2026-12-22)

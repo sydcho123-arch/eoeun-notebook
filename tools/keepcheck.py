@@ -1,0 +1,38 @@
+#!/usr/bin/env python3
+# 올리기 전 「섞임 검사」 — 다른 대화에서 고친 것이 지워지지 않았는지 본다 (2026-12-22 선생님)
+# 쓰는 법: python3 keepcheck.py <반> <올릴 폴더>
+#   반: h2a e5a e5b e6a e6b m1a m1b m1c m2   폴더: index.html game.js sets.js data.js 가 있는 곳
+#   올릴 파일만 있어도 된다. 없는 파일은 「안 봄」으로 표시한다.
+#   고2A(h2a)는 index.html 하나에 게임이 다 들어 있다.
+# 새로 고친 것이 있으면 KEEP에 한 줄을 더한다. 일부러 없앤 것이면 그 줄을 지우고 문서에 적는다.
+import sys, os
+STU = ['e5a', 'e5b', 'e6a', 'e6b', 'm1a', 'm1b', 'm1c', 'm2']
+ALL = ['h2a'] + STU
+KEEP = [  # (반 목록, 파일, 있어야 하는 글자, 설명)
+ (ALL, 'index.html', '#vgeq .evi i.emo', '12-22 창고 빈칸 아이템 그림·등급표 위치'),
+ (ALL, 'game.js', 'T(Math.round(c0),Math.round(c0)).h=2;', '12-22 고대 골렘전 가운데 3층 칸'),
+ (ALL, 'game.js', 'T(7,7).h=2;/* 12-22 20:39', '12-22 이끼 낀 유적 가운데 3층 칸'),
+ (STU, 'sets.js', 'var __QX=', '12-22 문제 오류 점검'),
+ (['m1a', 'm1b', 'm1c', 'm2'], 'sets.js', 'var __ZX=', '12-22 종합테스트 서술형 다른 정답'),
+ (['e5b'], 'data.js', '"seq":8,"date":"2026-12-22"', '12-22 초5B 4블록 8회차(종합테스트 열림)'),
+ (['m2'], 'data.js', '"seq":8,"date":"2026-12-22"', '12-22 중2 4블록 8회차(종합테스트 열림)'),
+ (['e6a'], 'data.js', '"title":"<m.v>"', '12-22 초6A <m.v> 필기장'),
+ (['m2'], 'data.js', '"title":"<등위 Con>"', '12-22 중2 <등위 Con> 필기장'),
+ (['e6a'], 'sets.js', 'e6a-1222-17', '12-22 초6A 문제 145문항'),
+ (['m2'], 'sets.js', 'm2-1222-18', '12-22 중2 문제 205문항'),
+]
+def main():
+    if len(sys.argv) != 3 or sys.argv[1] not in ALL: sys.exit('쓰는 법: keepcheck.py <반> <폴더>')
+    c, d = sys.argv[1:]; bad = skip = 0; T = {}
+    for who, f, key, why in KEEP:
+        if c not in who: continue
+        f = 'index.html' if c == 'h2a' else f
+        p = os.path.join(d, f)
+        if not os.path.exists(p): print(f'  안 봄  {f}: {why}'); skip += 1; continue
+        t = T.setdefault(p, open(p, encoding='utf-8').read())
+        if key in t: print(f'  있음   {f}: {why}')
+        else: print(f'  ✗ 없음 {f}: {why}'); bad += 1
+    if len(T) == 0: print('올릴 폴더에 볼 파일이 없음'); sys.exit(2)
+    print(f'{c}: ' + ('올리기 금지 — 최신판을 다시 받아 그 위에 고칠 것' if bad else '통과') + (f' (안 본 것 {skip}개)' if skip else ''))
+    sys.exit(1 if bad else 0)
+main()
