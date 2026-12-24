@@ -11,7 +11,7 @@ QZ="""async()=>{const X=__CHX,s=X.st(),w=t=>new Promise(r=>setTimeout(r,t));cons
  await run('앱30분(실제)',()=>{X.day().app=1799;X.day().ap=0},7000);
  const k='t'+Math.random();
  await run('문제GOOD',()=>__chQuiz(k,'good','a'));await run('문제PERFECT',()=>__chQuiz(k,'perfect','a'));await run('문제UNB',()=>__chQuiz(k,'unb','a'),500);
- const z='zt-'+k;await run('블록GOOD',()=>__chQuiz(z,'good','b'));await run('블록PERFECT',()=>__chQuiz(z,'perfect','b'));await run('블록UNB',()=>__chQuiz(z,'unb','b'),500);
+ const z='zt-'+k;await run('블록GOOD',()=>__chQuiz(z,'good','b'));await run('블록BETTER',()=>__chQuiz(z,'better','b'));await run('블록PERFECT',()=>__chQuiz(z,'perfect','b'));await run('블록UNB',()=>__chQuiz(z,'unb','b'),500);
  const win=[...document.querySelectorAll('*')].filter(e=>e.children.length==0&&/개를 얻었습니다/.test(e.textContent)).map(e=>e.textContent).filter(x=>x.length<60);
  const g='zg-'+k;await run('문법별GOOD',()=>__chQuiz(g,'good','c'));await run('문법별UNB',()=>__chQuiz(g,'unb','c'),1800);
  await run('판매',()=>X.gain(5,'💰 물건 1개 판매'));
