@@ -8,7 +8,7 @@ with sync_playwright() as p:
   for i,c in enumerate(sys.argv[2:]):
     port=int(sys.argv[1])+i;d=f'/home/claude/hp/s9_{c}';shutil.rmtree(d,ignore_errors=True);shutil.copytree('site',d,copy_function=os.link)
     for f in ('index.html','game.js','data.js'):
-        src=f'y/{c}/{f}' if f!='data.js' else f'b/{c}/live/{f}'
+        src=f'z/{c}/{f}' if f!='data.js' else f'b/{c}/live/{f}'
         if not os.path.exists(src):continue
         t=open(src).read();t=t.replace('location.reload()','0') if c=='h2a' else t;os.remove(d+'/'+f);open(d+'/'+f,'w').write(t)
     srv(d,port);b=p.chromium.launch(args=['--use-gl=swiftshader']);cx=b.new_context(viewport={'width':390,'height':844},timezone_id='Asia/Seoul');g=cx.new_page();er=[];g.on('pageerror',lambda e:er.append(str(e)[:120]))
@@ -16,7 +16,7 @@ with sync_playwright() as p:
     g.goto(U);g.wait_for_timeout(2500);g.evaluate(SEED.replace('s.lv.lv=13','s.lv.lv=4'));g.goto(U);g.wait_for_timeout(7000)
     print('==',c,flush=True)
     for nm,id in (('일반','q'),('블록','zt-b9'),('문법별','zg-9')):
-        if nm=='문법별' and c not in('m1a','e6b','m2'):continue
+
         print('  ',nm,g.evaluate(J,id+'t'),flush=True)
-        if nm=='블록':g.screenshot(path=f'g_{c}.png')
+        if nm=='문법별':g.screenshot(path=f'g_{c}.png')
     print('  ',er[:2]);b.close();shutil.rmtree(d)
