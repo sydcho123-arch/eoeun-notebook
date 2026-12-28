@@ -31,6 +31,7 @@ KEEP = [  # (반 목록, 파일, 있어야 하는 글자, 설명)
  (['e6b'], 'data.js', '"date":"2026-12-28","title":"<to + ⓥ (ⓐ)> (3)"', '12-28 초6B 필기장'),
  (ALL, 'game.js', 'if(w._mg!==7){w._mg=7;', '12-29 창고 한 칸에 99개'),
  (ALL, 'game.js', 'function one1(id)', '12-29 장비·강화 물약·보스 아이템은 1개씩'),
+ (ALL, 'game.js', 'Object.keys(d).filter(function(k){return DEXZ[k]}).length', '12-29 몬스터 도감에서 안 나오는 황소개구리(Lv.3) 뺌 · 29종'),
  (STU, 'game.js', 'function dieMark(sp0,why)', '12-28 물·벼랑에 떨어지는 순간 바로 저장 (나가도 유령)'),
  (STU, 'game.js', 'qbl.nLive=Date.now()', '12-28 일반 전투에서 쓰러지는 순간 앱을 꺼도 유령'),
  (['m1a'], 'sets.js', 'gift1228bug', '12-28 정시윤 크라운 400'),
