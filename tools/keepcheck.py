@@ -61,7 +61,8 @@ def main():
         p = os.path.join(d, f)
         if not os.path.exists(p): print(f'  안 봄  {f}: {why}'); skip += 1; continue
         t = T.setdefault(p, open(p, encoding='utf-8').read())
-        if key in t: print(f'  있음   {f}: {why}')
+        nz = lambda x: x.replace('": ', '":').replace(', "', ',"')  # 12-28 자동 갱신은 띄어쓰기를 넣어 저장함
+        if key in t or (f == 'data.js' and nz(key) in nz(t)): print(f'  있음   {f}: {why}')
         else: print(f'  ✗ 없음 {f}: {why}'); bad += 1
     if len(T) == 0: print('올릴 폴더에 볼 파일이 없음'); sys.exit(2)
     print(f'{c}: ' + ('올리기 금지 — 최신판을 다시 받아 그 위에 고칠 것' if bad else '통과') + (f' (안 본 것 {skip}개)' if skip else ''))
