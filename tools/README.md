@@ -5,7 +5,7 @@
 - e6b 초6 B반 (초6B): 0ab0a41d-0de8-4898-9d01-0e23d32beb2d → sydcho123-arch/eoeun-e6b (11/23 추가)
 - m1a 중1 A반 (중1A): 2045cdbb-c5c5-4a9d-8601-1fa0cf55bba2 → sydcho123-arch/eoeun-m1a
 - m1c 중1 C반 (중1C): ec269d2d-a4eb-4af4-84ac-ba854f4db771 → sydcho123-arch/eoeun-m1c
-- m2 중2반 (중2): bdcd36c5-5af0-4c39-8d7f-51e86acee998 → sydcho123-arch/eoeun-m2
+- (m2 중2반: 2026-12-29 종강, 앱 삭제. eoeun-m2 저장소는 게임용 eoeun-game-lv30으로 바뀜 — 여기에 아무것도 올리지 말 것)
 
 순서 (반마다)
 1. add_repo(owner=sydcho123-arch, repo=eoeun-<code>, access=push) 후 git clone --depth 1

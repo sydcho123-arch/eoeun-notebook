@@ -38,5 +38,5 @@ if __name__=='__main__':
         if c=='h2a':h=do(h,c)
         else:g=do(rd(f'live/{c}/game.js'),c);h=ver(h,g);wr(f'up/{c}/game.js',g)
         wr(f'up/{c}/index.html',h);print(c,'ok')
-    for r in ('e6a','e6b','m1a','m1c','m2'):
+    for r in ('e6a','e6b','m1a','m1c'):
         d=f'/home/claude/eoeun-{r}';g=do(rd(d+'/game.js'),'git '+r);wr(f'git/{r}/game.js',g);wr(f'git/{r}/index.html',ver(rd(d+'/index.html'),g));print('git',r)

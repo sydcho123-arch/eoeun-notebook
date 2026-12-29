@@ -26,7 +26,7 @@ if __name__=='__main__':
         else:
             g=do(open(f'live/{c}/game.js',encoding='utf-8').read(),c);h=ver(h,g);open(f'up/{c}/game.js','w',encoding='utf-8').write(g)
         open(f'up/{c}/index.html','w',encoding='utf-8').write(h);print(c,'ok')
-    for r in ('e6a','e6b','m1a','m1c','m2'):
+    for r in ('e6a','e6b','m1a','m1c'):
         d=f'/home/claude/eoeun-{r}';os.makedirs('git/'+r,exist_ok=True)
         g=do(open(d+'/game.js',encoding='utf-8').read(),'git '+r);h=ver(open(d+'/index.html',encoding='utf-8').read(),g)
         open(f'git/{r}/game.js','w',encoding='utf-8').write(g);open(f'git/{r}/index.html','w',encoding='utf-8').write(h)
