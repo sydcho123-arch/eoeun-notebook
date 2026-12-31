@@ -1,0 +1,168 @@
+#? and · but · or 를 쓸 것
+#- and but or
+#! and 는 더하기, but 은 반대, or 는 둘 중 하나예요. 뒤에 S + V 가 새로 오면 접속사 앞에 콤마를 써요. S 를 생략하면 콤마를 쓰지 않아요.
+e|나는 사과와 바나나를 좋아한다.|I,like,apples,bananas|I like apples and bananas
+e|그는 키가 크고 힘이 세다.||he is tall and strong
+e|나는 펜이나 연필이 필요하다.||I need a pen or {a |}pencil
+e|그녀는 작지만 빠르다.|she,small,fast|she is small but fast|she is small ;but she is fast
+e|Tom은 펜과 책을 가지고 있다.||Tom has a pen and {a |}book
+e|나는 노래하고 춤출 수 있다.|can,sing,dance|I can sing and dance
+e|이 가방은 오래됐지만 예쁘다.|this,bag,old,pretty|this bag is old but {pretty|beautiful}|this bag is old ;but it is {pretty|beautiful}
+e|너는 차나 우유를 마실 수 있다.||you can drink {some |}tea or {some |}milk
+e|Mina와 나는 친구이다.||Mina and I are friends
+e|나는 일어나서 세수를 했다.|get up,wash,my face|I got up &and(I) washed my face
+n|나는 고양이를 좋아하지만, 내 여동생은 개를 좋아한다.||I like {cats|the cat} ;but my yb/ sister likes {dogs|the dog}
+n|그는 방을 청소했고, 그녀는 설거지를 했다.|clean,room,wash,the dishes|he cleaned the room ;and she {washed|did} the dishes
+n|너는 여기에 머무르거나 집에 갈 수 있다.|can,stay,here,go home|you can stay here or go home|you can stay here ;or you can go home
+n|나는 그를 불렀지만, 그는 나를 듣지 못했다.|call,hear|I called him ;but he {did|could} not hear me
+n|우리는 공원에 가서 자전거를 탔다.|go,park,ride,bikes|we went to the park &and(we) rode {our |}{bikes|a bike}
+n|그 시험은 어려웠지만, 나는 그것을 통과했다.|test,difficult,pass|the test was {difficult|hard} ;but I passed it
+n|너는 피자를 원하니, 아니면 파스타를 원하니?|want,pizza,pasta|do you want pizza or pasta?|do you want pizza ;or do you want pasta?
+n|그녀는 문을 열고 방에 들어갔다.|open,door,enter,room|she opened the door &and(she) {entered|went into} the room
+n|나는 배고팠지만, 음식이 없었다.|hungry,there,no food|I was hungry ;but there was {no food|not {any |}food}|I was hungry &but(I) had no food
+h|나는 숙제를 끝내고 싶었지만, 너무 졸렸다.|want,finish,homework,too,sleepy|I wanted to finish my homework &but(I) was too sleepy
+h|그는 매일 달리고 물을 많이 마시지만, 아직 건강하지 않다.|run,every day,drink,a lot of water,still,healthy|he runs {every day|each day} and drinks much/ water ;but he is {still not|not} healthy {yet|}|he runs {every day|each day} and drinks much/ water but is {still not|not} healthy {yet|}
+h|너는 지금 갈 수 있니, 아니면 기다려야 하니?|can,go,now,have to,wait|can you go now ;or do you have to wait?|can you go now or do you have to wait?|can you go now ;or {should|must} you wait?|can you go now or {should|must} you wait?
+#? so 또는 because 를 쓸 것
+#- so because
+#! so 앞에는 이유, because 뒤에는 이유가 와요. 「A, so B」는 콤마를 쓰고, because 가 뒤에 오면 콤마 없이, 문장 맨 앞에 오면 뒤에 콤마를 써요.
+e|나는 피곤했기 때문에, 일찍 잤다.|tired,go to bed,early|I {went to bed|slept|went to sleep} early @because I was tired|I was tired ;so I {went to bed|slept|went to sleep} early
+e|비가 와서, 우리는 집에 머물렀다.|rain,stay,home|it rained ;so we stayed {at |}home|we stayed {at |}home @because it rained|it was {raining|rainy} ;so we stayed {at |}home|we stayed {at |}home @because it was {raining|rainy}
+e|그녀는 배가 고파서, 샌드위치를 만들었다.|hungry,make,sandwich|she was hungry ;so she made a sandwich|she made a sandwich @because she was hungry
+e|나는 그 영화를 좋아했기 때문에, 그것을 두 번 봤다.|like,movie,watch,twice|I {watched|saw} it twice @because I liked the movie|I {watched|saw} the movie twice @because I liked it|I liked the movie ;so I {watched|saw} it twice
+e|그는 친절해서, 모두가 그를 좋아한다.|kind,everyone,like|he is kind ;so {everyone|everybody} likes him|{everyone|everybody} likes him @because he is kind
+e|Emma는 아파서, 집에 있었다.|Emma,sick,stay,home|Emma was sick ;so she {stayed|was} {at |}home|Emma {stayed|was} {at |}home @because she was sick
+e|나는 돈을 모았기 때문에, 가방을 샀다.|save,money,buy,bag|I bought a/ bag @because I saved {some |}money|I saved {some |}money ;so I bought a/ bag
+e|추워서, 나는 문을 닫았다.|cold,close,door|it was cold ;so I closed the door|I closed the door @because it was cold
+e|나는 늦었기 때문에, 달렸다.|late,run|I ran @because I was late|I was late ;so I ran
+e|그 개는 귀여워서, 나는 그것을 좋아한다.|dog,cute,like|the dog is cute ;so I like {it|him|her}|I like the dog @because it is cute
+n|그녀는 강아지를 발견했기 때문에, 그것을 집에 데려갔다.|find,puppy,take,home|she took {it|the puppy} home @because she found a puppy|she found a puppy ;so she took it home
+n|왜 너는 늦었니? 버스를 놓쳤기 때문이야.|why,late,miss,bus|why were you late? because I missed the bus
+n|나의 형은 열이 있어서, 학교에 가지 않았다.|brother,have a fever,go,school|my ob/ brother had a fever ;so he did not go to school|my ob/ brother did not go to school @because he had a fever
+n|그 상자는 무거웠기 때문에, 나는 그것을 옮길 수 없었다.|box,heavy,carry|I could not {carry|move} {it|the box} @because the box was heavy|the box was heavy ;so I could not {carry|move} it|I could not {carry|move} the box @because it was heavy
+n|눈이 많이 와서, 버스가 오지 않았다.|snow,a lot,bus,come|it snowed {a lot|heavily|so much} ;so the bus did not come|the bus did not come @because it snowed {a lot|heavily|so much}
+n|나는 영어를 좋아하기 때문에, 매일 그것을 공부한다.|like,English,study,every day|I study {it|English} #every day @because I like {English|it}|I like English ;so I study it #every day
+n|그 가게는 닫혀 있어서, 우리는 우유를 살 수 없었다.|store,closed,buy,milk|the store was closed ;so we could not buy {|any |the }milk|we could not buy {|any |the }milk @because the store was closed
+n|그 아기가 자고 있기 때문에, 우리는 조용히 해야 한다.|baby,sleep,must,quiet|we must/ be quiet @because the baby is sleeping|the baby is sleeping ;so we must/ be quiet
+n|그는 안경을 잃어버려서, 책을 읽을 수 없다.|lose,glasses,read,book|he lost his glasses ;so he can not read {books|a book|the book}|he can not read {books|a book|the book} @because he lost his glasses
+n|나는 새 신발을 샀기 때문에, 행복하다.|happy,buy,new shoes|I am happy @because I bought {|the }new shoes|I bought {|the }new shoes ;so I am happy
+n|오늘은 그녀의 생일이어서, 우리는 케이크를 만들었다.|today,birthday,make,cake|today is her birthday ;so we {made|baked} a cake|we {made|baked} a cake @because today is her birthday|it is her birthday today ;so we {made|baked} a cake|we {made|baked} a cake @because it is her birthday today
+h|비가 그쳤기 때문에, 우리는 밖에 나가서 축구를 했다.|rain,stop,go,outside,play,soccer|we went {outside|out} and played soccer @because {the rain stopped|it stopped raining}|{the rain stopped|it stopped raining} ;so we went {outside|out} and played soccer
+h|나는 너무 피곤해서, 저녁을 먹지 않고 잤다.|tired,eat,dinner,go to bed|I was {so|too|very} tired ;so I {did not {eat|have} dinner and went to bed|went to bed without {eating |having |}dinner}|I {did not {eat|have} dinner and went to bed|went to bed without {eating |having |}dinner} @because I was {so|too|very} tired
+h|그가 거짓말을 했기 때문에, 그의 엄마는 화가 났고, 그에게 말하지 않았다.|lie,mom,angry,talk|his mom was angry and did not {talk|speak} to him @because he {lied|told a lie}|he {lied|told a lie} ;so his mom was angry and did not {talk|speak} to him
+h|그 문제는 어렵지만, 재미있기 때문에, 나는 포기하지 않을 것이다.|problem,difficult,fun,will,give up|the {problem|question} is {difficult|hard} ;but I {will not|am not going to} give up @because it is {fun|interesting}
+#? when 또는 while 을 쓸 것
+#- when while
+#! when 은 「~할 때」, while 은 「~하는 동안」이에요. 뒤에 오면 콤마가 없고, 문장 맨 앞에 오면 뒤에 콤마를 써요.
+e|내가 집에 왔을 때, 엄마는 요리하고 계셨다.|come home,mom,cook|{my |}mom was cooking @when I came home
+e|그녀가 문을 열었을 때, 개가 뛰어나갔다.|open,door,dog,run out|the dog ran {out|outside} @when she opened the door
+e|나는 어렸을 때, 부산에 살았다.|young,live,in Busan|I lived in Busan @when I was {young|little|a child}
+e|네가 자는 동안, 나는 책을 읽었다.|sleep,read,book|I read {a|the} book @while you {were sleeping|slept}
+e|비가 올 때, 나는 집에 머문다.|rain,stay,home|I stay {at |}home @when it rains
+e|우리가 도착했을 때, 비가 왔다.|arrive,rain|it {rained|was raining|was rainy} @when we arrived
+e|그는 슬플 때, 음악을 듣는다.|sad,listen to,music|he listens to music @when he is sad
+e|내가 공부하는 동안, 내 동생은 놀았다.|study,brother,play|my yb/ {brother|sister} {played|was playing} @while I {was studying|studied}
+n|내가 방을 청소하는 동안, Syd는 그녀에게 말하고 있었다.|clean,room,talk to|Syd was {talking|speaking} to her @while I was cleaning {the|my} room
+n|Tom이 자는 동안, 그의 친구들은 영화를 보고 있었다.|sleep,friends,watch,movie|his friends were watching a/ movie @while Tom was sleeping
+n|내가 전화했을 때, 너는 무엇을 하고 있었니?|call,do|what were you doing when I called {|you}?|when I called {you|}, what were you doing?
+n|우리는 저녁을 먹는 동안, 음악을 들었다.|eat,dinner,listen to,music|we {listened|were listening} to music @while we {were eating|were having|ate|had} dinner
+n|나의 아빠가 운전하실 때, 나는 항상 안전벨트를 맨다.|dad,drive,always,wear,seat belt|I always wear {a|my} seat belt @when my dad drives
+n|네가 길을 건널 때, 조심해라.|cross,street,be careful|be careful @when you cross the {street|road}
+n|그 아이가 넘어졌을 때, 그는 울지 않았다.|child,fall down,cry|{he|the child} did not cry @when {the child|he} fell {down|}
+n|내가 요리하는 동안, 너는 탁자를 닦을 수 있니?|cook,can,clean,table|can you clean the table while I {cook|am cooking}?|while I {cook|am cooking}, can you clean the table?
+n|나는 피곤할 때, 따뜻한 우유를 마신다.|tired,drink,warm milk|I drink warm milk @when I am tired
+n|내 형은 열 살이었을 때, 피아노를 배웠다.|brother,ten,learn,piano|my ob/ brother learned {|to play }the piano @when he was ten {|years old}
+h|내가 버스를 기다리는 동안, 비가 오기 시작했다.|wait for,bus,start,rain|it {started|began} {to rain|raining} @while I was waiting for {the|a} bus
+h|선생님이 들어오셨을 때, 학생들은 조용했지만, Tom은 웃고 있었다.|teacher,come in,students,quiet,laugh|the students were quiet @when the teacher {came in|entered} ;but Tom was {laughing|smiling}
+h|엄마가 요리하시는 동안, 나는 방을 청소했고, 내 여동생은 놀았다.|mom,cook,clean,room,sister,play|I cleaned {the|my} room ;and my yb/ sister {played|was playing} while {my |}mom {was cooking|cooked}|while {my |}mom {was cooking|cooked}, I cleaned {the|my} room ;and my yb/ sister {played|was playing}
+#? after 또는 before 를 쓸 것
+#- after before
+#! after 는 「~한 후에」, before 는 「~하기 전에」예요. 뒤에 S + V 를 써요. 문장 맨 앞에 오면 뒤에 콤마를 써요.
+e|나는 저녁을 먹은 후에, 설거지를 했다.|eat,dinner,wash,the dishes|I {washed|did} the dishes @after I {ate|had} dinner|I {washed|did} the dishes %after {eating |having |}dinner
+e|너는 먹기 전에, 손을 씻어야 한다.|eat,must,wash,hands|you must/ wash your hands @before you eat|you must/ wash your hands %before eating
+e|그녀는 자기 전에, 책을 읽는다.|go to bed,read,book|she reads {a book|books} @before she {goes to bed|sleeps|goes to sleep}|she reads {a book|books} %before {going to bed|sleeping|going to sleep|bed}
+e|학교가 끝난 후에, 우리는 축구를 했다.|school,finish,play,soccer|we played soccer @after school {finished|ended|was over}|we played soccer %after school
+e|나는 숙제를 끝낸 후에, TV를 봤다.|finish,homework,watch,TV|I watched {|the }TV @after I finished my homework|I watched {|the }TV %after finishing my homework
+e|비가 오기 전에, 우리는 집에 왔다.|rain,come,home|we {came|got} home @before it rained
+e|그가 떠난 후에, 그녀는 울었다.|leave,cry|she cried @after he left
+e|나는 나가기 전에, 창문을 닫았다.|go out,close,window|I closed the {window|windows} @before I went out|I closed the {window|windows} %before going out
+n|너는 문을 열기 전에, 노크해야 한다.|open,door,should,knock|you {should|must|have to} knock @before you open the door|you {should|must|have to} knock %before opening the door
+n|그 가게는 우리가 도착하기 전에 문을 닫았다.|store,close,arrive|the store closed @before we arrived|the store was closed @before we arrived
+n|나는 옷을 입은 후에, 아침을 먹는다.|get dressed,eat,breakfast|I {eat|have} breakfast @after I get dressed|I {eat|have} breakfast %after getting dressed
+n|나의 부모님이 돌아오신 후에, 우리는 저녁을 먹을 것이다.|parents,come back,will,eat,dinner|we will/are {eat|have} dinner @after my/ parents come back
+n|그 영화가 시작하기 전에, 나는 팝콘을 샀다.|movie,start,buy,popcorn|I bought {some |}popcorn @before the movie started
+n|비가 그친 후에, 하늘은 맑아졌다.|rain,stop,sky,get,clear|the sky {got|became} clear @after {the rain stopped|it stopped raining}
+n|그는 시험을 보기 전에, 매우 긴장했다.|take,test,very,nervous|he was very/ nervous @before he took {the|a} test|he was very/ nervous %before {taking |}{the|a} test
+n|네가 집에 온 후에, 나에게 전화해 줄 수 있니?|come home,can,call|can you call me after you {come|get} home?|after you {come|get} home, can you call me?
+n|나의 할아버지는 신문을 읽으신 후에, 산책을 하신다.|grandfather,read,newspaper,take a walk|my grandfather {takes a walk|goes for a walk} @after he reads {the|a} newspaper|my grandfather {takes a walk|goes for a walk} %after reading {the|a} newspaper
+h|나는 샤워를 한 후에, 머리를 말리고, 옷을 입었다.|take a shower,dry,hair,get dressed|I dried my hair and got dressed @after I took a shower|I dried my hair and got dressed %after taking a shower
+h|네가 그 케이크를 먹기 전에, 우리는 사진을 찍어야 하지만, 나는 카메라가 없다.|eat,cake,should,take a picture,have,camera|we {should|must|have to} take {a picture|pictures} @before you eat the cake ;but I {do not have a camera|have no camera}
+h|그는 그 편지를 읽은 후에, 울었고, 아무 말도 하지 않았다.|read,letter,cry,say,anything|he cried and {did not say anything|said nothing} @after he read the letter|he cried and {did not say anything|said nothing} %after reading the letter
+#? until 또는 if 를 쓸 것
+#- until if
+#! until 은 「~할 때까지」, if 는 「만약 ~하면」이에요. if 뒤에는 앞으로의 일이라도 현재로 써요.
+e|내가 돌아올 때까지, 여기서 기다려라.|come back,wait,here|wait here until I {come|get} back|until I {come|get} back, wait here
+e|네가 피곤하면, 쉬어도 된다.|tired,can,rest|you {can|may} {rest|take a rest|get some rest} @if you are tired
+e|비가 오면, 우리는 가지 않을 것이다.|rain,will,go|we {will not|are not going to} go @if it rains
+e|나는 어두워질 때까지, 놀았다.|get,dark,play|I played until it {got|became|was} dark|until it {got|became|was} dark, I played
+e|네가 원하면, 너는 내 펜을 쓸 수 있다.|want,can,use,pen|you {can|may} use my pen @if you want {|to}
+e|그녀는 잠들 때까지, 노래했다.|fall asleep,sing|she sang until she fell asleep|until she fell asleep, she sang
+e|네가 열심히 공부하면, 너는 그 시험에 합격할 것이다.|study,hard,will,pass,test|you will/are pass the test @if you study hard
+n|버스가 올 때까지, 우리는 노래를 불렀다.|bus,come,sing,songs|we sang {songs|a song} until the bus came|until the bus came, we sang {songs|a song}
+n|내일 날씨가 좋으면, 우리는 캠핑을 갈 것이다.|weather,good,tomorrow,will,go camping|we will/are go camping @if the weather is {good|nice|fine} tomorrow|we will/are go camping tomorrow @if the weather is {good|nice|fine}
+n|네가 배고프지 않으면, 너는 먹을 필요가 없다.|hungry,have to,eat|you do not have to eat @if you are not hungry
+n|그 가게가 문을 열 때까지, 그 남자는 밖에 서 있었다.|store,open,man,stand,outside|the man {stood|was standing} outside until the store opened|until the store opened, the man {stood|was standing} outside
+n|네가 나를 도와주면, 나는 너에게 아이스크림을 사 줄 것이다.|help,will,buy,ice cream|I will/am buy {you {an |some |}ice cream|{an |some |}ice cream for you} @if you help me
+n|나는 숙제를 끝낼 때까지, 자지 않을 것이다.|finish,homework,will,sleep|I {will not|am not going to} {sleep|go to bed|go to sleep} until I finish my homework|until I finish my homework, I {will not|am not going to} {sleep|go to bed|go to sleep}
+n|네가 그를 보면, 그에게 나에게 전화하라고 말해 줘.|see,tell,call|tell him to call me @if you see him
+n|그녀는 그녀의 아들이 돌아올 때까지, 기다렸다.|son,come back,wait|she waited until her son came back|until her son came back, she waited
+n|네가 내 자전거를 빌리고 싶으면, 나에게 물어봐라.|want,borrow,bike,ask|ask me @if you want to borrow my bike
+h|네가 지금 떠나지 않으면, 너는 기차를 놓칠 것이고, 늦을 것이다.|leave,now,will,miss,train,late|you will/are miss the train and be late @if you do not leave now|you will/are miss the train and will be late @if you do not leave now
+h|나는 열이 내릴 때까지, 침대에 누워 있어야 했다.|fever,go down,have to,stay in bed|I had to {stay|lie|be} in bed until {my|the} fever went down|until {my|the} fever went down, I had to {stay|lie|be} in bed
+h|그 약이 너무 쓰면, 물을 마셔도 되지만, 주스는 안 된다.|medicine,too,bitter,can,drink,water,juice|you {can|may} drink {some |}water ;but you {can|may|must|should} not drink {|the |any }juice @if the medicine is too bitter|if the medicine is too bitter, you {can|may} drink {some |}water ;but you {can|may|must|should} not drink {|the |any }juice|if the medicine is too bitter, you {can|may} drink {some |}water but not {|the |any }juice
+h|비가 멈출 때까지, 우리는 여기에 있을 수 있니?|rain,stop,can,stay,here|can we {stay|be} here until {the rain stops|it stops raining}?|until {the rain stops|it stops raining}, can we {stay|be} here?
+#? 알맞은 접속사를 골라 쓸 것
+#- and but or so because when while after before until if
+#! 우리말을 보고 어떤 접속사인지 먼저 정하세요. 접속사가 문장 맨 앞에 오면, 그 덩어리가 끝나는 곳에 콤마를 써요.
+e|나는 노래를 못하지만, 음악을 좋아한다.|can,sing,like,music|I can not sing &but(I) like music
+e|네가 나를 부르면, 내가 갈 것이다.|call,will,go|I will/am {go|come} @if you call me
+e|나는 우산이 없어서, 비에 젖었다.|have,umbrella,get wet|I {did not have an umbrella|had no umbrella} ;so I got wet {|in the rain}|I got wet {|in the rain} @because I {did not have an umbrella|had no umbrella}
+e|그녀는 학교에 가기 전에, 우유를 마신다.|go,school,drink,milk|she drinks {|some |the }milk @before she goes to school|she drinks {|some |the }milk %before going to school
+e|그는 나를 봤을 때, 웃었다.|see,smile|he {smiled|laughed} @when he saw me
+n|나는 문을 닫았지만, 창문을 닫는 것을 잊었다.|close,door,forget,window|I closed the door &but(I) forgot to close the {window|windows}
+n|내가 샤워하는 동안, 전화가 울렸다.|take a shower,phone,ring|the phone rang @while I was {taking a shower|showering}
+n|그 책은 두꺼웠기 때문에, 나는 그것을 하루 만에 끝낼 수 없었다.|book,thick,finish,in a day|the book was thick ;so I could not finish it in {a|one} day|I could not finish {it|the book} in {a|one} day @because {the book|it} was thick
+n|우리가 그 섬에 도착한 후에, 우리는 호텔을 찾았다.|arrive,on the island,look for,hotel|we {looked for|found} a/ hotel @after we arrived {on|at|in} the island
+n|네가 답을 알 때까지, 계속 생각해라.|know,answer,keep thinking|keep thinking until you know the {answer|answers}|until you know the {answer|answers}, keep thinking
+n|너는 이것을 먹거나 저것을 먹을 수 있다.|can,eat,this,that|you can eat this or that|you can eat this or eat that|you can eat this {one |}or that {one|}|you can eat this ;or you can eat that
+n|나의 개는 늙었지만, 아직 빨리 달릴 수 있다.|dog,old,still,run,fast|my dog is old &but(it) can still run {fast|quickly}|my dog is old ;but he can still run {fast|quickly}
+n|내가 열네 살이 되면, 나는 휴대전화를 가질 것이다.|become,fourteen,will,have,phone|I will/am {have|get} a phone @when I {become|am|turn} fourteen {|years old}|I will/am {have|get} a phone @if I {become|am|turn} fourteen {|years old}
+n|그 문은 잠겨 있어서, 우리는 창문으로 들어갔다.|door,locked,go in,through the window|the door was locked ;so we {went in|entered|came in} through {the|a} window|we {went in|entered|came in} through {the|a} window @because the door was locked
+h|나는 아팠지만, 중요한 시험이 있었기 때문에, 학교에 갔다.|sick,important test,go,school|I was sick ;but I went to school @because {I had an important test|there was an important test}
+h|네가 일찍 일어나면, 우리는 아침을 먹고, 해변에 갈 수 있다.|get up,early,can,eat,breakfast,go,beach|we can {eat|have} breakfast and go to the beach @if you {get|wake} up early
+h|그가 도착했을 때, 기차는 이미 떠나서, 그는 버스를 탔다.|arrive,train,already,leave,take,bus|the train had already left @when he arrived ;so he took {the|a} bus|the train {already left|left already} @when he arrived ;so he took {the|a} bus
+h|나는 저녁을 먹기 전에, 숙제를 하고, 방을 청소했다.|eat,dinner,do,homework,clean,room|I did my homework and cleaned {the|my} room @before I {ate|had} dinner|I did my homework and cleaned {the|my} room %before {eating |having |}dinner
+h|눈이 오고 있었기 때문에, 그는 천천히 운전했지만, 늦지 않았다.|snow,drive,slowly,late|he drove slowly @because it was {snowing|snowy} ;but he was not late|it was {snowing|snowy} ;so he drove slowly ;but he was not late
+e|그는 부유하지만 행복하지 않다.|rich,happy|he is rich but {is |}not happy|he is rich ;but he is not happy
+e|나는 손을 씻은 후에, 간식을 먹었다.|wash,hands,eat,snack|I {ate|had} {a snack|snacks|some snacks} @after I washed my hands|I {ate|had} {a snack|snacks|some snacks} %after washing my hands
+n|나의 엄마는 요리하는 동안, 라디오를 들으신다.|mom,cook,listen to,radio|my mom listens to the radio @while she {cooks|is cooking}|my mom listens to the radio while cooking
+n|너는 추우면, 창문을 닫아도 된다.|cold,can,close,window|you {can|may} close the {window|windows} @if you are cold
+n|나는 그 문제를 풀려고 노력했지만, 너무 어려웠다.|try,solve,problem,too,difficult|I tried to solve the {problem|question} ;but it was too {difficult|hard}
+n|선생님이 이름을 부르실 때, 손을 들어라.|teacher,call,name,raise,hand|raise your hand @when {the|your} teacher calls your name
+n|그 고양이는 배고파서, 계속 울었다.|cat,hungry,keep crying|the cat was hungry ;so it kept crying|the cat was hungry ;so {he|she} kept crying|the cat kept crying @because it was hungry
+n|우리는 손님들이 오기 전에, 집을 청소했다.|guests,come,clean,house|we cleaned {the|our} house @before {the|our|} guests came
+n|너는 여름을 더 좋아하니, 아니면 겨울을 더 좋아하니?|like,better,summer,winter|do you like summer {better |more |}or winter {better|more|}?|which do you like {better|more}, summer or winter?|do you like summer {better|more} ;or do you like winter {better|more}?
+n|내가 어른이 될 때까지, 나는 이 마을에 살 것이다.|become,adult,will,live,in this town|I will/am live in this {town|village} until I {become|am} an adult|until I {become|am} an adult, I will/am live in this {town|village}
+n|그 개가 짖었기 때문에, 그 도둑은 도망갔다.|dog,bark,thief,run away|the thief ran away @because the dog barked|the dog barked ;so the thief ran away
+n|나는 그 책을 읽은 후에, 친구에게 그것을 주었다.|read,book,give,friend|I gave {it|the book} to {my|a} friend @after I read {the book|it}|I gave {it|the book} to {my|a} friend %after reading {the book|it}|I gave {my|a} friend the book @after I read it
+n|Ben은 수영은 할 수 있지만, 다이빙은 할 수 없다.|can,swim,dive|Ben can swim &but(he) can not dive
+n|네가 이 버튼을 누르면, 문이 열릴 것이다.|press,button,door,will,open|the door {will|is going to} open @if you {press|push} this button
+n|그녀는 일을 하고, 두 아이를 돌본다.|work,take care of,two children|she works &and(she) {takes care of|looks after} two children
+h|내가 어렸을 때, 나는 어둠을 무서워했기 때문에, 불을 켜고 잤다.|young,afraid of,the dark,sleep,with the light on|when I was {young|little|a child}, I slept with the {light|lights} on because I was {afraid|scared} of the dark|when I was {young|little|a child}, I was {afraid|scared} of the dark ;so I slept with the {light|lights} on|I was {afraid|scared} of the dark when I was {young|little|a child} ;so I slept with the {light|lights} on
+h|우리가 게임에서 이긴 후에, 코치는 우리에게 피자를 사 주셨고, 우리는 행복했다.|win,game,coach,buy,pizza,happy|{the|our} coach bought {us pizza|us a pizza|us some pizza|pizza for us|some pizza for us} @after we won the {game|match} ;and we were happy
+h|네가 길을 모르면, 너는 경찰관에게 물어보거나 지도를 볼 수 있다.|know,way,can,ask,police officer,look at,map|you can ask a police officer or look at {a|the} map @if you do not know the way
+h|그는 매우 바빴지만, 내가 도움이 필요했을 때, 나를 도와주었다.|very,busy,need,help|he was very/ busy ;but he helped me when I needed {his |}help|he was very/ busy but helped me when I needed {his |}help|he was very/ busy ;but when I needed {his |}help, he helped me
+h|나는 비가 그칠 때까지, 도서관에서 책을 읽었고, 집에 걸어갔다.|rain,stop,read,library,walk,home|I read {a book|books} {in|at} the library until {the rain stopped|it stopped raining}{, and I| and} walked home|until {the rain stopped|it stopped raining}, I read {a book|books} {in|at} the library{, and I| and} walked home
+h|너는 왜 저녁을 먹기 전에 간식을 먹었니?|eat,snack,dinner|why did you {eat|have} {a snack|snacks} before you {ate|had} dinner?|why did you {eat|have} {a snack|snacks} before {dinner|eating dinner|having dinner}?
+h|그녀가 전화를 받지 않으면, 나는 그녀의 집에 갈 것이고, 문을 두드릴 것이다.|answer the phone,will,go,house,knock on,door|I will/am go to her {house|home} and knock on the door @if she does not answer the phone|if she does not answer the phone, I will/am go to her {house|home} ;and I will/am knock on the door
+h|내가 신발을 신는 동안, 내 친구들은 이미 떠났고, 나는 혼자 걸어야 했다.|put on,shoes,friends,already,leave,have to,walk,alone|while I was putting on my shoes, my friends {had |}already left ;and I had to walk alone|my friends {had |}already left while I was putting on my shoes ;and I had to walk alone|while I was putting my shoes on, my friends {had |}already left ;and I had to walk alone

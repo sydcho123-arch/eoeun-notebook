@@ -1,0 +1,160 @@
+#? can 또는 may 를 쓸 것
+#! can 은 「~할 수 있다」, may 는 「~해도 된다 · ~일지도 모른다」예요. 부탁이나 허락을 물을 때는 조동사를 맨 앞에 써요.
+e|내 형은 기타를 아주 잘 칠 수 있다.|brother,play,guitar|my ob/ brother can play the guitar very/ well
+e|너는 여기에 네 가방을 두어도 된다.|leave,bag,here|you may/ {leave|put} your bag here
+e|제가 이 의자에 앉아도 되나요?|sit,on this chair|mayq/ I sit {on|in} this chair?
+e|그 편집자는 장면들의 순서를 바꿀 수 있다.|editor,change,order of scenes|the editor can change the order of the/ scenes
+e|이 가방을 옮겨 주시겠어요?|carry,this bag|{can|could} you {please |}{carry|move} this bag {|for me}?|{can|could} you {carry|move} this bag {|for me}{,|} please?
+e|내일 눈이 올지도 모른다.|snow,tomorrow|it might/ snow #tomorrow
+e|그녀는 아직 도서관에 있을지도 모른다.|still,in the library|she {may|might} still be {in|at} the library|she {still may|still might} be {in|at} the library
+e|너는 Chefchaouen에서 아름다운 일출을 볼 수 있다.|see,beautiful sunrise|you can {see|watch} {a|the} beautiful sunrise #in Chefchaouen
+n|그 아기는 아직 걸을 수 없지만, 앉을 수는 있다.|baby,walk,yet,sit|the baby can not walk yet ;but {he|she|it} can sit {|up|down}|the baby can not walk yet but can sit {|up|down}
+n|제가 그 곰의 사진을 찍어도 될까요?|take a picture,bear|mayq/ I take {a picture|pictures} of the bear?
+n|나는 어제 그 노인을 잡을 수 없었다.|catch,old man,yesterday|I could not catch the old man #yesterday
+n|비가 오면, 우리는 집에 머무를지도 모른다.|rain,stay home|we might/ stay {at|} home @if it rains
+n|누가 이 어려운 문제를 풀 수 있니?|solve,difficult problem|who can solve this {difficult|hard} {problem|question}?
+n|너는 숙제를 끝낸 후에 컴퓨터 게임을 해도 된다.|finish,homework,play computer games|you may/ play computer games @after you finish your homework|you may/ play computer games %after finishing your homework
+n|내 남동생은 혼자 신발 끈을 맬 수 없다.|tie,shoelaces,alone|my yb/ brother can not tie his {shoelaces|shoes} {alone|by himself}
+n|그 새로운 학생은 우리의 이름들을 모를지도 모른다.|new student,know,names|the new student {may|might} not know our names
+n|저를 조금 더 기다려 주실 수 있나요?|wait for,a little longer|{can|could} you {please |}wait for me {a little|a bit} longer?|{can|could} you wait for me {a little|a bit} longer{,|} please?
+n|Emma는 다섯 살 때 자전거를 탈 수 있었다.|ride,when,five|Emma could ride {a bike|bikes} @when she was five {|years old}
+n|그 가게는 일요일마다 닫혀 있을지도 모른다.|store,closed,Sunday|the store might/ be closed on {Sundays|Sunday}|on {Sundays|Sunday}{,|} the store might/ be closed|the store might/ be closed every Sunday
+n|제가 여기에 음식을 가져와도 되나요?|bring,food,here|mayq/ I bring {|some|my} food here?
+n|우리는 그 산의 꼭대기에서 바다를 볼 수 있다.|see,sea,top of the mountain|we can see the {sea|ocean} {from|at|on} the top of the mountain|{from|at|on} the top of the mountain{,|} we can see the {sea|ocean}
+n|너의 여동생은 중국어를 읽고 쓸 수 있니?|read,write,Chinese|can your yb/ sister read and write Chinese?
+h|그 문이 잠겨 있어서, 우리는 그 건물에 들어갈 수 없었다.|locked,enter,building|the door was locked ;so we could not {enter|go into|get into} the building|we could not {enter|go into|get into} the building @because the door was locked
+h|그는 아플지도 모르지만, 학교에 올 것이다.|sick,come to school|he might/ be sick ;but he will/is come to school|he might/ be sick but will/is come to school
+h|네가 원한다면, 너는 내 자전거를 빌려도 된다.|want,borrow,bike|you may/ borrow my bike @if you want {|to}
+h|나는 수영을 잘할 수 없지만, 물에서 노는 것을 좋아한다.|swim well,like,play in the water|I can not swim well &but(I) like {to play|playing} in the water
+h|너는 이 버튼으로 무엇을 할 수 있니?|do,with this button|what can you do with this button?
+h|제가 이 방의 창문들을 모두 열어도 될까요?|open,all the windows|mayq/ I open all {|of} the windows {in|of} this room?
+h|그 영화가 너무 길지도 모르니, 우리는 간식을 좀 사도 된다.|movie,too long,buy,snacks|the movie might/ be too long ;so we may/ buy {some|} snacks
+h|그는 다리가 부러져서, 축구를 할 수 없었다.|break,leg,play soccer|he broke his leg ;so he could not play soccer|he could not play soccer @because he broke his leg
+#? must · have to · should 중에서 쓸 것
+#! must · have to 는 「꼭 ~해야 한다」, should 는 「~하는 게 좋다」예요. 어제 일이면 had to, 앞으로의 일이면 will have to 를 써요.
+e|우리는 월요일마다 교복을 입어야 한다.|wear,school uniforms,Monday|we must/ wear {|our} school uniforms on Mondays|we must/ wear {a|our} school uniform on Mondays|on Mondays{,|} we must/ wear {|our} school uniforms|we must/ wear {|our} school uniforms every Monday
+e|너는 입장료를 내야 한다.|pay,entrance fee|you must/ pay the entrance fee
+e|그녀는 지금 약을 먹어야 한다.|take,medicine|she musts/ take {the|her|some|} medicine #now
+e|너는 의사를 만나 보는 게 좋다.|see,doctor|you should {see|go see|visit|go to} {a|the} doctor
+e|자전거를 탈 때, 너는 헬멧을 써야 한다.|wear,helmet,ride|you must/ wear {a|your} helmet @when you ride {a|your} bike
+e|나는 어제 그 버스를 기다려야 했다.|wait for,bus,yesterday|I had to wait for the bus #yesterday
+e|그는 매일 바이올린을 연습해야 한다.|practice,violin,every day|he musts/ practice the violin {every day|each day}
+e|우리는 도서관에서 조용히 해야 한다.|quiet,library|we must/ be quiet in the library|in the library{,|} we must/ be quiet
+n|너의 형은 토요일마다 일해야 하니?|brother,work,Saturday|does your ob/ brother have to work on {Saturdays|Saturday}?|does your ob/ brother have to work every Saturday?|must your ob/ brother work {on Saturdays|every Saturday}?
+n|우리는 그 기차를 놓치지 않기 위해 서둘러야 한다.|hurry,miss,train|we must/ hurry {not to|in order not to|so as not to} miss the train|{in order not to|so as not to|not to} miss the train, we must/ hurry
+n|너는 어젯밤에 그 방을 청소해야 했니?|clean,room,last night|did you have to clean the room last night?
+n|나는 내일 일찍 일어나야 할 것이다.|will,get up,early|I {will have|am going to have} to {get|wake} up early #tomorrow
+n|너는 네 부모님과 이 문제에 대해 이야기하는 게 좋다.|talk about,problem,parents|you should {talk|speak} {about this problem {with|to} your parents|{with|to} your parents about this problem}
+n|방문객들은 그 문에서 신발을 벗어야 한다.|visitors,take off,shoes|{the|} visitors must/ take off {their|} shoes at the door|{the|} visitors must/ take their shoes off at the door
+n|Jennifer는 하루에 세 번 그 돌고래들에게 먹이를 줘야 한다.|feed,dolphins,three times a day|Jennifer musts/ feed the dolphins three times a day|three times a day{,|} Jennifer musts/ feed the dolphins
+n|우리는 몇 시에 공항에 도착해야 하니?|what time,arrive,airport|what time {do we have to|should we|must we} {arrive at|get to} the airport?|when {do we have to|should we|must we} {arrive at|get to} the airport?
+n|내 부모님은 지난 일요일에 일하셔야 했다.|parents,work,last Sunday|my parents had to work #last Sunday
+n|너는 그 이야기를 믿기 전에 생각하는 게 좋다.|think,believe,story|you should think @before you believe the story|you should think %before believing the story
+n|그 배우는 이 장면을 위해 말을 타야 했다.|actor,ride a horse,scene|the actor had to ride a horse for this scene|for this scene{,|} the actor had to ride a horse
+n|모든 사람은 그 규칙들을 따라야 한다.|everyone,follow,rules|everyone musts/ follow the rules|all {|the} people must/ follow the rules
+n|네가 피곤하면, 일찍 자는 게 좋다.|tired,go to bed,early|you should {go to bed|sleep|go to sleep} early @if you are tired
+n|제가 오늘 이 보고서를 끝내야 하나요?|finish,report,today|{do I have to|must I|should I} finish this report today?
+h|버스가 오지 않아서, 나는 집까지 걸어가야 했다.|bus,come,walk home|the bus did not come ;so I had to walk {|back} home|I had to walk {|back} home @because the bus did not come
+h|너는 비싼 것을 사기 전에 두 번 생각해야 한다.|think twice,something expensive|you must/ think twice @before you buy something expensive|you must/ think twice %before buying something expensive
+h|나는 놀고 싶었지만, 내 여동생을 돌봐야 했다.|want,play,take care of|I wanted to play &but(I) had to {take care of|look after} my yb/ sister
+h|네가 가수가 되고 싶다면, 너는 매일 노래하는 것을 연습해야 한다.|become,singer,practice singing|you must/ practice singing {every day|each day} @if you want to {become|be} a singer
+h|그 아이는 열이 있으니, 우리는 의사에게 전화하는 게 좋다.|have a fever,call,doctor|the child has a fever ;so we should call {a|the} doctor|we should call {a|the} doctor @because the child has a fever
+h|내 할머니가 아프셔서, 우리는 여행을 취소해야 했다.|sick,cancel,trip|my grandmother was sick ;so we had to cancel {the|our} trip|we had to cancel {the|our} trip @because my grandmother was sick
+h|그 의사는 내가 물을 더 많이 마셔야 한다고 말했다.|say,drink,more water|the doctor said that/ I {should|must|had to|have to} drink more water
+h|너는 왜 그렇게 일찍 떠나야 했니?|leave,so early|why did you have to leave so early?
+#? must not 또는 don't have to 를 쓸 것 (주어에 맞게)
+#! must not 은 「~하면 안 된다」, don't have to 는 「~할 필요가 없다」예요. 뜻이 완전히 달라요.
+e|너는 박물관에서 플래시를 쓰면 안 된다.|use,flash,museum|you mustnt/ use {the|a|} flash {in|at} the museum
+e|우리는 오늘 서두를 필요가 없다.|hurry,today|we do not have to hurry #today
+e|너는 복도에서 뛰면 안 된다.|run,hallway|you mustnt/ run in the hallway
+e|그는 교복을 입을 필요가 없다.|wear,school uniform|he does not have to wear a school uniform
+e|승객들은 버스에서 크게 말하면 안 된다.|passengers,talk loudly,bus|{the|} passengers mustnt/ {talk|speak} {loudly|loud} on {the|a} bus
+e|너는 그 시험에 대해 걱정할 필요가 없다.|worry about,test|you do not have to worry about the test
+n|너는 동물들에게 쓰레기를 던지면 안 된다.|throw,trash,animals|you mustnt/ throw {the|any|} trash at {the|} animals
+n|학교가 점심을 주기 때문에, 우리는 점심을 가져올 필요가 없다.|give us lunch,bring|we do not have to bring {|our} lunch @because the school gives us lunch|the school gives us lunch ;so we do not have to bring {|our} lunch
+n|너는 이 방에서 아무것도 만지면 안 된다.|touch,anything,room|you mustnt/ touch anything in this room
+n|내 여동생은 비 오는 날에 도서관에 갈 필요가 없다.|library,on rainy days|my yb/ sister does not have to go to the library on rainy days|on rainy days{,|} my yb/ sister does not have to go to the library
+n|너는 신호등이 빨간색일 때 길을 건너면 안 된다.|cross,street,light,red|you mustnt/ cross the {street|road} @when the light is red
+n|나는 어제 일찍 일어날 필요가 없었다.|get up,early,yesterday|I did not have to {get|wake} up early #yesterday
+n|네 친구들은 그 표값을 낼 필요가 없다.|pay for,tickets|your friends do not have to pay for the {tickets|ticket}
+n|너는 네 비밀번호를 누구에게도 말하면 안 된다.|tell,anyone,password|you mustnt/ tell anyone your password|you mustnt/ tell your password to anyone
+n|그녀는 저녁을 요리할 필요가 없었다.|cook,dinner|she did not have to {cook|make} dinner
+n|우리는 그 돌고래들의 먹이를 먹으면 안 된다.|eat,dolphins' food|we mustnt/ eat the {dolphins'|dolphin's} food
+n|아이들은 강 근처에서 놀면 안 된다.|children,play,near the river|{the|} children mustnt/ play near the river
+n|너는 그의 질문들에 모두 답할 필요가 없다.|answer,all,questions|you do not have to answer all {|of} his questions
+n|우리는 수업에 늦으면 안 된다.|late,for class|we mustnt/ be late for {|the|our} {class|classes}
+n|그 선수들은 이번 주말에 연습할 필요가 없다.|players,practice,this weekend|the players do not have to practice #this weekend
+h|오늘은 일요일이니, 너는 일찍 일어날 필요가 없다.|Sunday,get up,early|{it is|today is} Sunday {|today} ;so you do not have to {get|wake} up early|you do not have to {get|wake} up early @because {it is|today is} Sunday
+h|강이 위험하기 때문에, 우리는 그 강에서 수영하면 안 된다.|river,dangerous,swim|we mustnt/ swim in the river @because {it|the river} is dangerous|the river is dangerous ;so we mustnt/ swim in {it|the river}
+h|너는 그것을 살 필요는 없지만, 한번 입어 봐야 한다.|buy,try on|you do not have to buy it ;but you must/ try it on|you do not have to buy it but must/ try it on
+h|너는 그림들을 봐도 되지만, 그것들을 만지면 안 된다.|look at,paintings,touch|you may/ look at the {paintings|pictures} ;but you mustnt/ touch them|you may/ look at the {paintings|pictures} but mustnt/ touch them
+h|그가 이미 숙제를 끝냈기 때문에, 그는 오늘 밤 공부할 필요가 없다.|already,finish,homework,study|he does not have to study #tonight @because he {|has} already finished his homework|he {|has} already finished his homework ;so he does not have to study #tonight
+h|아기가 자고 있을 때, 너는 큰 소리를 내면 안 된다.|baby,sleep,make a loud noise|you mustnt/ make {a loud noise|loud noises|any loud noise|any loud noises} @when the baby is sleeping
+h|우리는 저 줄에서 기다릴 필요가 없었기 때문에, 매우 기뻤다.|wait in that line,happy|we were very/ happy @because we did not have to wait in that line|we did not have to wait in that line ;so we were very/ happy
+#? used to 를 쓸 것
+#! used to + v 는 「예전에 ~했었다(지금은 아니다)」예요. 묻거나 부정할 때는 did 를 쓰니까 use to 가 돼요.
+e|나는 예전에 학교에 걸어서 갔다.|walk to school|I used to walk to school|I used to go to school on foot
+e|우리는 예전에 매일 축구를 했었다.|play soccer,every day|we used to play soccer {every day|each day}
+e|내 삼촌은 예전에 서울에 살았었다.|uncle,live,Seoul|my uncle used to live in Seoul
+e|김 선생님은 예전에 우리 학교에서 가르치셨다.|Mr. Kim,teach,at our school|{Mr. Kim|Mr Kim|Ms. Kim|Ms Kim} used to teach {at|in} {our|my} school
+e|그녀는 예전에 피아노를 쳤었다.|play,piano|she used to play the piano
+e|여기에 예전에 작은 도서관이 있었다.|there,small library,here|there used to be a {small|little} library here|here{,|} there used to be a {small|little} library
+e|가난한 노동자들이 예전에 이 지역에 살았었다.|poor workers,area|{the|} poor workers used to live in this area
+e|나의 할머니는 예전에 김치를 만드셨다.|grandmother,make kimchi|my grandmother used to make {|the} kimchi
+n|Tom은 예전에 서울에 살았지만, 지금은 제주에 산다.|live,Seoul,Jeju|Tom used to live in Seoul ;but {now he lives in Jeju|he lives in Jeju now|now, he lives in Jeju}|Tom used to live in Seoul but {now lives in Jeju|lives in Jeju now}
+n|너는 예전에 이 근처에 살았었니?|live,near here|did you use to live near here?
+n|내 집 근처에 예전에 강이 하나 있었다.|there,river,near|there used to be a river near my {house|home}|near my {house|home}{,|} there used to be a river
+n|그는 예전에 채소를 먹지 않았었다.|eat,vegetables|he did not use to eat {|any} vegetables|he used not to eat {|any} vegetables
+n|우리 가족은 여름마다 그 섬을 방문했었다.|family,visit,island,every summer|my/ family used to visit the island {every|each} summer|{every|each} summer{,|} my/ family used to visit the island
+n|나는 어렸을 때 뱀을 무서워했었다.|afraid of,snakes,young|I used to be {afraid|scared} of {|the} snakes @when I was {young|little|a child}
+n|이 카페는 예전에 은행이었다.|cafe,bank|this cafe used to be a bank
+n|사람들은 예전에 말을 타고 여행했었다.|people,travel,on horses|{the|} people used to travel {on horses|by horse|on a horse|on horseback}
+n|네 아빠는 예전에 안경을 쓰셨었니?|wear,glasses|did your dad use to wear {|his} glasses?
+n|Mina는 예전에 커피를 좋아하지 않았었다.|like,coffee|Mina did not use to like {|the} coffee|Mina used not to like {|the} coffee
+n|내 형과 나는 예전에 같은 방을 썼었다.|brother,share,same room|my ob/ brother and I used to {share|use} the same room
+n|그 배우는 예전에 의사였다.|actor,doctor|the {actor|actress} used to be a doctor
+h|그 도시에는 예전에 나무가 많았지만, 지금은 건물이 많다.|there,trees,city,buildings|there used to be lots/ trees #in the city ;but {now there are lots/ buildings|there are lots/ buildings now|now, there are lots/ buildings}|the city used to have lots/ trees ;but {now it has lots/ buildings|it has lots/ buildings now|now, it has lots/ buildings}
+h|너는 어렸을 때 어디에서 놀았었니?|play,when,child|where did you use to play when you were {a child|young|little}?|when you were {a child|young|little}, where did you use to play?
+h|방문객들은 예전에 음식을 가져왔었지만, 지금은 그래서는 안 된다.|visitors,bring food,must not|{the|} visitors used to bring {|their} food ;but {now they {must not|should not|can not}|they {must not|should not|can not} now|now, they {must not|should not|can not}|they {must not|should not|can not} do that now|now they {must not|should not|can not} do that}
+h|내 여동생은 예전에 매일 밤 울었었지만, 이제는 울지 않는다.|cry,every night,anymore|my yb/ sister used to cry {every|each} night ;but she does not {|cry} anymore|my yb/ sister used to cry {every|each} night ;but {now she does not|she does not now|now she does not cry|she does not cry now}|my yb/ sister used to cry {every|each} night but does not {|cry} anymore
+h|그가 학생이었을 때, 그는 자전거를 타고 학교에 갔었다.|student,ride a bike to school|he used to {ride {a|his} bike to school|go to school by bike} @when he was a student
+h|우리는 예전에 이웃이었기 때문에, 나는 그녀를 잘 안다.|neighbors,know her well|I know her {|very} well @because we used to be neighbors|we used to be neighbors ;so I know her {|very} well
+#? 알맞은 조동사(can · may · must · have to · should · used to)를 골라 쓸 것
+#! 우리말 끝을 잘 보세요. 「~해야 한다 · ~해도 된다 · ~할 수 있다 · ~했었다」마다 조동사가 달라요.
+n|나는 예전에 빨리 달릴 수 있었지만, 지금은 그럴 수 없다.|run fast,now|I could run fast before ;but {now I can not|I can not now|now, I can not}|I used to {run|be able to run} fast ;but {now I can not|I can not now|now, I can not}|I could run fast ;but {now I can not|I can not now|now, I can not}|I used to run fast but can not now
+n|너는 여기서 수영해도 되지만, 조심해야 한다.|swim,here,careful|you may/ swim here ;but you must/ be careful|you may/ swim here but must/ be careful
+n|그 표는 비쌀지도 모르니, 우리는 돈을 모아야 한다.|ticket,expensive,save money|the {ticket|tickets} might/ be expensive ;so we must/ save {|some|our} money
+n|Sam은 한국어를 말할 수 없어서, 영어로 말해야 했다.|speak,Korean,in English|Sam could not speak Korean ;so he had to speak {in|} English|Sam had to speak {in|} English @because he could not speak Korean|Sam can not speak Korean ;so he had to speak {in|} English|Sam had to speak {in|} English @because he can not speak Korean
+n|제가 이 책을 언제 돌려줘야 하나요?|when,return,this book|when {do I have to|should I|must I} {return this book|give this book back|give back this book}?
+n|그 노인은 젊었을 때 매우 빨리 헤엄칠 수 있었다.|old man,swim,young|the old man could swim very/ {fast|quickly} @when he was young
+n|너는 그에게 사과해야 하고, 다시는 거짓말하면 안 된다.|apologize,lie,again|you must/ apologize to him ;and you mustnt/ {lie|tell a lie|tell lies} again|you must/ apologize to him and mustnt/ {lie|tell a lie|tell lies} again
+n|우리는 그 규칙을 바꿀 수 없으니, 그것을 따라야 한다.|change,rule,follow|we can not change the rule ;so we must/ follow it|we must/ follow {it|the rule} @because we can not change {the rule|it}
+n|내가 너를 어떻게 도와줄 수 있니?|how,help|how can I help you?
+n|그 소년은 예전에 수줍음을 많이 탔지만, 지금은 많은 사람 앞에서 말할 수 있다.|shy,speak,in front of many people|the boy used to be very/ shy ;but {now he can|he can now} {speak|talk} in front of {many|a lot of|lots of} people|the boy used to be {|very |so }shy ;but he can {speak|talk} in front of {many|a lot of|lots of} people now
+n|네 여동생이 무서워할지도 모르니, 너는 불을 끄면 안 된다.|scared,turn off,light|your yb/ sister might/ be {scared|afraid} ;so you mustnt/ turn off the {light|lights}|your yb/ sister might/ be {scared|afraid} ;so you mustnt/ turn the {light|lights} off|you mustnt/ {turn off the {light|lights}|turn the {light|lights} off} @because your yb/ sister might/ be {scared|afraid}
+n|그 팀은 다음 경기에서 이겨야 한다.|team,win,next game|the team musts/ win the next {game|match}
+h|그 소녀는 울음을 멈출 수 없었기 때문에, 우리는 그녀의 엄마에게 전화해야 했다.|stop crying,call|we had to call her mom @because the girl could not stop crying|the girl could not stop crying ;so we had to call her mom
+h|길이 미끄러울지도 모르니, 너는 천천히 운전하는 게 좋다.|road,slippery,drive slowly|the {road|roads} might/ be slippery ;so you should drive slowly|you should drive slowly @because the {road|roads} might/ be slippery
+h|나는 예전에 밤늦게까지 깨어 있었지만, 이제는 일찍 자야 한다.|stay up late,go to bed|I used to stay up late {|at night} ;but {now I must/ go to bed early|I must/ go to bed early now|now, I must/ go to bed early}
+h|네가 답을 모르면, 너는 네 선생님께 물어봐도 된다.|know,answer,ask|you may/ ask your teacher @if you do not know the {answer|answers}
+h|너는 떠나기 전에 모든 창문을 닫아야 하니?|close,leave,all the windows|do you have to close all {|of} the windows before you leave?|{must|should} you close all {|of} the windows before you leave?|before you leave, do you have to close all {|of} the windows?|do you have to close all {|of} the windows before leaving?
+h|우리가 그 콘서트에 갈 수 없을지도 모르기 때문에, 우리는 아직 표를 사면 안 된다.|concert,buy tickets,yet|we mustnt/ buy {the|any|} tickets yet @because we {may|might} not be able to go to the concert
+h|네가 여기에 예전에 살았다면, 너는 이 길을 기억할지도 모른다.|live,remember,this road|you might/ remember this {road|street|way} @if you used to live here
+h|그 아이들은 아무것도 먹을 필요가 없었지만, 모두 먹고 싶어 했다.|children,anything,all,want|the children did not have to eat anything ;but they all wanted to {eat|}|the children did not have to eat anything ;but {all of them|everyone} wanted to {eat|}
+h|의사는 내 할아버지가 다시 걸으실 수 있을지도 모른다고 말했다.|say,might be able to,walk again|the doctor said that/ my grandfather {might|may} be able to walk again
+n|그 문은 매우 무거울지도 모르지만, 너는 그것을 열 수 있다.|door,heavy,open|the door might/ be very/ heavy ;but you can open it
+n|제가 그 상자 안에 무엇을 넣어야 하나요?|put,in the box|what {do I have to|should I|must I} put in the box?|what {do I have to|should I|must I} put into the box?
+n|너는 시험 중에 휴대전화를 쓰면 안 된다.|use,phone,during|you mustnt/ use {a|your|the} phone during {the|a|} {test|tests}|during {the|a} test{,|} you mustnt/ use {a|your|the} phone
+n|그 여자는 예전에 유명한 댄서였다.|woman,famous dancer|the woman used to be a famous dancer
+h|나는 그가 그 시험에 합격할 수 있다고 생각한다.|think,pass,test|I think that/ he can pass the test
+h|네가 늦을지도 모른다면, 너는 우리에게 전화해야 한다.|late,call,if|you must/ call us @if you {may|might} be late
+h|우리가 도착했을 때, 우리는 두 시간 동안 줄을 서서 기다려야 했다.|arrive,wait in line,two hours|we had to wait in line {for|} two hours @when we arrived
+h|너는 네 숙제를 끝낼 때까지 텔레비전을 보면 안 된다.|watch TV,until,finish|you mustnt/ watch TV until you finish your homework|until you finish your homework, you mustnt/ watch TV
+h|그녀는 어디에서 새 자전거를 살 수 있니?|where,buy,new bike|where can she {buy|get} a/ new bike?
+h|나는 운전할 수 없기 때문에, 내 아빠가 나를 데리러 오셔야 한다.|drive,pick me up,dad|my dad musts/ {come to |}pick me up @because I can not drive|I can not drive ;so my dad musts/ {come to |}pick me up
+h|그 가게는 예전에 작았지만, 지금은 이 도시에서 가장 크다.|store,small,the biggest,city|the store used to be small ;but {now it is|it is now|now, it is} the biggest {|store|one} in this city|the store used to be small ;but it is the biggest {|store|one} in this city now
+h|네 친구가 슬프면, 너는 그녀의 말을 들어 주는 게 좋다.|sad,listen to,if|you should listen to her @if your friend is sad|you should listen to your friend @if she is sad
+h|너는 그 표를 온라인으로 살 수 있으니, 줄에서 기다릴 필요가 없다.|buy,ticket,online,wait in line|you can buy the {ticket|tickets} online ;so you do not have to wait in line|you do not have to wait in line @because you can buy the {ticket|tickets} online
+h|내 부모님은 내가 열 시 전에 집에 와야 한다고 말씀하셨다.|say,come home,before ten|my parents said that/ I {should|must|had to|have to} {come|be|get} home before ten {|o'clock}
+h|누가 이 방에서 예전에 잤었니?|who,sleep,in this room|who used to sleep in this room?
+h|우리는 표가 없어서, 그 박물관에 들어갈 수 없을지도 모른다.|have a ticket,enter,museum|we {do not have {a ticket|tickets|any tickets}|have no {ticket|tickets}} ;so we {may|might} not be able to {enter|go into|get into} the museum|we {may|might} not be able to {enter|go into|get into} the museum @because we {do not have {a ticket|tickets|any tickets}|have no {ticket|tickets}}

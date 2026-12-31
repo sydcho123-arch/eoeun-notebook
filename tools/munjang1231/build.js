@@ -1,7 +1,7 @@
 /* 문장 글(src/*.txt) → 문제은행 json. 줄: 난이도|우리말|힌트(6B는 비우면 자동)|정답|정답2…  #! 도움말  #- 6B 힌트에서 뺄 말
    A ~ VP 목적(앞뒤 자리) · A #때 (앞뒤) · A @when B (앞뒤) · A %without v-ing (앞뒤) · A ;but B (콤마+접속사) · A &and(he) B (주어 생략/안 함) · S =is= VP (C자리) */
 const fs=require('fs'),G=require('./grade.js');
-const T={'a/':'{a|the}','an/':'{an|the}','the/':'{the|}','some/':'{some|}','that/':'{that|}','very/':'{very|so|really}','lots/':'{a lot of|lots of|many}','much/':'{a lot of|lots of|much}','will/is':'{will|is going to}','will/are':'{will|are going to}','will/am':'{will|am going to}','must/':'{must|have to|should}','musts/':'{must|has to|should}','mustnt/':'{must not|should not}','may/':'{may|can}','might/':'{may|might}','so/':'{so|very|really|too}','big/':'{big}','my/':'{my|our}'};
+const T={'a/':'{a|the}','an/':'{an|the}','the/':'{the|}','some/':'{some|}','that/':'{that|}','very/':'{very|so|really}','lots/':'{a lot of|lots of|many}','much/':'{a lot of|lots of|much}','will/is':'{will|is going to}','will/are':'{will|are going to}','will/am':'{will|am going to}','must/':'{must|have to|should}','musts/':'{must|has to|should}','mustnt/':'{must not|should not}','may/':'{may|can}','might/':'{may|might}','so/':'{so|very|really|too}','big/':'{big}','my/':'{my|our}','who/':'{who|that}','whom/':'{whom|who|that}','which/':'{which|that}','mayq/':'{may|can|could}','yb/':'{younger|little|}','ob/':'{older|big|elder|}'};
 const LIGHT=new Set('the some any also to too around own a the_'.split(' '));
 const light=s=>s.replace(/\{([^{}]*)\}/g,(m,b)=>{const o=b.split('|');if(!o.includes(''))return m;const r=o.filter(x=>x);return r.length&&r.every(x=>LIGHT.has(x))?'{|'+r.join('|')+'}':m});
 const tok=s=>light(tok0(s));
@@ -32,7 +32,7 @@ function load(f,cls){let tip='',cond='',stop=new Set(),items=[],n=0;for(const l0
  const p=[];let d=0,cur='';for(const ch of l){if(ch==='{')d++;if(ch==='}')d--;if(ch==='|'&&!d){p.push(cur);cur=''}else cur+=ch}p.push(cur);
  const[lv,k,h]=p;if(!/^[enh]$/.test(lv)||p.length<4)throw new Error(f+': '+l);
  let a=[];p.slice(3).forEach(s=>{const Q=/\?$/.test(s);sent(tok(s.replace(/[?]$/,'').trim())).forEach(x=>{x=x.replace(/\{([^{}]*)\}/g,(m,b)=>b.includes('|')?m:b);a.push(x+(Q?'?':'.'))})});
- a=[...new Set(a)];const first=cap(G.mkExp(a[0])[0].replace(/\s+/g,' ').replace(/ ([.,?])/g,'$1').trim());
+ a=[...new Set(a)];a.forEach(x=>{if(/[\/~%@#&;=]|\?\?/.test(x))console.log('🔴 기호 남음',x)});const first=cap(G.mkExp(a[0])[0].replace(/\s+/g,' ').replace(/ ([.,?])/g,'$1').trim());
  let hint=h.trim();if(!hint){const w=first.replace(/[.?,]/g,'').replace(/can't/g,'can').replace(/won't/g,'will').replace(/n't\b/g,'').replace(/\b(get|gets|got) up\b/g,'get_up').replace(/\btake care of\b/g,'take_care_of').replace(/\bgo to bed\b/g,'go_to_bed').replace(/\bevery day\b/g,'every_day').replace(/\bget off\b/g,'get_off').replace(/\bput on\b/g,'put_on').replace(/'s\b/g,'').split(' ').map((x,i)=>i===0&&!/^(I|[A-Z][a-z]+)$/.test(x)?x.toLowerCase():x).map((x,i)=>{const y=x.toLowerCase();return LEM[y]||(i===0&&!NAMES.has(x)&&x!=='I'?y:x)}).filter((x,i,A)=>!STOP.has(x.toLowerCase())&&!stop.has(x.toLowerCase())&&!NAMES.has(x.replace(/'s$/,''))&&!(x==='do'&&A[i-1]!=='to'));const u=[...new Set(w)],r=rnd(k);for(let i=u.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[u[i],u[j]]=[u[j],u[i]]}hint=u.join(',').replace(/_/g,' ')}
  // 자리를 옮긴 정답 하나 더 보여 주기
  let alt='';for(const x of a.slice(1)){const y=cap(G.mkExp(x)[0].replace(/\s+/g,' ').replace(/ ([.,?])/g,'$1').trim());if(y!==first){alt=y;break}}

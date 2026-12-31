@@ -1,0 +1,162 @@
+#? 4형식(S + V + O1 + O2) 또는 3형식(S + V + O + P + 사람)으로 쓸 것
+#! 4형식은 「사람 + 물건」 순서, 3형식은 「물건 + to/for + 사람」 순서예요. give · send · show · tell · teach 는 to, buy · make · cook · get 은 for 를 써요.
+e|그는 나에게 사과를 주었다.||he gave me an apple|he gave an apple to me
+e|Tom은 나에게 선물을 주었다.||Tom gave me a gift|Tom gave a gift to me
+e|그녀는 우리에게 영어를 가르친다.||she teaches us English|she teaches English to us
+e|나는 그에게 편지를 보냈다.||I sent him a letter|I sent a letter to him
+e|엄마는 나에게 가방을 사 주셨다.||{my |}mom bought me a bag|{my |}mom bought a bag for me
+e|그는 우리에게 재미있는 이야기를 말해 주었다.||he told us {a funny story|an interesting story|funny stories|interesting stories}|he told {a funny story|an interesting story|funny stories|interesting stories} to us
+e|나는 그녀에게 내 방을 보여 주었다.||I showed her my room|I showed my room to her
+e|아빠는 우리에게 저녁을 요리해 주셨다.||{my |our |}dad {cooked|made} us dinner|{my |our |}dad {cooked|made} dinner for us
+e|나에게 물을 줘.|give,me,some water|give me {some |}water|give {some |}water to me
+e|그녀는 그에게 질문을 했다.||she asked him {a question|questions}|she asked {a question|questions} of him
+e|그 소년은 그의 엄마에게 그림을 보여 주었다.||the boy showed his mom {a|the} {picture|painting}|the boy showed {a|the} {picture|painting} to his mom
+e|할머니는 나에게 케이크를 만들어 주셨다.||{my |}grandmother {made|baked} me a cake|{my |}grandmother {made|baked} a cake for me
+e|나는 너에게 비밀을 말할 것이다.||I will/am tell you a secret|I will/am tell a secret to you
+e|그는 나에게 그의 자전거를 빌려주었다.||he lent me his bike|he lent his bike to me
+e|나에게 네 공책을 가져와라.|bring,me,your notebook|bring me your notebook|bring your notebook to me
+e|Mina는 그에게 꽃을 주었다.||Mina gave him {flowers|a flower|some flowers}|Mina gave {flowers|a flower|some flowers} to him
+n|내 삼촌은 지난주에 나에게 야구 글러브를 사 주셨다.||my uncle bought me a baseball glove last week|my uncle bought a baseball glove for me last week|last week{,|} my uncle bought {me a baseball glove|a baseball glove for me}
+n|그 선생님은 우리에게 역사를 가르치시니?|teacher,teach,us,history|does the teacher teach us history?|does the teacher teach history to us?
+n|제게 소금을 건네주시겠어요?|can,you,pass,me,salt|{can|could|will|would} you {please |}pass me the salt{|, please| please}?|{can|could|will|would} you {please |}pass the salt to me{|, please| please}?
+n|나는 내 친구에게 생일 카드를 써 주었다.|write,my friend,birthday card|I wrote my friend a birthday card|I wrote a birthday card {to|for} my friend
+n|그는 아무에게도 그 답을 말하지 않았다.|tell,anyone,answer|he did not tell anyone the answer|he did not tell the answer to anyone|he told no one the answer|he told the answer to no one
+n|Grandma는 우리에게 맛있는 국수를 요리해 주셨다.|Grandma,cook,us,delicious noodles|Grandma {cooked|made} us {some |}delicious noodles|Grandma {cooked|made} {some |}delicious noodles for us
+n|너는 네 동생에게 무엇을 주었니?|what,give,your brother|what did you give {to |}your yb/ {brother|sister}?
+n|그 남자는 우리에게 역으로 가는 길을 알려 주었다.|man,show,us,way,to the station|the man {showed|told} us the way to the station|the man {showed|told} the way to the station to us
+n|나는 매일 내 개에게 먹이를 준다.|give,my dog,food,every day|I give my dog {some |}food {every day|each day}|I give {some |}food to my dog {every day|each day}
+n|나의 부모님은 나에게 많은 사랑을 주신다.|parents,give,me,a lot of love|my parents give me much/ love|my parents give much/ love to me
+n|그녀는 나에게 그 영화의 이름을 물었다.|ask,me,name of the movie|she asked me the name of the movie|she asked me the movie's name
+n|우리는 그 할머니에게 의자를 찾아 드렸다.|find,old woman,chair|we found the {old woman|grandmother} a chair|we found a chair for the {old woman|grandmother}
+h|네가 나에게 네 책을 빌려주면, 나는 너에게 간식을 사 줄 것이다.|if,lend,me,your book,will,buy,you,snack|I will/am buy you {a snack|snacks|some snacks} @if you lend {me your book|your book to me}|I will/am buy {a snack|snacks|some snacks} for you @if you lend {me your book|your book to me}
+h|그는 그녀에게 꽃을 주었지만, 그녀는 그에게 아무것도 주지 않았다.|give,her,flowers,but,him,anything|he gave {her flowers|flowers to her|her a flower|a flower to her|her some flowers} ;but she {did not give him anything|gave him nothing|did not give anything to him|gave nothing to him}
+h|비가 오고 있었기 때문에, 나는 친구에게 내 우산을 주었다.|because,rain,give,my friend,my umbrella|I gave {my friend my umbrella|my umbrella to my friend} @because it was {raining|rainy}|it was {raining|rainy} ;so I gave {my friend my umbrella|my umbrella to my friend}
+h|누가 너에게 이 예쁜 모자를 사 주었니?|who,buy,you,this pretty hat|who bought you this pretty hat?|who bought this pretty hat for you?
+#? 5형식(S + V + O + C)으로 쓸 것
+#! 5형식의 C 는 O 를 설명해요. make · keep · find + O + a(형용사), call · name + O + n(명사)예요. C 에 -ly 부사를 쓰면 안 돼요.
+e|그는 나를 화나게 만들었다.||he made me angry
+e|우리는 그를 Max라고 부른다.||we call him Max
+e|그 책은 그녀를 유명하게 만들었다.||the book made her famous
+e|긴 여행은 우리를 피곤하게 만들었다.||the long trip made us tired
+e|나는 그 상자가 비어 있는 것을 발견했다.||I found the box empty
+e|그녀는 방을 깨끗하게 유지했다.||she kept {the|her} room clean
+e|사람들은 그녀를 천사라고 부른다.||{|the }people call her an angel
+e|그 소식은 나를 행복하게 만들었다.||the news made me happy
+e|나는 그 문제가 쉽다는 것을 알았다.|find,problem,easy|I found the {problem|question} easy
+e|우리는 그를 회장으로 뽑았다.|elect,him,president|we elected him {the |}president
+e|그들은 그들의 아기 이름을 Leo라고 지었다.||they named their baby Leo
+e|문을 열어 두어라.||{keep|leave} the door open
+e|그 영화는 나를 슬프게 만들었다.||the movie made me sad
+n|폭우는 그 길을 위험하게 만들었다.|heavy rain,make,road,dangerous|the heavy rain made the {road|street|way} dangerous
+n|그 소음은 나를 밤새 깨어 있게 했다.|noise,keep,me,awake,all night|the noise kept me awake all night {long|}
+n|나는 그 책이 매우 재미있다고 생각했다.|find,book,very,interesting|I found the book very/ {interesting|fun}
+n|이 코트는 겨울에 너를 따뜻하게 해 줄 것이다.|coat,will,keep,you,warm,in winter|this coat {will|is going to} keep you warm in {the |}winter|in {the |}winter{,|} this coat {will|is going to} keep you warm
+n|왜 사람들은 그 개를 영웅이라고 부르니?|why,people,call,dog,hero|why do {|the }people call the dog a hero?
+n|너는 네 손을 깨끗하게 유지해야 한다.|must,keep,hands,clean|you must/ keep your hands clean
+n|그 질문은 선생님을 놀라게 했다.|question,make,teacher,surprised|the question made the teacher surprised
+n|나는 그 시험이 매우 어렵다는 것을 알았다.|find,test,very,difficult|I found the test very/ {difficult|hard}
+n|무엇이 너를 그렇게 행복하게 만들었니?|what,make,you,so,happy|what made you {so|very|that} happy?
+n|우리는 우리의 고양이를 Coco라고 이름 지었다.||we named our cat Coco
+n|그녀는 항상 음식을 따뜻하게 유지한다.|always,keep,food,warm|she always keeps {|the }food warm
+n|Tom은 창문이 깨져 있는 것을 발견했다.|find,window,broken|Tom found the window broken
+h|나는 그 영화가 지루하다고 생각했지만, 내 형은 재미있다고 생각했다.|find,movie,boring,but,brother,interesting|I found the movie boring ;but my ob/ brother found it {interesting|fun}
+h|네 친구들은 너를 뭐라고 부르고, 너는 그 이름을 좋아하니?|what,friends,call,and,like,name|what do your friends call you ;and do you like {the|that} name?|what do your friends call you and do you like {the|that} name?|what do your friends call you? do you like {the|that} name?
+h|날씨가 추웠기 때문에, 우리는 창문들을 닫아 두었다.|because,cold,keep,windows,closed|we kept the windows closed @because it was cold|it was cold ;so we kept the windows closed|we kept the windows closed @because the weather was cold|the weather was cold ;so we kept the windows closed
+#? want · ask · tell 같은 V 는 O + to + v 로 쓸 것
+#! want · ask · tell · order · allow 뒤에는 「O + to + v」를 써요. to 를 빠뜨리지 마세요.
+e|나는 네가 행복하기를 원한다.||I want you to be happy
+e|아빠는 내가 열심히 공부하기를 원하신다.||{my |}dad wants me to study hard
+e|그녀는 나에게 도와달라고 부탁했다.||she asked me to help her|she asked me to help
+e|나는 그에게 기다리라고 말했다.||I told him to wait
+e|엄마는 내가 일찍 자기를 원하신다.||{my |}mom wants me to {go to bed|sleep|go to sleep} early
+e|선생님은 우리에게 조용히 하라고 말씀하셨다.||{the |our |my |}teacher told us to be quiet
+n|의사는 그에게 물을 많이 마시라고 말했다.|doctor,tell,him,drink,a lot of water|the doctor told him to drink much/ water
+n|나는 네가 진정한 친구가 되기를 원한다.|want,you,be,true friend|I want you to {be|become} a true friend
+n|그녀는 나에게 창문을 열어 달라고 부탁했다.|ask,me,open,window|she asked me to open the window
+n|나의 부모님은 내가 늦게까지 깨어 있는 것을 허락하지 않으신다.|parents,allow,me,stay up,late|my parents do not allow me to stay up late
+n|경찰관은 운전자에게 멈추라고 명령했다.|police officer,order,driver,stop|the police officer ordered the driver to stop
+n|너는 내가 너와 함께 가기를 원하니?|want,me,go,with you|do you want me to {go|come} with you?
+n|선생님은 우리에게 책을 큰 소리로 읽으라고 하셨다.|teacher,tell,us,read,book,loudly|{the |our |my |}teacher told us to read {the|a|our} book {loudly|aloud|out loud}
+n|나는 내 동생에게 그 문을 만지지 말라고 말했다.|tell,my brother,not,touch,door|I told my yb/ {brother|sister} {not to|to not} touch the door
+h|엄마는 나에게 방을 청소하라고 말씀하셨지만, 나는 잊어버렸다.|mom,tell,me,clean,room,but,forget|{my |}mom told me to clean {the|my} room ;but I forgot {it|to do it|}
+h|네가 아프다면, 나는 네가 집에 머물기를 원한다.|if,sick,want,you,stay home|I want you to stay {at |}home @if you are sick
+#? 사역동사(make · let · have)와 지각동사(see · hear · watch · feel) 뒤에는 O + 동사원형으로 쓸 것
+#! make · let · have + O + 동사원형, see · hear · watch · feel + O + 동사원형(또는 v-ing)이에요. to 를 쓰면 안 돼요.
+e|그는 나를 웃게 만들었다.||he made me {laugh|smile}
+e|나는 아기가 우는 것을 들었다.||I heard {the|a} baby {cry|crying}
+e|우리는 그가 춤추는 것을 보았다.||we {saw|watched} him {dance|dancing}
+e|엄마는 내가 방을 청소하게 만드셨다.||{my |}mom {made|had} me clean {the|my} room
+e|나는 그녀가 노래하는 것을 들었다.||I heard her {sing|singing}
+e|내가 너를 도와주게 해 줘.|let,me,help,you|let me help you
+e|그들은 우리를 기다리게 만들었다.||they made us wait
+e|나는 새들이 나는 것을 보았다.||I {saw|watched} {|the |some }birds {fly|flying}
+e|내가 생각하게 해 줘.|let,me,think|let me think
+n|나는 누군가가 문을 두드리는 것을 들었다.|hear,someone,knock on,door|I heard someone {knock|knocking} on the door
+n|우리는 그 소년이 길을 건너는 것을 보았다.|see,boy,cross,street|we {saw|watched} the boy {cross|crossing} the {street|road}
+n|선생님은 우리가 교실을 청소하게 하셨다.|teacher,make,us,clean,classroom|{the |our |my |}teacher {made|had} us clean {the|our} classroom
+n|나의 아빠는 내가 그의 컴퓨터를 쓰게 해 주신다.|dad,let,me,use,computer|my dad lets me use his computer
+n|나는 땅이 흔들리는 것을 느꼈다.|feel,ground,shake|I felt the ground {shake|shaking}
+n|너는 그가 나가는 것을 보았니?|see,him,go out|did you see him {go|going} out?
+n|그 슬픈 이야기는 모든 사람을 울게 만들었다.|sad story,make,everyone,cry|the sad story made {everyone|everybody} cry
+n|우리는 아이들이 공원에서 축구하는 것을 지켜보았다.|watch,children,play soccer,park|we {watched|saw} {|the |some }children {play|playing} soccer {in|at} the park
+n|나는 누군가가 내 이름을 부르는 것을 들었다.|hear,someone,call,name|I heard someone {call|calling} my name
+n|내 형은 내가 그의 방에 들어가게 하지 않는다.|brother,let,me,enter,room|my ob/ brother does not let me {enter|go into|come into} his room
+h|네가 원한다면, 나는 네가 내 자전거를 타게 해 줄 것이다.|if,want,will,let,you,ride,bike|I will/am let you ride my bike @if you want {to|}
+h|우리가 집에 왔을 때, 우리는 개가 짖는 것을 들었다.|when,come home,hear,dog,bark|we heard {the|a|our} dog {bark|barking} @when we {came|got|arrived} home
+h|나는 그녀가 우는 것을 보았기 때문에, 그녀에게 이유를 물었다.|because,see,her,cry,ask,why|I asked her why @because I saw her {cry|crying}|I saw her {cry|crying} ;so I asked her why|I asked her why @because I saw her {cry|crying}|I asked her the reason @because I saw her {cry|crying}|I saw her {cry|crying} ;so I asked her the reason
+h|선생님은 Tom이 다시 쓰게 하셨지만, 나는 집에 가게 해 주셨다.|teacher,make,write,again,but,let,me,go home|{the |our |my |}teacher made Tom write {it |}again{, but {he|she}| but} let me go home
+#? 4형식 또는 5형식으로 쓸 것
+#! give · buy · tell + 사람 + 물건은 4형식, make · call · want · hear + O + C 는 5형식이에요. V 를 먼저 보고 자리를 정하세요.
+e|그는 나에게 장난감 차를 만들어 주었다.||he made me a toy car|he made a toy car for me
+e|그 노래는 그를 스타로 만들었다.||the song made him a star
+e|나는 그녀가 친절하다고 생각했다.|find,her,kind|I found her kind
+e|나에게 네 전화번호를 말해 줘.|tell,me,your phone number|tell me your phone number|tell your phone number to me
+e|우리는 그 섬을 제주라고 부른다.|we,call,island,Jeju|we call the island {Jeju|Jejudo}
+e|그녀는 내가 그것을 읽게 했다.||she {made|had|let} me read it
+n|내 할아버지는 나에게 수영하는 방법을 가르쳐 주셨다.|grandfather,teach,me,how to swim|my grandfather taught me {how to|to} swim
+n|그 따뜻한 수프는 내가 더 나아지게 만들었다.|warm soup,make,me,feel better|the warm soup made me feel better|the warm soup made me better
+n|너는 왜 네 엄마에게 사실을 말하지 않았니?|why,tell,mom,the truth|why did you not tell your mom the truth?|why didn't you tell your mom the truth?|why {did you not|didn't you} tell the truth to your mom?
+n|그 사진은 나에게 내 고향을 생각나게 한다.|picture,make,me,think of,hometown|the {picture|photo} makes me think {of|about} my hometown
+n|나는 그에게 영화표 두 장을 보내 주었다.|send,him,two movie tickets|I sent him two movie tickets|I sent two movie tickets to him
+n|모든 사람은 그 배우가 다시 돌아오기를 원한다.|everyone,want,actor,come back|{everyone|everybody} wants the {actor|actress} to come back {again|}
+n|우리는 그녀가 옳다는 것을 알게 되었다.|find,her,right|we found her right
+h|나는 네가 나에게 전화하기를 원했지만, 너는 문자만 보냈다.|want,you,call,me,but,only,send,text|I wanted you to call me ;but you only sent me {a text|texts|a text message}|I wanted you to call me ;but you only sent {a text|texts|a text message} {to me|}
+h|그 가수는 노래로 사람들을 행복하게 만들고, 그들에게 희망을 준다.|singer,make,people,happy,with songs,and,give,hope|the singer makes {|the }people happy with {his |her |the |}{songs|a song}{, and {he|she}| and} gives {them hope|hope to them}
+#? 알맞은 문장 형식으로 쓸 것
+#! 「~에게 …을」이면 4형식(또는 3형식), 「~을 …하게 / …라고」면 5형식이에요. 사역 · 지각동사 뒤에는 동사원형을 써요.
+n|내 이모는 우리에게 신선한 우유를 가져다주셨다.|aunt,bring,us,fresh milk|my aunt brought us {some |}fresh milk|my aunt brought {some |}fresh milk to us
+n|너는 네 방을 항상 깨끗하게 유지하니?|keep,room,always,clean|do you always keep your room clean?
+n|나는 바람이 내 얼굴에 닿는 것을 느꼈다.|feel,wind,touch,face|I felt the wind {touch|touching} my face
+n|그 감독은 그 배우가 다시 뛰게 했다.|director,make,actor,run again|the director {made|had} the {actor|actress} run again
+n|엄마는 나에게 우유를 사 오라고 부탁하셨다.|mom,ask,me,buy,milk|{my |}mom asked me to buy {some |}milk
+n|우리는 그 노인에게 길을 보여 드렸다.|show,old man,way|we showed the old man the way|we showed the way to the old man
+n|그 뉴스는 모든 사람을 걱정하게 만들었다.|news,make,everyone,worried|the news made {everyone|everybody} {worried|worry}
+n|나는 네가 이 편지를 읽기를 원한다.|want,you,read,letter|I want you to read this letter
+n|그녀는 그 아이가 길을 건너는 것을 도와주었다.|help,child,cross,street|she helped the child {to |}cross the {street|road}
+n|너는 누가 노래하는 것을 들었니?|hear,anyone,sing|did you hear {anyone|someone|anybody} {sing|singing}?
+n|그 요리사는 손님들에게 특별한 수프를 만들어 주었다.|chef,make,guests,special soup|the {chef|cook} made the guests {a |}special soup|the {chef|cook} made {a |}special soup for the guests
+n|추운 날씨는 강을 얼게 만들었다.|cold weather,make,river,freeze|the cold weather made the river freeze
+n|나는 그 침대가 너무 딱딱하다고 생각했다.|find,bed,too,hard|I found the bed too hard
+n|나의 삼촌은 그의 개를 King이라고 이름 지었다.|uncle,name,dog,King|my uncle named his dog King
+n|제발 저를 혼자 두지 마세요.|please,leave,me,alone|{please |}do not leave me alone{|, please| please}
+n|나는 나의 할머니께 매달 편지를 쓴다.|write,grandmother,letter,every month|I write my grandmother a letter {every|each} month|I write a letter to my grandmother {every|each} month|I write {letters to my grandmother|my grandmother letters} {every|each} month
+n|그는 내가 그의 비밀을 말하지 않기를 원한다.|want,me,not,tell,secret|he wants me {not to|to not} tell his secret|he does not want me to tell his secret
+n|우리는 비행기가 하늘을 나는 것을 지켜보았다.|watch,airplane,fly,in the sky|we {watched|saw} {the airplane|an airplane|the plane|a plane} {fly|flying} in the sky
+n|이 약은 너를 졸리게 만들 것이다.|medicine,will,make,sleepy|this medicine {will|is going to} make you sleepy
+n|나는 이 자전거를 내 사촌에게 팔았다.|sell,bike,cousin|I sold my cousin this bike|I sold this bike to my cousin
+n|선생님은 나에게 답을 물으셨다.|teacher,ask,me,answer|{the |our |my |}teacher asked me the answer|{the |our |my |}teacher asked me for the answer
+h|그는 나에게 전화를 빌려주었고, 나는 엄마에게 전화했다.|lend,me,phone,and,call,mom|he lent {me his phone|his phone to me} ;and I called my mom
+h|그 아이가 잠들었기 때문에, 우리는 방을 어둡게 유지했다.|because,child,fall asleep,keep,room,dark|we kept the room dark @because the child fell asleep|the child fell asleep ;so we kept the room dark
+h|네가 나를 도와주기를 원하면, 나에게 전화해라.|if,want,me,help,call|call me @if you want me to help you|call me @if you want me to help
+h|내가 창문을 열었을 때, 나는 누군가가 노래하는 것을 들었다.|when,open,window,hear,someone,sing|I heard someone {sing|singing} @when I opened the window
+h|나의 선생님은 우리에게 재미있는 책을 읽어 주셨고, 우리는 그것이 놀랍다고 생각했다.|teacher,read,us,interesting book,and,find,it,surprising|my teacher read us {an interesting|a fun} book ;and we found it surprising|my teacher read {an interesting|a fun} book to us ;and we found it surprising
+h|Tom은 우리에게 그의 새 개를 보여 주었고, 그것을 Rocky라고 불렀다.|show,us,new dog,and,call,Rocky|Tom showed us his new dog &and(he) called {it|him|her} Rocky|Tom showed his new dog to us &and(he) called {it|him|her} Rocky
+h|너는 왜 내가 그 영화를 보게 하지 않았니?|why,let,me,watch,movie|why did you not let me {watch|see} the movie?|why didn't you let me {watch|see} the movie?
+h|그 시끄러운 음악은 아기를 깨게 만들었고, 아기는 울기 시작했다.|loud music,make,baby,wake up,start,cry|the loud music made the baby wake up ;and {the baby|he|she|it} started {to cry|crying}|the loud music made the baby wake up ;and {the baby|he|she|it} began {to cry|crying}
+h|내 동생이 나에게 물을 달라고 부탁했기 때문에, 나는 그에게 한 컵을 주었다.|because,brother,ask for,water,give,a cup|I gave him a cup @because my yb/ brother asked me for {some |}water|my yb/ brother asked me for {some |}water ;so I gave him a cup|my yb/ brother asked me for {some |}water ;so I gave a cup to him
+h|의사는 할아버지에게 매일 걸으라고 말했고, 그것은 그를 건강하게 만들었다.|doctor,tell,grandfather,walk,every day,and,make,healthy|the doctor told my grandfather to walk {every day|each day} ;and {it|that} made him healthy
+h|나는 그 방이 비어 있는 것을 발견했지만, 불은 켜져 있었다.|find,room,empty,but,light,on|I found the room empty ;but the {light was|lights were} on
+h|네가 거짓말을 하면, 너는 네 친구들을 슬프게 만들 것이다.|if,lie,will,make,friends,sad|you will/are make your friends sad @if you {lie|tell a lie|tell lies}
+h|우리가 그 개에게 음식을 주었을 때, 그 개는 우리를 따라오기 시작했다.|when,give,dog,food,start,follow|the dog {started|began} {to follow|following} us @when we gave {it|him|her} {some |}food|{it|he|she} {started|began} {to follow|following} us @when we gave the dog {some |}food|the dog {started|began} {to follow|following} us @when we gave the dog {some |}food
+h|그 회사는 우리에게 돈을 더 주었지만, 우리가 일요일에 일하게 했다.|company,give,us,more money,but,make,work,Sunday|the company gave {us more money|more money to us} &but(it) made us work on {Sundays|Sunday}
+h|나는 Mina가 노래하는 것을 들었고, 그녀에게 우리 팀에 들어오라고 부탁했다.|hear,sing,and,ask,join,team|I heard Mina {sing|singing} &and(I) asked her to join my/ team

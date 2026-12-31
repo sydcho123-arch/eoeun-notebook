@@ -1,0 +1,162 @@
+#? 1형식 S + V (+ P + n) 로 쓸 것
+#! 1형식은 S + V 만으로 완성돼요. 뒤의 P + n(어디에서 · 어디로)은 꾸미는 말이에요.
+e|새들이 난다.||{|the }birds fly
+e|그 아기는 울었다.||the baby cried
+e|그 고양이는 침대 아래에서 잤다.||the cat slept under the bed
+e|그녀는 서울에 산다.||she lives in Seoul
+e|그 개는 공원에서 달렸다.||the dog ran in the park
+e|그는 의자에 앉았다.||he sat {on|in} {the|a} chair
+e|해는 동쪽에서 뜬다.|sun,rise,in the east|the sun rises in the east
+e|그 버스는 9시에 왔다.||the bus came at nine {|o'clock}
+n|그 남자는 책상 뒤에 앉았다.||the man sat behind the desk
+n|그 차는 다리를 가로질러 움직였다.|car,move,across,bridge|the car moved across the bridge
+n|내 친구들은 일찍 도착했다.||my friends arrived early
+n|상자 안에 공이 하나 있다.|there,ball,box|there is a ball in the box|a ball is in the box
+n|그 새는 나무 위에 앉아 있다.|bird,sit,tree|the bird is sitting {on|in} {the|a} tree|the bird sits {on|in} {the|a} tree
+n|나의 아빠는 은행에서 일하신다.||my dad works {in|at} {a|the} bank
+n|그 아이들은 강에서 수영했다.||the children swam in the river
+n|탁자 위에 책이 두 권 있다.|there,two books,table|there are two books on the table|two books are on the table
+n|Emma는 매일 아침 공원을 걷는다.|Emma,walk,in the park,every morning|Emma walks {in|through|around} the park {every|each} morning|{every|each} morning{,|} Emma walks {in|through|around} the park
+n|그 기차는 역에서 멈추지 않았다.|train,stop,at the station|the train did not stop at the station
+n|눈이 산에 내렸다.|snow,fall,on the mountain|{|the }snow fell {on|in} the {mountain|mountains}|it snowed {on|in} the {mountain|mountains}
+h|그 소녀는 방에서 자고 있었지만, 그녀의 오빠는 부엌에 있었다.|girl,sleep,room,but,brother,kitchen|the girl was sleeping in {the|her} room ;but her ob/ brother was in the kitchen
+h|나는 일찍 일어났고, 학교에 걸어갔다.|get up,early,and,walk,school|I {got|woke} up early &and(I) walked to school
+h|비가 왔기 때문에, 우리는 집으로 달려갔다.|because,rain,run home|we ran home @because it rained|it rained ;so we ran home|we ran home @because it was {raining|rainy}|it was {raining|rainy} ;so we ran home
+h|너의 여동생은 어디에서 자니?|where,your,sister,sleep|where does your yb/ sister sleep?
+#? 2형식 S + V + C 로 쓸 것
+#! 2형식의 C(보어)는 S 를 설명해요. be · look · feel · get · stay · become 뒤에 a(형용사)나 n(명사)이 와요. C 자리에 -ly 부사는 안 돼요.
+e|그녀는 선생님이다.|she,teacher|she is a teacher
+e|그는 피곤해 보인다.||he looks tired
+e|나는 배고픔을 느꼈다.|feel,hungry|I felt hungry
+e|날씨가 추워졌다.|it,get,cold|it {got|became} cold
+e|Syd는 긴장하게 되었다.|Syd,get,nervous|Syd {got|became} nervous
+e|그 수프는 맛있는 냄새가 난다.|soup,smell,good|the soup smells {good|nice|delicious}
+e|그 음식은 맛있었다.|food,delicious|the food was delicious
+e|그녀는 화나 보였다.||she looked angry
+n|나의 형은 의사가 되었다.|my,brother,become,doctor|my ob/ brother became a doctor
+n|이 사탕은 너무 단 맛이 난다.|this candy,taste,too,sweet|this candy tastes too sweet
+n|그 방은 조용한 상태로 있었다.|room,stay,quiet|the room {stayed|kept|remained} quiet
+n|네 목소리는 이상하게 들린다.|your voice,sound,strange|your voice sounds strange
+n|잎들은 가을에 빨갛게 변한다.|leaves,turn,red,in fall|{|the }leaves {turn|become|get} red in {|the }{fall|autumn}|in {|the }{fall|autumn}{,|} {|the }leaves {turn|become|get} red
+n|그 아이는 아파 보이지 않는다.|child,look,sick|the child does not look sick
+n|너는 지금 피곤하니?|you,tired,now|are you tired now?|do you feel tired now?
+n|나의 엄마는 훌륭한 요리사이시다.|my,mom,great cook|my mom is a {great|good} cook
+n|그 담요는 부드럽게 느껴진다.|blanket,feel,soft|the blanket feels soft
+n|그 이야기는 거짓말처럼 들리지 않았다.|story,sound,like a lie|the story did not sound like a lie
+h|그 개는 무서워 보이지만, 매우 친절하다.|dog,look,scary,but,very,friendly|the dog looks scary &but(it) is very/ {friendly|kind}|the dog looks scary ;but he is very/ {friendly|kind}
+h|나는 그 영화를 봤기 때문에, 슬펐다.|because,watch,movie,sad|I {was|felt} sad @because I {watched|saw} the movie|I {watched|saw} the movie ;so I {was|felt} sad
+h|그녀가 열두 살이었을 때, 그녀는 가수가 되었다.|when,twelve years old,become,singer|she became a singer @when she was twelve {|years old}
+h|왜 너는 그렇게 행복해 보이니?|why,look,so,happy|why do you look {so|very} happy?
+#? 3형식 S + V + O 로 쓸 것
+#! 3형식의 O(목적어)는 「~을 · ~를」이고, S 와 다른 대상이에요. V 바로 뒤에 써요.
+e|나는 우유를 마신다.||I drink {|the }milk
+e|그녀는 차를 씻는다.||she washes {the|a|her} car
+e|나의 아빠는 책을 읽고 계신다.|my dad,read,book|my dad is reading a/ book
+e|나의 엄마는 펜이 필요하시다.||my mom needs a pen
+e|우리는 축구를 했다.||we played soccer
+e|그는 그 문을 열었다.||he opened the door
+e|Mina는 사과를 먹고 있다.|Mina,eat,apple|Mina is eating {an|the} apple
+e|그들은 새 집을 샀다.||they bought a/ new house
+e|너는 고양이를 좋아하니?|you,like,cats|do you like {cats|a cat}?
+n|나는 어제 내 방을 청소했다.||I cleaned my room #yesterday
+n|그 소년은 창문을 깼지만, 미안하다고 말하지 않았다.|boy,break,window,but,say sorry|the boy broke {the|a} window &but(he) did not say sorry
+n|나의 형은 매일 저녁 기타를 친다.|my,brother,play,guitar,every evening|my ob/ brother plays the guitar #every evening
+n|우리는 내일 박물관을 방문할 것이다.|will,visit,museum,tomorrow|we will/are visit {the|a} museum #tomorrow
+n|그녀는 고기를 먹지 않는다.||she does not eat {|the |any }meat
+n|너는 숙제를 끝냈니?||did you finish your homework?
+n|그 요리사는 큰 칼을 사용한다.|cook,use,big knife|the {cook|chef} uses a/ big knife
+n|나는 버스에서 내 친구를 만났다.|meet,friend,on the bus|I met my friend on {the|a} bus|I met a friend on {the|a} bus
+n|그 학생들은 많은 책을 읽는다.|students,read,many books|the students read lots/ books
+n|너는 저녁으로 무엇을 먹었니?|what,eat,for dinner|what did you {eat|have} for dinner?
+n|그 농부는 나무 열 그루를 심었다.|farmer,plant,ten trees|the farmer planted ten trees
+h|나는 책을 읽고 있었고, 나의 언니는 TV를 보고 있었다.|read,book,and,sister,watch,TV|I was reading a/ book ;and my ob/ sister was watching {|the }TV
+h|그는 돈이 없었기 때문에, 그 가방을 사지 않았다.|because,have,money,buy,bag|he did not buy the bag @because he {had no money|did not have {|any }money}|he {had no money|did not have {|any }money} ;so he did not buy the bag
+h|네가 그 상자를 열 때, 너는 편지를 찾을 것이다.|when,open,box,will,find,letter|you will/are find a/ letter @when you open the box
+h|누가 내 케이크를 먹었니?|who,eat,my,cake|who ate my cake?
+#? 4형식 S + V + O1 + O2 또는 같은 뜻의 3형식으로 쓸 것
+#! 4형식은 「사람 + 물건」 순서예요. 3형식으로 바꾸면 물건이 먼저 오고, give · tell · show · send 는 to, buy · make · cook · bake 는 for 를 써요.
+e|그는 나에게 책을 주었다.||he gave me a/ book|he gave a/ book to me
+e|Syd는 Mina에게 상자를 주었다.||Syd gave Mina a/ box|Syd gave a/ box to Mina
+e|그는 나에게 이야기를 말해 주었다.||he told me a/ story|he told a/ story to me
+e|그 소년은 그의 엄마에게 그림을 보여 주었다.||the boy showed his mom a/ picture|the boy showed a/ picture to his mom
+e|Jisu는 엄마에게 케이크를 구워 드렸다.|Jisu,bake,her mom,cake|Jisu {baked|made} her mom a/ cake|Jisu {baked|made} a/ cake for her mom
+e|나는 그녀에게 편지를 보냈다.||I sent her a/ letter|I sent a/ letter to her
+e|아빠는 나에게 자전거를 사 주셨다.||{my |}dad bought me a/ bike|{my |}dad bought a/ bike for me
+e|그녀는 우리에게 수학을 가르친다.||she teaches us math|she teaches math to us
+n|나의 할머니는 우리에게 점심을 요리해 주셨다.||my grandmother {cooked|made} us lunch|my grandmother {cooked|made} lunch for us
+n|나는 내 개에게 물을 주었다.||I gave my dog {some |}water|I gave {some |}water to my dog
+n|그 여자는 우리에게 길을 보여 주었다.|woman,show,us,way|the woman showed us the way|the woman showed the way to us
+n|너는 네 친구에게 선물을 보냈니?|send,your,friend,gift|did you send your friend a/ gift?|did you send a/ gift to your friend?
+n|그는 나에게 그의 비밀을 말하지 않았다.||he did not tell me his {secret|secrets}|he did not tell his {secret|secrets} to me
+n|나는 너에게 이 모자를 사 줄 것이다.|will,buy,this hat|I will/am buy you this hat|I will/am buy this hat for you
+n|그 선생님은 학생들에게 재미있는 책을 주셨다.|teacher,give,students,fun book|the teacher gave {the|her|his} students {a fun book|fun books|an interesting book|interesting books}|the teacher gave {a fun book|fun books|an interesting book|interesting books} to {the|her|his} students
+n|나의 삼촌은 나에게 장난감을 만들어 주셨다.||my uncle made me {a toy|toys|the toy}|my uncle made {a toy|toys|the toy} for me
+h|나는 배고팠기 때문에, 엄마가 나에게 샌드위치를 만들어 주셨다.|because,hungry,mom,make,sandwich|{my |}mom made {me a sandwich|a sandwich for me} @because I was hungry|I was hungry ;so {my |}mom made {me a sandwich|a sandwich for me}
+h|그녀는 나에게 꽃을 주었고, 나는 그녀에게 카드를 주었다.|give,flower,and,card|she gave {me a flower|a flower to me|me flowers|flowers to me} ;and I gave {her a card|a card to her}
+h|누가 너에게 이 책을 주었니?|who,give,you,this book|who gave you this book?|who gave this book to you?
+#? 5형식 S + V + O + C 로 쓸 것
+#! 5형식의 C 는 O 를 설명해요. make · keep + O + a, call + O + n, want + O + to + v, watch · hear + O + v 예요.
+e|그 노래는 나를 행복하게 만들었다.||the song made me happy
+e|우리는 그 개를 Max라고 부른다.||we call the dog Max
+e|그녀는 방을 깨끗하게 유지했다.||she kept {the|her} room clean
+e|엄마는 수프를 뜨겁게 유지했다.||{my |}mom kept the soup hot
+e|나는 네가 행복하기를 원한다.||I want you to be happy
+e|우리는 그가 축구하는 것을 지켜봤다.||we {watched|saw} him {play|playing} soccer
+e|나는 그가 노래하는 것을 들었다.||I heard him {sing|singing}
+e|그들은 그를 왕이라고 부른다.||they call him {|a |the }king
+n|엄마는 나에게 설거지를 하라고 명령했다.|mom,order,wash the dishes|{my |}mom ordered me to {wash|do} the dishes
+n|긴 하루는 우리를 피곤하게 만들었다.|long day,make,us,tired|the long day made us tired
+n|나는 그녀가 방에 들어가는 것을 보았다.|see,her,enter,room|I {saw|watched} her {enter|entering|go into|going into} the room
+n|선생님은 우리가 조용히 하기를 원하신다.|teacher,want,us,be quiet|{the |our |my |}teacher wants us to be quiet
+n|이 외투는 너를 따뜻하게 유지해 줄 것이다.|this coat,will,keep,you,warm|this coat {will|is going to} keep you warm
+n|나의 부모님은 내가 일찍 자기를 원하신다.|parents,want,me,go to bed,early|my parents want me to {go to bed|sleep|go to sleep} early
+n|우리는 그 학생을 반장으로 뽑았다.|elect,student,class president|we elected the student {|the |a }class president
+n|너는 그 아기가 우는 것을 들었니?|hear,baby,cry|did you hear the baby {cry|crying}?
+n|나는 그 시험이 쉽다는 것을 알았다.|find,test,easy|I found the test easy
+n|사람들은 그 소녀를 천재라고 불렀다.|people,call,girl,genius|{|the }people called the girl a genius
+n|그 큰 소리는 고양이를 무섭게 만들었다.|loud sound,make,cat,scared|the loud sound made {the|my} cat scared
+n|그는 나에게 창문을 닫으라고 말했다.|tell,close,window|he told me to close the {window|windows}
+h|그는 나를 웃게 만들었지만, 그의 이야기는 사실이 아니었다.|make,laugh,but,story,true|he made me {laugh|smile} ;but his story was not true
+h|나의 아빠가 집에 오셨을 때, 나는 문이 열리는 것을 들었다.|when,come home,hear,door,open|I heard the door {open|opening} @when my dad came home
+h|비가 왔기 때문에, 우리는 창문을 닫힌 상태로 유지했다.|because,rain,keep,window,closed|we kept the {window|windows} closed @because it {rained|was raining|was rainy}|it {rained|was raining|was rainy} ;so we kept the {window|windows} closed
+#? 우리말에 맞는 문장 형식으로 쓸 것
+#! 먼저 V 를 찾고, 그 뒤에 C 가 필요한지 O 가 필요한지(하나인지 둘인지) 생각해 보세요.
+e|그 별은 밝게 빛난다.|star,shine,brightly|the star shines {brightly|bright}
+e|그는 유명해졌다.||he {became|got} famous
+e|나는 그 답을 안다.||I know the {answer|answers}
+e|그녀는 나에게 물을 주었다.||she gave me {some |}water|she gave {some |}water to me
+e|그들은 나를 Mina라고 불렀다.||they called me Mina
+e|그 개는 집 안으로 들어왔다.|dog,come,into,house|the dog came into the house
+e|우리는 아침에 빵을 먹는다.|eat,bread,in the morning|we eat {|the |some }bread in the morning|in the morning{,|} we eat {|the |some }bread
+e|나는 그에게 내 펜을 빌려주었다.||I lent him my pen|I lent my pen to him
+e|이 책은 나를 졸리게 만든다.||this book makes me sleepy
+n|그 노인은 천천히 걸었다.|old man,walk,slowly|the old man walked slowly
+n|그 꽃들은 아름답게 보인다.|flowers,look,beautiful|the flowers look beautiful
+n|나의 아빠는 나에게 수영하는 것을 가르쳐 주셨다.|dad,teach,me,to swim|my dad taught me {how |}to swim
+n|나는 내 숙제를 하고 있다.||I am doing my homework
+n|그 소년은 자라서 과학자가 되었다.|boy,grow up,become,scientist|the boy grew up and became a scientist|the boy grew up to {be|become} a scientist
+n|나의 할아버지는 우리에게 돈을 주셨다.||my grandfather gave us {some |}money|my grandfather gave {some |}money to us
+n|그녀는 그 아이가 자는 것을 지켜보았다.|watch,child,sleep|she watched the child {sleep|sleeping}
+n|아무도 그 방에 들어가지 않았다.|nobody,enter,room|{nobody|no one} {entered|went into} the room
+n|너의 새 신발은 비싸 보인다.|your,new shoes,look,expensive|your new shoes look expensive
+n|그 도둑은 창문으로 도망갔다.|thief,run away,through the window|the thief ran away through {the|a} window
+n|나의 엄마는 우리에게 매일 우유를 사 주신다.|mom,buy,us,milk,every day|my mom buys us {some |}milk #every day|my mom buys {some |}milk for us #every day
+n|그 빨간 드레스는 그녀를 아름답게 만들었다.|red dress,make,her,beautiful|the red dress made her {|look }beautiful
+n|나는 어젯밤에 이상한 소리를 들었다.|hear,strange sound,last night|I heard {a|the} strange {sound|noise} #last night
+n|왜 너는 나를 천사라고 부르니?|why,call,angel|why do you call me an angel?
+n|그 과일은 달지만, 비싸다.|fruit,sweet,but,expensive|the fruit is sweet &but(it) is expensive|the fruit is sweet but expensive
+h|나는 문을 두드렸지만, 아무도 대답하지 않았다.|knock on,door,but,nobody,answer|I knocked on the door ;but {nobody|no one} answered
+h|그녀가 나에게 전화했을 때, 나는 저녁을 먹고 있었다.|when,call,eat,dinner|I was {eating|having} dinner @when she called me
+h|그 아이는 용감했기 때문에, 우리는 그를 영웅이라고 불렀다.|because,child,brave,call,hero|we called him a hero @because the child was brave|the child was brave ;so we called him a hero|we called the child a hero @because he was brave
+h|네 선생님은 너에게 무엇을 가르치시니?|what,your,teacher,teach,you|what does your teacher teach {|to }you?
+h|나는 친구에게 편지를 썼고, 그것은 그를 웃게 만들었다.|write,friend,letter,and,make,smile|I wrote {my friend a letter|a letter to my friend} ;and it made him {smile|laugh}
+h|그 산은 높고, 겨울에 하얗게 변한다.|mountain,high,and,turn,white,in winter|the mountain is high &and(it) {turns|becomes|gets} white in {|the }winter
+h|나의 삼촌은 농장에서 일하시고, 우리에게 신선한 달걀을 보내 주신다.|uncle,work,on a farm,and,send,fresh eggs|my uncle works on {a|the} farm &and(he) sends {us fresh eggs|fresh eggs to us}
+h|내가 어렸을 때, 나의 엄마는 나에게 매일 밤 책을 읽어 주셨다.|when,young,mom,read,book,every night|my mom read {me a book|a book to me|me books|books to me} {every|each} night @when I was {young|little|a child}|{every|each} night{,|} my mom read {me a book|a book to me|me books|books to me} @when I was {young|little|a child}
+n|그 원숭이는 긴 꼬리를 가지고 있다.||the monkey has a long tail
+n|나의 고양이는 상자 안에서 잠들었다.|cat,fall asleep,in the box|my cat fell asleep in {the|a} box|my cat slept in {the|a} box
+n|너는 언제 그에게 편지를 보냈니?|when,send,letter|when did you send him a/ letter?|when did you send a/ letter to him?
+h|나는 답을 몰라서, 선생님께 도와달라고 부탁했다.|know,answer,so,ask,teacher,help|I did not know the {answer|answers} ;so I asked {my|the} teacher to help me|I asked {my|the} teacher to help me @because I did not know the {answer|answers}|I did not know the {answer|answers} ;so I asked {my|the} teacher {for help|to help}
+h|그 가수는 무대에서 노래했고, 모든 사람을 행복하게 만들었다.|singer,sing,on the stage,and,make,everyone,happy|the singer sang on {the |}stage &and(she) made {everyone|everybody} happy|the singer sang on {the |}stage ;and he made {everyone|everybody} happy
+h|너는 네 강아지를 뭐라고 부르고, 그것은 어디에서 자니?|what,call,puppy,and,where,sleep|what do you call your {puppy|dog} ;and where does {it|he|she} sleep?|what do you call your {puppy|dog} and where does {it|he|she} sleep?|what do you call your {puppy|dog}? where does {it|he|she} sleep?
+h|네가 나에게 네 비밀을 말하면, 나는 아무에게도 말하지 않을 것이다.|if,tell,secret,will,anyone|I {will not|am not going to} tell anyone @if you tell {me your secret|your secret to me}|I {will not|am not going to} tell {it to anyone|anyone your secret} @if you tell {me your secret|your secret to me}

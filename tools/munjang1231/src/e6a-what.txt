@@ -1,0 +1,153 @@
+#? 관계대명사 what 을 쓸 것
+#- what
+#! what 은 「~하는 것」이에요. the thing which 와 같아서 앞에 명사가 없어요. what 덩어리가 S 자리면 단수 V(is · was)를 써요.
+e|나는 네가 원하는 것을 안다.||I know what you want
+e|내가 원하는 것은 물이다.||what I want is water
+e|그는 내가 말한 것을 믿었다.||he believed what I said
+e|그녀가 만든 것은 케이크였다.||what she made was a cake
+e|나는 네가 산 것을 보았다.||I saw what you bought
+e|네가 말한 것은 사실이다.||what you said is true
+e|그녀는 내가 요리한 것을 먹었다.||she ate what I cooked
+e|그가 본 것은 곰이었다.||what he saw was a bear
+e|나는 네가 한 것을 기억한다.||I remember what you did
+e|우리가 필요한 것은 시간이다.||what we need is time
+e|이것은 내가 찾은 것이다.||this is what I found
+e|그것은 그가 말한 것이다.||{it|that} is what he said
+e|내가 산 것은 책이었다.||what I bought was a book
+e|그들은 네가 한 것을 안다.||they know what you did
+e|그녀가 읽은 것은 편지였다.||what she read was a letter
+e|나는 내가 본 것을 그렸다.||I drew what I saw
+e|네가 들은 것은 음악이었다.||what you heard was music
+e|나에게 네가 가진 것을 보여 줘.|show,me,you,have|show me what you have|show what you have to me
+e|그가 고친 것은 차였다.||what he fixed was a car
+e|나는 엄마가 만드신 것을 좋아한다.||I like what my/ mom made
+e|이것은 네가 원했던 것이니?||is this what you wanted?
+e|우리는 그가 쓴 것을 읽었다.||we read what he wrote
+e|그녀가 좋아하는 것은 꽃이다.|she,like,flowers|what she likes is flowers|what she likes are flowers
+e|나는 네가 생각하는 것을 안다.||I know what you {think|are thinking}
+e|그가 부른 것은 옛날 노래였다.||what he sang was an old song
+e|저것은 내가 원하는 것이 아니다.||that is not what I want
+e|내가 마신 것은 우유였다.||what I drank was milk
+e|너는 네가 배운 것을 기억하니?||do you remember what you learned?
+e|그녀는 그가 준 것을 열었다.||she opened what he gave {|her|to her}
+e|네가 필요한 것은 휴식이다.|you,need,rest|what you need is {rest|a rest|some rest}
+e|나는 내가 가진 것을 너에게 줄 것이다.||I will/am give you what I have|I will/am give what I have to you
+e|내가 배운 것은 영어였다.||what I learned was English
+e|그는 비싼 것을 샀다.||he bought what was expensive
+e|중요한 것은 사랑이다.||what is important is love
+e|내가 심은 것은 나무였다.||what I planted was a tree
+e|그들이 만든 것은 다리였다.||what they {made|built} was a bridge
+e|나는 네가 요리한 것을 먹을 것이다.||I will/am eat what you cooked
+e|그녀가 잃어버린 것은 반지였다.||what she lost was a ring
+e|나는 네가 말하는 것을 들을 수 없다.||I can not hear what you {say|are saying}
+e|네가 본 것은 별이었다.||what you saw was a star
+e|나무에서 떨어진 것은 사과였다.||what {fell from|fell off} the tree was an apple
+e|나는 네가 말한 것을 이해한다.||I understand what you said
+e|이것은 우리가 찾고 있는 것이다.|this,we,look for|this is what we are looking for
+e|그가 그린 것은 고양이였다.||what he {drew|painted} was a cat
+e|우리는 그녀가 말한 것을 썼다.||we wrote {|down} what she said
+e|내가 가장 좋아하는 것은 피자이다.|I,like,the most,pizza|what I like {|the} {most|best} is pizza
+e|그것은 내가 필요한 것이 아니다.||{it|that} is not what I need
+e|그가 부순 것은 컵이었다.||what he broke was a cup
+e|나는 네가 가르쳐 준 것을 잊지 않았다.|I,forget,you,teach,me|I did not forget what you taught {|me}|I have not forgotten what you taught {|me}
+e|그녀는 내가 원하는 것을 모른다.||she does not know what I want
+n|내가 생일에 원하는 것은 새 카메라이다.|want,for my birthday,new camera|what I want for my birthday is a new camera
+n|그녀가 어제 나에게 준 것은 그녀의 옛날 사진이었다.|give,me,yesterday,old picture|what she gave me yesterday was her old picture|what she gave to me yesterday was her old picture
+n|나는 네가 상자 안에 숨긴 것을 찾았다.|find,hide,in the box|I found what you hid in the box
+n|너는 선생님이 말씀하신 것을 이해했니?|understand,teacher,say|did you understand what {the|your} teacher said?
+n|나를 행복하게 만드는 것은 내 가족이다.||what makes me happy is my family
+n|우리가 지금 해야 하는 것은 방을 청소하는 것이다.|have to,do,now,clean,room|what we {have to|must|should} do now is {to clean|clean|cleaning} {the|our} room
+n|그는 자신이 본 것을 경찰에게 말했다.|tell,police,see|he told the police what he saw|he told what he saw to the police
+n|네가 믿는 것이 항상 옳은 것은 아니다.|believe,always,right|what you believe is not always right
+n|나는 가게에서 내가 원하는 것을 찾을 수 없었다.|find,want,store|I could not find what I wanted {in|at} the store|{in|at} the store{,|} I could not find what I wanted
+n|그 의사가 말한 것은 매우 중요하다.|doctor,say,very,important|what the doctor said is very/ important
+n|내 여동생이 그리고 있는 것은 우리 집이다.|sister,draw,house|what my yb/ sister is {drawing|painting} is {our|my} house
+n|네가 오늘 할 수 있는 것을 내일로 미루지 마라.|put off,until tomorrow,can,do,today|do not put off until tomorrow what you can do today|do not put off what you can do today until tomorrow
+n|상자 안에 있는 것은 네 것이 아니라 내 것이다.|in the box,not,yours,mine|what is in the box is not yours but mine|what is in the box is mine, not yours
+n|그가 어젯밤에 들은 것은 이상한 소리였다.|hear,last night,strange sound|what he heard last night was a strange sound
+n|나는 네가 나를 위해 해 준 것을 절대 잊지 않을 것이다.|never,forget,do,for me|I will never forget what you {did|have done} for me
+n|그녀가 말한 것은 우리 모두를 놀라게 했다.|say,surprise,all of us|what she said surprised {all of us|us all}
+n|이것은 내 할아버지가 만드신 것이 아니다.|this,grandfather,make|this is not what my grandfather made
+n|너는 네가 산 것을 나에게 보여 줄 수 있니?|can,show,buy|{can|could} you show me what you bought?|{can|could} you show what you bought to me?
+n|아이들이 필요한 것은 많은 장난감이 아니다.|children,need,many toys|what {|the} children need is not lots/ toys
+n|나는 냉장고에 있는 것을 먹었다.|eat,in the refrigerator|I ate what was in the {refrigerator|fridge}
+n|그가 나에게 빌린 것은 내 자전거였다.|borrow,from me,bike|what he borrowed from me was my bike
+n|네가 어제 놓친 것은 마지막 버스였다.|miss,yesterday,last bus|what you missed yesterday was the last bus
+n|우리는 우리가 배운 것을 연습해야 한다.|must,practice,learn|we must/ practice what we {learned|have learned|learn}
+n|그녀는 그녀가 읽은 것에 대해 이야기했다.|talk about,read|she {talked|spoke} about what she read
+n|나는 그들이 파티에서 먹은 것이 궁금하다.|know,want,eat,at the party|I want to know what they {ate|had} at the party
+n|하늘에서 빛나고 있는 것은 별이 아니라 비행기이다.|shine,in the sky,star,airplane|what is shining in the sky is not a star but {an airplane|a plane}
+n|네가 만든 것은 내가 만든 것보다 더 크다.|make,bigger than|what you made is bigger than what I made
+n|그녀가 입고 있는 것은 할머니의 옷이다.|wear,grandmother's,dress|what she is wearing is her grandmother's {dress|clothes}
+n|나는 네가 왜 우는지 알지만, 네가 원하는 것은 모른다.|know,why,cry,but,want|I know why you {cry|are crying} ;but I do not know what you want|I know why you {cry|are crying} but do not know what you want
+n|그 상점이 파는 것은 비싸지 않다.|store,sell,expensive|what the store sells is not expensive
+n|내가 가장 필요한 것은 너의 도움이다.|I,need,the most,help|what I need {|the} most is your help
+n|나의 형은 항상 그가 하고 싶은 것을 한다.|brother,always,do,want|my ob/ brother always does what he wants {|to do|to}
+n|네가 찾고 있는 것은 책상 아래에 있다.|look for,under the desk|what you are looking for is under the desk
+n|그것은 우리가 기대한 것이 아니었다.|that,expect|{that|it} was not what we expected
+n|그 소년이 던진 것은 창문을 깼다.|boy,throw,break,window|what the boy threw broke the window
+n|나는 엄마가 산 것을 부엌으로 옮겼다.|carry,mom,buy,to the kitchen|I {carried|moved|took} what my mom bought {to|into} the kitchen
+n|맛있는 냄새가 나는 것은 빵이다.|smell,good,bread|what smells {good|delicious|nice} is {|the} bread
+n|그가 하고 있는 것은 위험해 보인다.|do,look,dangerous|what he is doing looks dangerous
+n|네가 방금 들은 것은 비밀이다.|just,hear,secret|what you {|have} just heard is a secret
+n|우리는 우리가 할 수 있는 것을 했다.|do,can|we did what we could {|do}
+n|나는 신문에서 읽은 것을 믿지 않는다.|believe,read,in the newspaper|I do not believe what I read in the {newspaper|newspapers}
+n|그 아기가 만지고 있는 것은 내 전화기이다.|baby,touch,phone|what the baby is touching is my phone
+n|네가 지금 먹고 있는 것은 무엇으로 만들어졌니?|eat,now,made of,what|what is {what you are eating now|the thing which you are eating now} made of?
+n|그들은 그 소녀가 원하는 것을 사 주었다.|buy,for,girl,want|they bought what the girl wanted {|for her}|they bought the girl what she wanted
+n|선생님은 우리가 만든 것을 벽에 붙이셨다.|teacher,put,make,on the wall|{the|our} teacher put what we made on the wall
+n|내가 정말로 알고 싶은 것은 너의 이름이다.|really,want,know,name|what I really want to know is your name
+n|나의 엄마는 내가 말한 것 때문에 화가 나셨다.|mom,angry,because of,say|my mom {was|got} angry because of what I said|because of what I said{,|} my mom {was|got} angry
+n|네가 배우는 것은 언젠가 너를 도울 것이다.|learn,help,someday|what you learn {will|is going to} help you {someday|one day|some day}|{someday|one day}{,|} what you learn {will|is going to} help you
+n|그가 원했던 것은 돈이 아니라 친구였다.|want,not,money,friend|what he wanted was not money but {a friend|friends}
+n|나는 그녀에게 그녀가 좋아하는 것을 주고 싶다.|want,give,like|I want to give her what she likes|I want to give what she likes to her
+n|네 가방 안에 있는 것을 보여 주세요.|show,me,in your bag|{please |}show me what is in your bag{|, please| please}|{please |}show me what you have in your bag{|, please| please}
+n|그 책이 말하는 것은 어렵지 않다.|book,say,difficult|what the book says is not {difficult|hard}
+n|우리가 내일 할 것은 새 집을 짓는 것이다.|do,tomorrow,build,new house|what we {will|are going to} do tomorrow is {to build|build|building} a new house
+n|나를 화나게 만든 것은 그의 거짓말이었다.|make,angry,lie|what made me angry was his {lie|lies}
+n|나는 그가 거기서 산 것을 좋아하지 않았다.|like,buy,there|I did not like what he bought there
+n|네가 심은 것은 나무였니?|plant,tree|was what you planted a tree?
+n|그녀가 나에게 말한 것은 비밀이었다.||what she told me was a secret
+n|너는 네 부모님이 너에게 말씀하신 것을 들어야 한다.|should,listen to,parents,tell|you {should|must|have to} listen to what your parents {tell|told} you
+n|그 할머니가 기다리는 것은 아들의 전화이다.|old woman,wait for,son's call|what the {old woman|grandmother} is waiting for is her son's call|what the {old woman|grandmother} waits for is her son's call
+n|내가 그린 것을 봐.||look at what I {drew|painted}
+n|나는 네가 요리한 것이 맛있다고 생각한다.|think,cook,delicious|I think that/ what you cooked is delicious
+n|아무도 그가 한 것을 알지 못했다.|nobody,know,do|{nobody|no one} knew what he {did|had done}
+n|네가 듣고 있는 것은 새의 노래이다.|listen to,bird's song|what you are listening to is a bird's song|what you are listening to is {the|a} song of {a|the} bird
+n|나의 아빠가 나에게 가르쳐 준 것은 수영이었다.|dad,teach,swimming|what my dad taught {me|to me|} was swimming
+n|내가 말하고 싶은 것은 이것이다.|want,say,this|what I want to say is this
+n|그가 읽고 있는 것은 만화책이 아니다.|read,comic book|what he is reading is not a comic book
+n|나는 네가 어제 말한 것에 동의한다.|agree with,say,yesterday|I agree with what you said yesterday
+n|그녀는 자신이 가진 것에 만족한다.|happy with,have|she is {happy|satisfied} with what she has
+n|우리가 아는 것은 많지 않다.|know,much|what we know is not {much|a lot}
+n|나의 엄마가 요리한 것은 항상 맛있다.|mom,cook,always,delicious|what my mom {cooks|makes} is always delicious
+h|내가 원하는 것은 비싸지 않지만, 찾기가 어렵다.|want,expensive,difficult,find|what I want is not expensive ;but it is {difficult|hard} to find {|it}|what I want is not expensive but {|it }is {difficult|hard} to find
+h|네가 한 것은 작아 보일 수도 있지만, 많은 사람들을 도왔다.|do,may,look small,help,many people|what you did {may|might} look small ;but it helped {many|a lot of|lots of} people|what you did {may|might} look small but helped {many|a lot of|lots of} people
+h|네가 어제 배운 것을 잊어버렸다면, 네 선생님께 물어봐라.|if,forget,learn,yesterday,ask|ask your teacher @if you {forgot|have forgotten} what you learned yesterday
+h|그가 말한 것은 사실이었기 때문에, 아무도 화내지 않았다.|because,say,true,nobody,angry|{nobody|no one} {was|got} angry @because what he said was true|what he said was true ;so {nobody|no one} {was|got} angry
+h|네가 필요한 것과 네가 원하는 것은 다르다.|need,want,different|what you need and what you want are different|what you need is different from what you want
+h|나는 그녀가 말한 것을 들었지만, 이해할 수 없었다.|hear,say,but,could,understand|I heard what she said &but(I) could not understand {|it}
+h|우리가 오늘 하는 것이 우리의 미래를 바꿀 것이다.|do,today,change,future|what we do today {will|is going to} change our future
+h|그가 만든 것은 내가 지금까지 본 가장 이상한 의자였다.|make,the strangest chair,ever,see|what he made was the strangest chair {that |which |}I {had|have|} ever {seen|saw}
+h|네가 상자 안에서 찾은 것은 네 할머니가 쓰신 편지니?|find,in the box,letter,grandmother,write|is what you found in the box {a|the} letter {which |that |}your grandmother wrote?
+h|나는 내가 할 수 있는 것을 했지만, 우리 팀은 졌다.|do,can,team,lose|I did what I could {|do} ;but my/ team lost
+h|비가 왔을 때, 우리가 할 수 있던 것은 기다리는 것뿐이었다.|when,rain,could,do,wait|what we could do was {to wait|wait} @when it rained|what we could do was only {to wait|wait} @when it rained|what we could do was just {to wait|wait} @when it rained
+h|네가 말하는 것보다 네가 하는 것이 더 중요하다.|say,do,more important|what you do is more important than what you say
+h|그 소녀가 원하는 것은 그녀와 함께 놀 친구이다.|girl,want,friend,play with|what the girl wants is a friend to play with {|her}|what the girl wants is a friend who {will play|plays|can play} with her
+h|나는 아빠에게 내가 부순 것을 보여 드렸고, 아빠는 웃으셨다.|show,dad,break,and,laugh|I showed my dad what I broke ;and {he|my dad} {laughed|smiled}
+h|너는 네가 가장 좋아하는 것을 왜 버렸니?|why,throw away,like the most|why did you throw away what you {like|liked} {|the} {most|best}?|why did you throw what you {like|liked} {|the} {most|best} away?
+h|그 과학자가 발견한 것은 매우 작지만, 아주 중요하다.|scientist,discover,small,important|what the scientist {discovered|found} is very/ small ;but it is very/ important|what the scientist {discovered|found} is very/ small but very/ important
+h|네가 원하는 것을 말해 주면, 나는 그것을 만들어 줄 것이다.|if,tell,want,make|I will/am make it {|for you} @if you tell me what you want
+h|나는 피곤했기 때문에, 선생님이 말씀하신 것을 듣지 못했다.|tired,hear,teacher,say|I {did not|could not} hear what {the|my} teacher said @because I was tired|I was tired ;so I {did not|could not} hear what {the|my} teacher said
+h|그가 무서워하는 것은 어둠이 아니라 혼자 있는 것이다.|afraid of,not,the dark,being alone|what he is {afraid|scared} of is not the dark but being alone|what he is {afraid|scared} of is not {the dark|darkness} but {being|to be} alone
+h|이것은 내가 원했던 것은 아니지만, 나는 이것을 좋아한다.|this,want,like|this is not what I wanted ;but I like {it|this}
+h|사람들이 우리에 대해 생각하는 것은 중요하지 않다.|people,think about,important|what {|the} people think {about|of} us is not important|what {|the} people think {about|of} us does not matter
+h|나는 네가 보고 있는 것을 볼 수 없다.|can,see,look at|I can not see what you are {looking at|seeing|watching}
+h|그녀가 만든 것과 내가 만든 것 중 어느 것이 더 좋니?|which,better,make|which is better, what she made or what I made?
+h|너는 네가 한 것에 대해 미안하다고 말했니?|say sorry,for,do|did you say sorry for what you did?|did you say that/ you were sorry for what you did?
+h|눈으로 볼 수 없는 것이 더 중요할 수도 있다.|you,can,see,with your eyes,may,more important|what you can not see with your eyes {may|might|can} be more important|what we can not see with our eyes {may|might|can} be more important
+h|나는 네가 어디에 사는지는 알지만, 네가 하는 일은 모른다.|know,where,live,but,do|I know where you live ;but I do not know what you do|I know where you live but do not know what you do
+h|나는 매일 밤 그날 배운 것을 일기에 쓴다.|every night,write,learn,that day,in my diary|I write what I {learned|learn} that day in my diary {every|each} night|{every|each} night{,|} I write what I {learned|learn} that day in my diary|I write in my diary what I {learned|learn} that day {every|each} night
+h|네가 가진 것을 다른 사람들과 나눌 수 있니?|can,share,have,with other people|{can|could} you share what you have with {other people|others}?
+h|그가 요리한 것은 매웠지만, 모두가 그것을 좋아했다.|cook,spicy,everyone,like|what he cooked was spicy ;but {everyone|everybody} liked it
+h|내가 사고 싶었던 것은 이미 팔렸다.|want,buy,already,sold|what I wanted to buy was already sold {|out}|what I wanted to buy {has|had} already been sold {|out}
