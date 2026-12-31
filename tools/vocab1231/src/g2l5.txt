@@ -1,0 +1,237 @@
+#title Lesson 5|The City as a Canvas
+#not represent mean
+#not clue hint answer
+#not artwork painting
+#not area
+#not wide
+V|represent|v|to be a sign of something|나타내다, 상징하다|to have nothing to do with something
+V|create|v|to make something new|창작하다, 만들다|to break something new
+V|spray|v|to put very small drops of a liquid on something|(스프레이로) 뿌리다|to dry all the drops of a liquid on something
+V|drop|v|to let something fall to the ground|떨어뜨리다|to pick something up from the ground
+V|visit|v|to go to see a place or a person|방문하다|to go away from a place or a person
+V|carry|v|to hold something and take it with you|나르다, 담고 있다|to put something down and leave it behind
+V|walk|v|to move on foot|걷다|to move by car
+V|turn|v|to move in a different direction|돌다|to keep going in the same direction
+V|meet|v|to see and talk to someone by chance or by plan|만나다|to say goodbye to someone and leave
+V|figure|n|the shape of a person in a picture|(그림 속) 인물, 형상|the frame around a picture
+V|clue|n|something that helps you find an answer|단서|something that makes an answer hard to find
+V|area|n|a part of a city or a country|지역|the most important person in a city or a country
+V|artwork|n|a painting or something else that an artist made|예술 작품|a machine or something else that an engineer fixed
+V|wall|n|one of the sides of a room or a building|벽|the top part of a room or a building
+V|dot|n|a small round mark|점|a long straight mark
+V|line|n|a long thin mark|선|a small round mark
+V|message|n|an idea that a book or a painting tries to give people|메시지, 전하려는 뜻|the money that people pay for a book or a painting
+V|nature|n|plants, animals, and everything not made by people|자연|buildings, cars, and everything made by people
+V|opinion|n|what someone thinks about something|의견|what someone wears for something
+V|pleasure|n|a feeling of being happy|기쁨|a feeling of being angry
+V|chewing gum|n|a sweet that you bite again and again but do not swallow|껌|a sweet that you swallow right away without biting it
+V|artist|n|someone who paints or makes art|예술가|someone who only buys and sells art
+V|worker|n|someone who does a job|노동자, 일하는 사람|someone who does not have a job
+V|future|n|the time that will come after now|미래|the time that came before now
+V|past|n|the time before now|과거|the time after now
+V|wish|n|something that you hope will happen|소원, 바람|something that you fear will happen
+V|tour|n|a trip to see different places|관광, 여행|a long rest in one place
+V|sprayer|n|a tool that you use to put paint or water on something in small drops|분무기|a tool that you use to cut paper into small pieces
+V|colorful|adj|having a lot of bright colors|색깔이 다채로운|having no colors, only black and white
+V|lively|adj|full of life and energy|활기 넘치는|quiet, without life or energy
+V|leafless|adj|having no leaves|잎이 없는|having a lot of green leaves
+V|modern|adj|of the present time|현대의|of a very old time
+V|tiny|adj|very, very small|아주 작은|very, very big
+V|famous|adj|known by many people|유명한|known by nobody
+V|personal|adj|about one person's own life or feelings|개인적인|about the whole country's law
+V|hip|adj|cool and in fashion|멋진, 최신 유행의|old and out of fashion
+V|human|adj|of people|인간의|of trees
+V|internationally|adv|in many countries|국제적으로|in only one small town
+V|closely|adv|carefully and with attention|자세히, 면밀히|quickly and without attention
+V|straight|adv|in a line, without turning|똑바로|in a circle, turning again and again
+Y|see saw seen;give gave given;hold held held;tell told told;meet met met;spray sprayed sprayed;carry carried carried;drop dropped dropped;take took taken;get got gotten;come came come;find found found;represent represented represented;create created created;use used used;draw drew drawn;build built built;stand stood stood;paint painted painted;fly flew flown;begin began begun;buy bought bought;lose lost lost;hang hung hung;plan planned planned
+K|유의어|famous - well-known;clue - hint;tiny - very small;create - make;area - region;closely - carefully;modern - present-day;pleasure - joy
+K|반의어|past - future;tiny - huge;rich - poor;above - below;left - right;famous - unknown;same - different;near - far
+K|형용사 - 부사|close - closely;international - internationally;careful - carefully;personal - personally;kind - kindly;loud - loudly
+K|명사 - 형용사|color - colorful;person - personal;fame - famous;nature - natural;society - social;nation - national
+K|동사 - 명사|please - pleasure;paint - painting;create - creation;represent - representation;draw - drawing;meet - meeting
+K|동사 - 사람|visit - visitor;work - worker;paint - painter;travel - traveler;create - creator;write - writer
+K|원형 - 과거형|see - saw;hold - held;give - gave;meet - met;draw - drew;come - came
+K|단수 - 복수|body - bodies;leaf - leaves;person - people;city - cities;line - lines;foot - feet
+P|Banksy ____ a green tree on the wall last spring.|created|creating;create;creates;creat|과거의 일 → created
+P|The three figures ____ by STIK in 2014.|were painted|painted;were painting;are paint;was painted|수동태 과거, 주어가 복수 → were painted
+P|I ____ my friend at the park last Saturday.|met|meeted;meet;meeting;meets|last Saturday → 과거. meet - met - met
+P|She ____ a sprayer in her hand and smiled.|held|holded;hold;holden;holding|smiled와 같은 과거 → hold - held - held
+P|Have you ever ____ any street art in London?|seen|saw;see;seeing;sees|Have + p.p. → see - saw - seen
+P|A boy ____ his gum on the street a minute ago.|dropped|droped;drop;dropping;drops|a minute ago → 과거. p를 한 번 더 쓴다.
+P|The picture was ____ by a famous artist.|drawn|drew;drawed;draw;drawing|수동태 be + p.p. → draw - drew - drawn
+P|He has ____ a message on the wall for us.|left|leave;leaved;leaving;leaves|has + p.p. → leave - left - left
+G|He made a green tree by ____ paint on a wall.|spraying|spraing;sprayed;spray;sprays|by(전치사) + v-ing → spraying
+G|He is famous for ____ only lines and dots.|using|useing;use;used;uses|for(전치사) + v-ing → using
+G|Many people are ____ care of nature.|taking|takeing;take;took;taken|are + v-ing → taking
+G|The bus is ____ at the next stop.|stopping|stoping;stop;stopped;stops|is + v-ing → stopping (p를 한 번 더)
+S|Banksy is an {{internationally}} famous artist.|known around the world|known only in his town;a very rich;a very young;loved by children|internationally famous = 세계적으로 유명한
+S|His paintings are {{tiny}}.|very small|very large;very old;very bright;very expensive|tiny = very small (아주 작은)
+S|This will give you a {{clue}}.|hint|gift;prize;chance;problem|clue = hint (단서)
+S|Look {{closely}} at the eyes.|carefully|quickly;happily;sadly;sometimes|closely = carefully (자세히)
+S|Shoreditch is a {{hip}} area.|cool|quiet;poor;cold;small|hip = cool (멋진)
+S|He {{is well known for}} his gum paintings.|is famous for|is worried about;is good to;is tired of;is ready for|be well known for = be famous for (~로 유명하다)
+S|STIK {{created}} this painting.|made|bought;sold;found;hid|create = make (만들다)
+S|The three figures {{represent}} the past, present, and future.|stand for|look for;wait for;ask for;pay for|represent = stand for (나타내다)
+S|His paintings give great {{pleasure}} to people.|joy|pain;money;trouble;time|pleasure = joy (기쁨)
+S|{{In my opinion}}, he is right.|I think|I know;I hope;I hear;I remember|in my opinion = I think (내 생각에는)
+S|It takes {{about}} 25 minutes.|around|exactly;less than;more than;only|about = around (약)
+S|We {{finally}} found the painting.|at last|at first;at once;at least;at times|finally = at last (마침내)
+S|Street art makes cities {{lively}}.|full of energy|full of trash;hard to visit;very quiet;very old|lively = full of energy (활기찬)
+S|He wants us to {{take care of}} nature.|look after|look at;look like;look for;look into|take care of = look after (돌보다)
+S|{{According to}} STIK, it shows the future.|As STIK says|Because of STIK;Thanks to STIK;Unlike STIK;With STIK|according to = ~에 따르면
+S|You can {{get to}} the park by bus.|go to|leave;walk around;look at;stay in|get to = go to (~에 가다)
+S|{{Why don't you}} take a taxi?|How about you|Why do you;Do you have to;When did you;Where do you|Why don't you ~? = How about ~? (~하는 게 어때?)
+S|I'm {{free}} this Saturday.|not busy|not alone;not happy;very tired;very busy|여기서 free = not busy (한가한)
+S|The {{final}} stop is Muswell Hill.|last|first;next;main;best|final = last (마지막의)
+S|These are his {{well-known}} artworks.|famous|new;early;lost;expensive|well-known = famous (유명한)
+S|{{Modern}} street art has many forms.|Today's|Old;Free;Local;Simple|modern = today's (현대의)
+S|Nature {{is having a hard time}}.|is suffering|is having fun;is getting better;is working well;is changing slowly|have a hard time = suffer (힘든 시간을 보내다)
+S|There are {{great pieces of}} street art here.|very good works of|very small books of;very old names of;a few pictures without;a lot of rules for|a piece of art = a work of art (작품)
+S|This is a poor {{area}} of the city.|part|street;wall;house;person|area = part (지역)
+S|The museum isn't {{far from}} here.|a long way from|next to;in front of;the same as;close to|far from = a long way from (~에서 먼)
+S|He {{often}} meets people on the street.|many times|one time;at no time;for the first time;for the last time|often = many times (자주)
+S|A cat is sitting {{next to}} the tree.|beside|behind;under;on;far from|next to = beside (~ 옆에)
+S|{{Hold}} the sprayer, please.|Have in your hand|Put on the floor;Give to me;Throw away;Hide in your bag|hold = 손에 쥐다
+S|She {{dropped}} her pen on the floor.|let her pen fall|picked up her pen;looked for her pen;found her pen;hid her pen|drop = 떨어뜨리다
+S|The painting has a {{social}} message.|about people and how they live|about one's own secret;about animals in the wild;about the weather;about old kings|social = 사회적인
+A|We talked about the {{past}}.|future|history;present;problem;weather|past(과거) ↔ future(미래)
+A|The {{tiny}} paintings are on the ground.|huge|colorful;pretty;personal;old|tiny(아주 작은) ↔ huge(거대한)
+A|{{Poor}} people lived in this area.|Rich|Young;Kind;Sick;Busy|poor(가난한) ↔ rich(부유한)
+A|The street is {{lively}} at night.|quiet|busy;bright;safe;noisy|lively(활기찬) ↔ quiet(조용한)
+A|{{Modern}} art is interesting.|Ancient|Social;Natural;Popular;Personal|modern(현대의) ↔ ancient(고대의)
+A|The zoo is {{far from}} here.|close to|different from;away from;over;below|far from(~에서 먼) ↔ close to(~에 가까운)
+A|Turn {{left}} at the corner.|right|straight;back;slowly;around|left(왼쪽) ↔ right(오른쪽)
+A|It is a {{difficult}} place to find.|easy|dark;quiet;famous;boring|difficult(어려운) ↔ easy(쉬운)
+A|She is a {{famous}} painter.|unknown|well-known;young;poor;popular|famous(유명한) ↔ unknown(알려지지 않은)
+A|The tree is {{behind}} the wall.|in front of|next to;on;near;over|behind(뒤에) ↔ in front of(앞에)
+A|The subway is {{faster}} than the bus.|slower|cheaper;cleaner;better;bigger|faster(더 빠른) ↔ slower(더 느린)
+A|He {{picked up}} the gum.|dropped|chewed;bought;painted;found|pick up(줍다) ↔ drop(떨어뜨리다)
+A|It takes {{more}} than 30 minutes.|less|longer;better;fewer than;much|more(더 많이) ↔ less(더 적게)
+A|{{Get off}} the bus here.|Get on|Get up;Get out of;Wait for;Get to|get off(내리다) ↔ get on(타다)
+A|I read a {{personal}} letter.|public|long;private;sad;funny|personal(개인적인) ↔ public(공적인)
+A|The {{final}} stop is the park.|first|last;next;main;only|final(마지막의) ↔ first(처음의)
+A|He {{asked}} me about the painting.|answered|told;showed;heard;called|ask(묻다) ↔ answer(답하다)
+A|The leaves are {{above}} the door.|below|beside;around;between;on|above(~ 위에) ↔ below(~ 아래에)
+A|Your answer is {{different from}} mine.|the same as|as long as;better than;next to;far from|different from(~와 다른) ↔ the same as(~와 같은)
+A|The {{beginning}} of the tour was fun.|end|start;middle;guide;part|beginning(시작) ↔ end(끝)
+T|Modern street art comes in many different forms, and it makes cities colorful and ____.|lively|leafless;live;tiny;human|make + 목적어 + 형용사 → lively(활기찬)
+T|Street art makes cities ____ and lively.|colorful|color;colorless;leafless;coloring|거리 예술이 도시를 '다채롭게' → colorful
+T|Today, we are going to see some well-known street ____ in London.|artworks|workers;artists' names;opinions;clues|런던의 거리 '예술 작품' → artworks
+T|Poor ____ used to live in this area, but now it is one of the hippest areas in London.|workers|works;artworks;dots;walls|가난한 '노동자들' → workers
+T|Poor workers used ____ in this area.|to live|living;to living;live;lived|used to + 동사원형: ~하곤 했다, ~했었다
+T|Shoreditch is one of the hippest ____ in London.|areas|area;opinions;figures;clues|one of the 최상급 + 복수 명사 → areas
+T|He is famous for using only lines and ____ in his paintings of human bodies.|dots|walls;clues;wishes;trips|선과 '점' → lines and dots
+T|He uses only lines and dots in his paintings of ____ bodies.|human|leafless;international;final;personal|'인간의' 몸 → human bodies
+T|____ to STIK, the three figures represent the past, present, and future of Shoreditch.|According|Thanks;Next;Because;Close|according to: ~에 따르면
+T|The three figures ____ the past, present, and future of Shoreditch.|represent|spray;visit;drop;meet|세 인물이 '나타내다' → represent
+T|The three figures represent the past, present, and ____ of Shoreditch.|future|history;area;nature;artist|과거, 현재, 그리고 '미래' → future
+T|Which ____ represents which? Look closely at the eyes of the three.|figure|wall;area;line;tour|그림 속 '인물' → figure
+T|Look ____ at the eyes of the three figures.|closely|close to;closing;nearly;hardly|동사 Look을 꾸미는 부사 → closely(자세히)
+T|They are just dots, but they will give you a ____.|clue|wall;sprayer;gum;stop|누가 누구인지 알려 줄 '단서' → clue
+T|Banksy is an ____ famous street artist.|internationally|international;nationality;nation;closely|형용사 famous를 꾸미는 부사 → internationally
+T|Banksy's artworks often carry social ____, and the green tree is a good example.|messages|walls;sprayers;workers;stops|작품에 담긴 사회적 '메시지' → messages
+T|He created a green tree by ____ green paint on a wall.|spraying|dropping by;meeting;visiting;chewing|초록 물감을 '뿌려서' → spraying
+T|He sprayed green paint on a wall behind a ____ tree.|leafless|lively;social;hip;human|뒤 벽에 초록을 칠해 잎처럼 보이게 했다 → leafless(잎이 없는)
+T|Next to the tree, there is a person who is ____ a sprayer.|holding|holding up to;meeting;turning;representing|분무기를 '들고 있는' → holding
+T|In many people's ____, he is telling us that nature is having a hard time.|opinion|figure;area;pleasure;wall|많은 사람들의 '의견'으로는 → in ~'s opinion
+T|He is telling us that ____ is having a hard time.|nature|gum;the sprayer;the museum;opinion|초록 나무 그림이 말하는 것 → nature(자연)
+T|They think he wants us to take better ____ of nature.|care|place;part;time;line|take care of: 돌보다
+T|The final ____ of our tour today is Muswell Hill.|stop|stopping of;clue;figure;wish|관광의 마지막 '장소' → final stop
+T|Wilson is well ____ for painting pictures on gum.|known|famous;knew;know;knowing|be well known for: ~로 유명하다
+T|Wilson paints pictures on gum that people ____ on the street.|drop|represent;spray;visit;turn|사람들이 길에 '버리는' 껌 → drop
+T|His gum paintings often carry ____ messages from people he meets on the street.|personal|hungry;leafless;person;straight|만난 사람들의 '개인적인' 메시지 → personal
+T|The one over here is a happy birthday ____ for a loved one.|wish|wall;clue;tour;worker|생일 축하의 '바람' → wish
+T|Wilson's gum paintings are ____, but they give great pleasure to many people.|tiny|huge;leafless;alive;human|껌 위의 그림은 '아주 작지만' → tiny
+T|Wilson's gum paintings are tiny, but they give great ____ to many people.|pleasure|please;pain;pleasant;opinion|큰 '기쁨'을 준다 → pleasure(명사)
+T|Take line 4, the green line, and get ____ at Hangang Station.|off|on to;up;over;down to|get off: 내리다
+B|The red lines on the map ____ roads.|represent|create;drop;visit;spray|지도에서 빨간 선이 길을 '나타내다' → represent
+B|My mom ____ water on the flowers every morning.|sprays|represents;drops off;visits;meets|꽃에 물을 '뿌리다' → sprays
+B|Be careful. Don't ____ the glass. It will break.|drop|spray;visit;represent;meet|유리잔을 '떨어뜨리지' 마 → drop
+B|This bag is too heavy to ____. Can you help me?|carry|represent;turn;meet;visit|너무 무거워 '들 수' 없다 → carry
+B|The police found a ____ and caught the thief.|clue|wish;pleasure;tour;dot|도둑을 잡게 해 준 '단서' → clue
+B|There are many good restaurants in this ____.|area|opinion;figure;clue;wish|이 '지역'에 식당이 많다 → area
+B|She hung the picture on the ____.|wall|wish;dot;tour;area of opinion|그림을 '벽'에 걸었다 → wall
+B|Connect the ____ with a pencil, and you will see an animal.|dots|walls;areas;opinions;wishes|'점'을 연결하면 그림이 된다 → dots
+B|Draw a straight ____ under the word.|line|wall;wish;area;stop|단어 밑에 곧은 '선' → line
+B|Camping is a good way to enjoy ____.|nature|opinion;future;wall;human|캠핑은 '자연'을 즐기는 방법 → nature
+B|What's your ____ about school uniforms? – I like them.|opinion|area;clue;figure;wall|교복에 대한 '의견' → opinion
+B|Reading is a great ____ to me. It makes me happy.|pleasure|clue;opinion;wall;pain|나를 행복하게 하는 '기쁨' → pleasure
+B|Van Gogh is my favorite ____. I love his paintings.|artist|artwork;worker;art;visitor|내가 좋아하는 '화가' → artist
+B|What do you want to be in the ____?|future|past;history;nature;area|무엇이 되고 싶니 → in the future(미래에)
+B|Close your eyes and make a ____ before you blow out the candles.|wish|dot;wall;clue;tour|촛불을 끄기 전에 '소원'을 빌다 → make a wish
+B|We took a bus ____ of the city and saw many famous places.|tour|wall;wish;opinion;dot|버스로 도시 '관광' → tour
+B|The factory has five hundred ____.|workers|works to;opinions;pleasures;walls of|공장에는 500명의 '노동자' → workers
+B|The garden is ____ in spring. You can see red, yellow, and pink flowers.|colorful|leafless;tiny;colorless;human|빨강, 노랑, 분홍 → colorful(다채로운)
+B|The market was ____ with music and dancing people.|lively|leafless;silent;human;tiny|음악과 춤으로 '활기찬' → lively
+B|In winter, most trees are ____.|leafless|lively;colorful;internationally;hip|겨울에 나무는 '잎이 없다' → leafless
+B|An ant is a ____ animal.|tiny|huge;famous;social media;final|개미는 '아주 작은' 동물 → tiny
+B|Don't ask her ____ questions, like her age or weight.|personal|international;colorful;human;final|나이나 몸무게 같은 '개인적인' 질문 → personal
+B|Paris is ____ for the Eiffel Tower.|famous|colorful;proud;ready;final|파리는 에펠 탑으로 '유명하다' → be famous for
+B|Computers are an important part of ____ life.|modern|ancient;leafless;tiny;past|컴퓨터는 '현대' 생활의 일부 → modern
+B|BTS is ____ popular. They have fans in many countries.|internationally|hardly;closely;straight;secretly|여러 나라에 팬이 있다 → internationally
+B|Listen ____ to what I say. It is very important.|closely|loudly;internationally;straight;quickly|중요하니 '주의 깊게' 들어 → closely
+B|Go ____ for two blocks and turn right.|straight|close;colorful;lively;off|'똑바로' 가다가 → go straight
+B|The ____ body has about 206 bones.|human|modern;leafless;social;hip|뼈가 약 206개인 '인간의' 몸 → human body
+B|How can I ____ to the museum? – Take the subway.|get|arrive;visit;reach;take|get to: ~에 가다. visit, reach는 to 없이, arrive는 at과 쓴다.
+B|How ____ will it take? – About ten minutes.|long|far;much;many;often|걸리는 시간 → How long
+B|You can go there ____ bus.|by|with;on a;for;in|by + 교통수단
+B|My dad ____ to smoke, but he doesn't now.|used|uses;using;is used;was|used to + 동사원형: (예전에) ~했었다
+B|She is looking ____ her little brother while Mom is out.|after|like;up;from;over at|look after: 돌보다
+B|The book ____ I bought yesterday is really fun.|that|who;what;where;whose|사물 book을 받는 목적격 관계대명사 → that
+B|It was raining, so we ____ a taxi.|took|dropped;got to;represented;sprayed|택시를 '타다' → take a taxi. 과거형 took
+B|My school is far ____ my house.|from|to;of;at;by|far from: ~에서 멀리
+B|There is a cat sitting next ____ the door.|to|of;at;from;by|next to: ~ 옆에
+B|You can come with me ____ you want.|if|that;because of;but;so|원하면 → if(만약 ~라면)
+B|He is having a hard ____ at his new school. He has no friends yet.|time|place;clue;wish;wall|have a hard time: 힘든 시간을 보내다
+B|This song gives hope ____ sick children.|to|at;by;of;from|give A to B: B에게 A를 주다
+W|She is a {{well-known}} singer.|famous;popular|well-known = famous (유명한)
+W|An ant is {{very small}}. It is ____.|tiny;small;little|very small = tiny (아주 작은)
+W|Can you give me a {{hint}}?|clue;tip|hint = clue (단서)
+W|Look at the picture {{carefully}}. Look at it ____.|closely|carefully = closely (자세히)
+W|He {{made}} a new song. He ____ a new song.|created;wrote;composed|make = create (만들다). 과거이므로 created
+W|The dove {{stands for}} peace. The dove ____ peace.|represents;symbolizes;means|stand for = represent (나타내다). 주어가 단수이므로 represents
+W|The painting gives me {{joy}}. It gives me ____.|pleasure;happiness;delight|joy = pleasure (기쁨)
+W|This {{part of the city}} is safe. This ____ is safe.|area;region;place|도시의 한 부분 = area (지역)
+W|{{I think}} he is right. In my ____, he is right.|opinion;view|I think = in my opinion (내 의견으로는)
+W|He is an artist {{known in many countries}}. He is ____ famous.|internationally;globally|여러 나라에서 = internationally (국제적으로)
+W|The garden has {{many bright colors}}. It is ____.|colorful;bright|색이 많은 = colorful (다채로운)
+W|The town is {{full of life and energy}}. It is a ____ town.|lively;energetic;vibrant|활기가 가득한 = lively
+W|This tree {{has no leaves}}. It is ____.|leafless;bare|잎이 없는 = leafless
+W|I {{let my phone fall}}. I ____ my phone.|dropped|떨어지게 하다 = drop. 과거이므로 dropped
+W|She is {{looking after}} the baby. She is taking ____ of the baby.|care|look after = take care of (돌보다)
+W|He {{lived here in the past, but not now}}. He ____ to live here.|used|예전에는 ~했다 = used to
+W|It takes {{around}} ten minutes. It takes ____ ten minutes.|about;roughly;approximately|around = about (약)
+W|This is the {{last}} stop. This is the ____ stop.|final|last = final (마지막의)
+W|I'm {{not busy}} this weekend. I'm ____ this weekend.|free|바쁘지 않은 = free (한가한)
+W|{{Today's}} art is hard to understand. ____ art is hard to understand.|modern;contemporary|today's = modern (현대의)
+W|She {{had a bag in her hand}}. She ____ a bag.|held;carried|손에 쥐다 = hold. 과거형 held
+W|The bank is {{beside}} the school. The bank is ____ to the school.|next;close|beside = next to (~ 옆에)
+W|I {{went to see}} my grandma. I ____ my grandma.|visited;met;saw|보러 가다 = visit. 과거이므로 visited
+W|My school is {{not near}} here. It is ____ from here.|far|가깝지 않은 = far (먼)
+W|{{As he says}}, it is true. ____ to him, it is true.|according|~의 말에 따르면 = according to
+W|{{How about taking}} a taxi? Why ____ you take a taxi?|don't|How about ~? = Why don't you ~?
+W|His job is {{painting pictures}}. He is an ____.|artist|그림을 그리는 사람 = artist (화가, 예술가)
+W|{{Poor people have little money}}. The opposite of poor is ____.|rich;wealthy|poor의 반대 = rich (부유한)
+W|The {{painting that he made}} is great. It is a great ____ of art.|piece;work|예술 작품 하나 = a piece of art
+W|We {{looked around many places}} in London. We took a ____ of London.|tour|여러 곳을 둘러보기 = tour (관광)
+W|She made a {{small round mark}} on the paper. She made a ____.|dot;point;spot|작고 둥근 표시 = dot (점)
+W|I {{hope it will come true}}. It is my ____.|wish;dream;hope|바라는 것 = wish (소원)
+W|{{The time that will come}} is important. Think about the ____.|future|앞으로 올 때 = future (미래)
+W|You can't change {{the time before now}}. You can't change the ____.|past|지나간 때 = past (과거)
+W|{{Go without turning}} for two blocks. Go ____ for two blocks.|straight|돌지 않고 가다 = go straight (똑바로)
+W|{{Many people have a hard time}} in winter. Winter is a ____ time for them.|difficult;tough|힘든 때 = hard time
+W|I {{saw my friend and talked with her}} at the park. I ____ her at the park.|met|만나다 = meet. 과거형 met
+W|This letter is {{about my own life}}. It is ____.|personal;private|나 자신의 삶에 대한 = personal (개인적인)
+W|{{For instance}}, he painted on gum. For ____, he painted on gum.|example|for instance = for example (예를 들어)
+W|{{Trees, rivers, and animals}} are important. We must save ____.|nature|나무, 강, 동물 = nature (자연)
+W|The {{people who work}} in this factory are kind. The ____ are kind.|workers|일하는 사람들 = workers (노동자)
+W|{{We can go there on the subway}}. We can go there ____ subway.|by|교통수단 = by subway
+W|This area is {{cool and in fashion}}. It is ____.|hip;trendy;cool;fashionable|유행하는 = hip (멋진)
+W|He {{put small drops of water}} on the plant. He ____ water on the plant.|sprayed;put|물을 뿌리다 = spray. 과거이므로 sprayed
+W|She {{took the box in her arms and walked}}. She ____ the box.|carried;held|들고 나르다 = carry. 과거형 carried
+W|The two pictures {{are not different}}. They are the ____.|same|다르지 않은 = the same (같은)
+W|I {{often go there}}. I go there many ____.|times|often = many times (자주)
+W|{{What is the time}} you need to get there? How ____ does it take?|long;much time|걸리는 시간 = How long
+W|Turn {{to the side that is not left}}. Turn ____.|right|왼쪽이 아닌 쪽 = right (오른쪽)
+W|Step down {{from}} the bus here. Get ____ the bus here.|off|버스에서 내리다 = get off

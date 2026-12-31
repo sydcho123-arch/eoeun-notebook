@@ -8,7 +8,7 @@ def vplay(g,n,stop=None,shot=None):
     if it.get('w'):
       g.fill('#qzbody .qwta',(' '+it['ans'][-1].upper()+'. ') if good else 'zzz');g.evaluate("()=>document.querySelector('#qzbody .qsub').click()");g.wait_for_timeout(210)
     else:
-      k=E2(g,"[...document.querySelectorAll('#qzbody .qo button')].map(b=>b.textContent)");strip=lambda t:t.replace('‘','').replace('’','')
+      k=E2(g,"[...document.querySelectorAll('#qzbody .qo button')].map(b=>b.textContent)");strip=lambda t:t.replace('‘','').replace('’','').replace(' : ','')
       t=strip(it['o'][it['a']] if good else it['o'][(it['a']+1)%5]);g.evaluate("k=>document.querySelectorAll('#qzbody .qo button')[k].click()",k.index(t))
     tx=g.evaluate("()=>document.querySelector('#qzbody .qr').innerText");assert ('정답입니다!' in tx)==good,(it,tx)
     if shot=='' and i>=17 and not good: pass
@@ -26,7 +26,7 @@ with sync_playwright() as p:
   print('뽑기 60번 — 나온 문제',len(cnt),'/ 300 · 가장 많이',max(cnt.values()))
   R=[('처음',st())]
   for n in (9,16,18,20,20,20,20,20):
-    op();vplay(g,n,shot='PGSARDETBW' if n==9 else None)
+    op();vplay(g,n,shot='PGSARDEXTBW' if n==9 else None)
     if n==9:g.screenshot(path=f'v_res_{c}.png')
     C();R.append((n,st(),len([1 for q in (VW(g).get('w') or '').split(';') if q]) and E2(g,"vnParse(vnSt().w).length")))
   for r in R:print('  ',r)

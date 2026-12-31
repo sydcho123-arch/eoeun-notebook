@@ -1,0 +1,234 @@
+#title Lesson 7|Find Your Dream
+#not director editor photographer pilot engineer reporter songwriter chef actor manager
+#not train take_care calm
+#not sound signal effect
+V|create|v|to make something new|만들다, 창조하다|to break something old
+V|shoot|v|to use a camera to make a movie or a video|촬영하다|to go to a theater to watch a movie or a video
+V|capture|v|to record something in a picture or a film|담아내다, 포착하다|to erase something from a picture or a film
+V|train|v|to teach a person or an animal how to do something|훈련시키다|to learn from a person or an animal how to do something
+V|calm|v|to make someone quiet and not excited|진정시키다|to make someone noisy and very excited
+V|delete|v|to take away words, pictures, or files, usually on a computer|삭제하다|to add words, pictures, or files, usually on a computer
+V|record|v|to keep sounds or pictures on a machine so that you can hear or see them later|녹음하다, 녹화하다|to hear sounds or see pictures only once and forget them
+V|change|v|to make something different|바꾸다|to keep something the same
+V|imagine|v|to make a picture of something in your mind|상상하다|to take a picture of something with a camera
+V|fly|v|to move through the air|날다|to move under the water
+V|design|v|to draw a plan of how something will look|디자인하다|to buy something without knowing how it will look
+V|director|n|a person who tells the actors what to do in a movie|감독|a person who sells tickets at a movie theater
+V|friendship|n|the feeling between people who are friends|우정|the feeling between people who are enemies
+V|location|n|a place where something is or happens|장소, 위치|a time when something starts or ends
+V|photography|n|the art or job of taking pictures with a camera|사진술, 촬영|the art or job of drawing pictures with a pencil
+V|moment|n|a very short time|순간|a very long time
+V|signal|n|a movement or a sound that tells someone to do something|신호|a movement or a sound that has no meaning
+V|editor|n|a person who cuts and puts together the parts of a film or a book|편집자|a person who only watches a film or reads a book
+V|order|n|the way that things are put one after another|순서|the way that things are thrown here and there with no plan
+V|scene|n|a short part of a movie or a play|장면|the whole of a movie or a play from beginning to end
+V|skill|n|the ability to do something well|기술, 능력|the feeling of not wanting to do something
+V|effect|n|a sound or a picture that is made to look or sound real in a movie|효과|a real sound or picture that is cut out of a movie
+V|studio|n|a room where people make movies, music, or art|스튜디오, 작업실|a room where people sleep, eat, and wash
+V|wave|n|a line of water that moves on the top of the sea|파도|a line of sand that stays at the bottom of the sea
+V|reporter|n|a person who tells or writes the news|기자|a person who only reads or listens to the news
+V|chef|n|a person who cooks in a restaurant as a job|요리사|a person who eats in a restaurant with friends
+V|pilot|n|a person who flies an airplane|조종사|a person who sells food on an airplane
+V|engineer|n|a person who designs or builds machines, roads, or bridges|기술자, 공학자|a person who breaks machines, roads, or bridges
+V|future|n|the time that will come after now|미래|the time that was before now
+V|dream|n|something that you really want to do or be|꿈|something that you never want to do or be
+V|excited|adj|full of energy because something good is happening|흥분한, 신난|tired because nothing interesting is happening
+V|interested|adj|wanting to know or do more about something|관심 있는|not wanting to know or do anything about something
+V|delicious|adj|tasting very good|맛있는|tasting very bad
+V|difficult|adj|not easy to do or understand|어려운|easy to do or understand
+V|real|adj|true, or not made by imagination|진짜의|false, or made only by imagination
+V|awesome|adj|very good or great|굉장한|very bad or boring
+V|carefully|adv|in a way that you pay attention and try not to make a mistake|주의 깊게|in a way that you do not pay attention and make many mistakes
+V|sometimes|adv|not always, but on some days or at some times|때때로|always, on every day and at all times
+V|someday|adv|at some time in the future|언젠가|at some time in the past
+V|around|adv|near or in this place|주변에|far away from this place
+Y|shoot shot shot;find found found;create created created;train trained trained;take took taken;get got gotten;begin began begun;change changed changed;delete deleted deleted;fly flew flown;write wrote written;hear heard heard;sing sang sung;draw drew drawn;grow grew grown;become became become;build built built;teach taught taught;tell told told;meet met met;read read read;lose lost lost;plan planned planned;cry cried cried;study studied studied;play played played
+K|유의어|create - make;job - work;awesome - great;end - finish;difficult - hard;begin - start;delete - erase;famous - well-known;photo - picture;film - movie
+K|반의어|begin - end;difficult - easy;real - fake;future - past;same - different;long - short;beautiful - ugly;add - delete;excited - calm;enter - leave
+K|동사 - 사람|direct - director;edit - editor;report - reporter;act - actor;photograph - photographer;sing - singer;write - writer;teach - teacher;invent - inventor
+K|명사 - 형용사|beauty - beautiful;fame - famous;importance - important;success - successful;friend - friendly;wonder - wonderful;difficulty - difficult
+K|형용사 - 부사|careful - carefully;real - really;perfect - perfectly;happy - happily;easy - easily;sudden - suddenly;loud - loudly
+K|원급 - 비교급|good - better;hard - harder;young - younger;long - longer;early - earlier;loud - louder
+K|동사 - 명사|create - creation;imagine - imagination;fly - flight;choose - choice;act - action;succeed - success
+P|The director ____ the last scene on the beach yesterday.|shot|shooted;shoot;shooting;shotted|yesterday → 과거. shoot - shot - shot
+P|My work ____ after the shooting was over.|began|begun;begined;begin;beginning|과거의 일 → begin - began - begun에서 과거형은 began
+P|He has ____ three songs with this computer program.|written|wrote;writed;write;writing|has + p.p. → written
+P|Lucy ____ an airplane for the first time last year.|flew|flown;flied;fly;flies|last year → 과거. fly - flew - flown에서 과거형은 flew
+P|I ____ care of Max for a long time, so I know him well.|took|taken;taked;taking;takes|I가 주어이고 과거의 일 → took care of (돌보다)
+P|She has ____ a famous movie director.|become|became;becomes;becoming;becomed|has + p.p. → become - became - become에서 p.p.는 become
+P|We ____ this beautiful beach last month.|found|find;finded;founded;finding|last month → 과거. find - found - found
+P|My favorite singer ____ two songs at the festival last night.|sang|sung;singed;sing;song|last night → 과거. sing - sang - sung에서 과거형은 sang
+G|A lot of people are ____ hard to create this movie.|working|work;worked;workking;works|are + v-ing → working
+G|He is ____ a song with his guitar.|writing|writting;writeing;write;wrote|is + v-ing → write는 e를 빼고 writing
+G|I'm interested in ____ airplanes.|flying|fly;flys;fliing;flew|be interested in + v-ing → flying
+G|She is ____ pictures of birds in the park.|taking|takeing;takking;take;took|is + v-ing → take는 e를 빼고 taking
+S|A lot of people are working hard to {{create}} this movie.|make|watch;sell;stop;copy|create = make (만들다)
+S|My {{job}} is to find perfect places for shooting.|work|dream;hobby;problem;wish|job = work (일, 직업)
+S|I'm {{in charge of}} all the cameras.|responsible for|afraid of;good at;tired of;famous for|in charge of = responsible for (~을 맡고 있는)
+S|I trained and {{took care of}} Max for a long time.|looked after|looked for;looked at;looked like;waited for|take care of = look after (돌보다). look for는 '찾다'
+S|Max gets too excited when a lot of people are {{around}}.|nearby|far away;asleep;busy;upstairs|around = nearby (주변에)
+S|I use hand signals to {{calm}} him.|relax|wake;feed;call;teach|calm = relax (진정시키다)
+S|My work begins after the shooting {{is over}}.|ends|starts;changes;fails;goes on|be over = end (끝나다)
+S|I can {{delete}} some of the scenes.|erase|add;move;repeat;record|delete = erase (지우다)
+S|Storytelling {{skills}} are important for my job.|abilities|books;hobbies;schools;rules|skill = ability (능력, 기술)
+S|It is not {{easy}} to find a perfect place.|simple|cheap;boring;common;safe|easy = simple (쉬운)
+S|The pizza and pasta look {{delicious}}.|yummy|heavy;cold;salty;expensive|delicious = yummy (맛있는)
+S|This music is {{awesome}}!|great|terrible;noisy;slow;strange|awesome = great (멋진)
+S|I want to be a {{world-famous}} chef.|known all over the world|tired of the world;traveling alone;living abroad;friendly to everyone|world-famous = 온 세계에 알려진
+S|I'll make clothes for you {{someday}}.|in the future|right now;every day;last year;these days|someday = in the future (언젠가)
+S|I like to travel and {{enjoy}} challenges.|love|avoid;fear;finish;refuse|enjoy = love (즐기다, 아주 좋아하다)
+S|{{A lot of}} people were on the beach.|Many|A few;Some;No;Most|a lot of + 셀 수 있는 명사 = many
+S|Listen {{carefully}}. Do you hear the sound of waves?|with attention|with a smile;in a hurry;with friends;without a word|carefully = with attention (주의 깊게)
+S|Doesn't it sound {{real}}?|true|loud;funny;false;sweet|real = true (진짜의)
+S|{{Why don't we}} try this program?|Let's|Must we;Did we;Can't we ever;Why do we|Why don't we ~? = Let's ~ (~하자)
+S|She {{is interested in}} fashion.|likes to know about|is bored with;is famous for;is worried about;knows nothing about|be interested in = ~에 관심이 있다
+S|I have to {{choose}} one of the two scenes.|pick|lose;hide;miss;break|choose = pick (고르다)
+S|The movie made me {{glad}}.|happy|sad;sleepy;angry;scared|glad = happy (기쁜)
+S|He {{built}} a model airplane last week.|made|flew;lost;bought;painted|build = make (만들다)
+S|The {{film}} is about a boy and his dog.|movie|book;song;news;trip|film = movie (영화)
+S|My brother is a {{cook}} at a hotel.|chef|guest;guard;driver;owner|여기서 cook = chef (요리사)
+S|I {{hope to}} be a pilot in the future.|want to|have to;used to;need not;forget to|hope to = want to (~하고 싶다)
+S|He is a {{kid}} with a big dream.|child|parent;adult;teacher;neighbor|kid = child (아이)
+S|{{Of course}}, I will help you with the song.|Sure|Maybe;Never;Sorry;Finally|of course = sure (물론)
+S|My {{pal}} Max is always next to me.|friend|teacher;enemy;brother;boss|pal = friend (친구)
+S|Your singing is getting {{better}}.|more good than before|louder than others;worse than before;the same as before;shorter than mine|better = 전보다 더 좋은
+A|My work {{begins}} at nine.|ends|opens;changes;moves;starts|begin(시작하다) ↔ end(끝나다)
+A|You can {{delete}} this picture.|add|erase;copy;print;see|delete(삭제하다) ↔ add(추가하다)
+A|Max is too {{excited}} now.|calm|happy;hungry;young;noisy|excited(흥분한) ↔ calm(차분한)
+A|What do you want to be in the {{future}}?|past|world;present day;end;morning|future(미래) ↔ past(과거)
+A|These flowers look {{real}}.|fake|fresh;pretty;true;small|real(진짜의) ↔ fake(가짜의)
+A|The question was {{difficult}}.|easy|important;hard;strange;new|difficult(어려운) ↔ easy(쉬운)
+A|I trained the dog for a {{long}} time.|short|good;free;small;last|long(긴) ↔ short(짧은)
+A|The chef in this restaurant is {{famous}}.|unknown|kind;popular;young;lazy|famous(유명한) ↔ unknown(알려지지 않은)
+A|The movie was {{interesting}}.|boring|exciting;bored;long;sad|interesting(재미있는) ↔ boring(지루한). bored는 '지루해하는'
+A|He drove the car {{carefully}}.|carelessly|slowly;safely;quickly;quietly|carefully(조심스럽게) ↔ carelessly(부주의하게)
+A|The {{first}} scene was very funny.|last|next;second;best;short|first(첫 번째의) ↔ last(마지막의)
+A|She {{always}} gets up early.|never|often;usually;sometimes;nearly|always(항상) ↔ never(결코 ~ 않다)
+A|The music is too {{loud}}.|quiet|fast;long;sad;noisy|loud(시끄러운) ↔ quiet(조용한)
+A|He {{succeeded}} in making a robot.|failed|believed;started;tried;helped|succeed(성공하다) ↔ fail(실패하다)
+A|The airplane {{took off}} on time.|landed|flew;stopped by;left;waited|take off(이륙하다) ↔ land(착륙하다)
+A|This story is {{true}}.|false|real;old;famous;sad|true(사실인) ↔ false(거짓인)
+A|The pilot is {{young}}.|old|tall;brave;new;tired|young(젊은) ↔ old(나이 든)
+A|They {{won}} the final game.|lost|played;watched;finished;beat|win(이기다) ↔ lose(지다)
+A|The door is {{strong}}.|weak|heavy;tall;thick;cheap|strong(튼튼한) ↔ weak(약한)
+A|I {{agree with}} your plan.|am against|am sure of;am part of;listen to;talk about|agree with(찬성하다) ↔ be against(반대하다)
+T|It's a movie about the ____ between Tom and his dog Max.|friendship|director;future;signal;location|톰과 맥스의 '우정' → friendship
+T|I'm Jim Brown, the ____ of the movie. I tell the actors what to do.|director|chef;pilot;reporter;engineer|영화를 이끄는 '감독' → director
+T|A lot of people are working hard to ____ this movie.|create|delete;calm;lose;forget|영화를 '만들기' 위해 → create
+T|I'm a ____ manager, and my job is to find perfect places for shooting.|location|time;money;music;story|촬영 '장소'를 찾는 사람 → location manager
+T|Of ____, it is not easy, but I love my job.|course|cause;case;all time;corner|of course: 물론
+T|I like to travel and ____ challenges.|enjoy|delete;hate;calm;fly|도전을 '즐긴다' → enjoy
+T|I'm in ____ of all the cameras.|charge|change;front;chance;case|in charge of: ~을 맡고 있는. change와 헷갈리지 않는다.
+T|To ____ their happy moments, I'm going to use drones.|capture|calm;train;lose;delete|행복한 순간을 '담기' 위해 → capture
+T|To capture their happy ____, I'm going to use drones.|moments|orders;skills;studios;editors|행복한 '순간들' → moments
+T|I trained and took ____ of Max for a long time.|care|charge at;place;part;turns|take care of: 돌보다
+T|He sometimes gets too ____ when a lot of people are around.|excited|exciting;excite;excitedly;excitement|맥스가 '흥분한' 느낌 → excited. exciting은 '흥분시키는'
+T|So, I use hand ____ to calm him.|signals|skills;scenes;waves;moments|손'짓 신호' → hand signals
+T|I use hand signals to ____ him because he gets too excited.|calm|delete;create;capture;record|흥분한 개를 '진정시키다' → calm
+T|My work begins after the shooting is ____.|over|off;up;under;out of|be over: 끝나다
+T|To create a better story, I can change the ____ of scenes.|order|signal;friendship;future;chef|장면의 '순서'를 바꾸다 → order
+T|I can change the order of scenes or ____ some of them. I don't need all of them.|delete|capture;train;calm;add|다 필요하지 않으니 '지운다' → delete
+T|Storytelling ____ are important for my job, so I read a lot.|skills|signals;waves;orders;studios|이야기를 풀어 가는 '능력' → skills
+T|I create sound ____ in my studio.|effects|skills;editors;orders;futures|sound effect: 음향 효과
+T|I create sound effects in my ____.|studio|station;stadium;store;stage of life|작업하는 방 → studio
+T|I create sound effects when recording ____ location is not easy.|on|by;off;to;of|on location: 현장에서
+T|Do you hear the sound of ____? We are near the sea.|waves|scenes;clouds;stars;sands|바다에서 들리는 '파도' 소리 → waves
+T|I made that sound ____ rice and a plastic container.|with|by using of;at;to;into|~을 가지고 → with
+T|Doesn't it ____ real?|sound|listen;hear;record;speak|sound + 형용사: ~하게 들리다
+T|What do you want to ____ in the future? – I want to be a pilot.|be|do with;make;have;go|be: ~가 되다
+T|I want to be a sports ____. I will tell people about the games.|reporter|editor of books;chef;pilot;engineer|경기 소식을 알리는 사람 → reporter(기자)
+T|I'm interested ____ all kinds of sports.|in|at;on;of;for|be interested in: ~에 관심이 있다
+T|I want to be a world-famous ____. I love cooking Italian food.|chef|pilot;editor;reporter;director|요리를 좋아한다 → chef
+T|I'm interested in making airplanes, not flying. I want to be an airplane ____.|engineer|pilot;passenger;chef;photographer|비행기를 '만드는' 사람 → engineer
+T|I'll make clothes for you ____. Just wait a few years.|someday|yesterday;sometimes;already;once ago|'언젠가' 만들어 줄게 → someday. sometimes는 '가끔'이다.
+T|Why ____ we try this? It looks like fun!|don't|do;not;aren't;can|Why don't we ~?: ~하는 게 어때?
+B|The ____ told the actors to do the scene again.|director|chef;pilot;editor;customer|배우에게 다시 하라고 한 사람 → director
+B|She took a photo to ____ the beautiful sunset.|capture|delete;train;calm;change|아름다운 노을을 '담으려고' → capture
+B|I ____ my dog to sit and shake hands.|trained|recorded;created;deleted;designed|앉는 법을 '훈련시켰다' → trained
+B|The mother sang a song to ____ her crying baby.|calm|capture;train;excite;delete|우는 아기를 '달래려고' → calm
+B|Oh, no! I ____ all the photos on my phone by mistake.|deleted|created;recorded;designed;captured|실수로 '지웠다' → deleted
+B|He used his phone to ____ his grandmother's voice.|record|delete;see;draw;fly|목소리를 '녹음하다' → record
+B|Close your eyes and ____ that you are on the moon.|imagine|remember it;record;delete;design|달에 있다고 '상상해' 봐 → imagine
+B|Birds can ____, but dogs can't.|fly|run;eat;swim;bark|새만 할 수 있는 것 → fly
+B|The color of the leaves ____ in fall.|changes|trains;creates;flies;records|가을에 잎 색이 '변한다' → changes
+B|A good ____ between two people takes time and trust.|friendship|location;photography;order;scene|두 사람 사이의 '우정' → friendship
+B|The new library has a perfect ____. It's right next to the school.|location|moment;signal;effect;order|학교 바로 옆 → location(위치)
+B|Wait a ____, please. I'll be back soon.|moment|scene;skill;wave;dream|Wait a moment: 잠깐 기다리세요
+B|The red light is a ____ to stop.|signal|skill;scene;studio;location|멈추라는 '신호' → signal
+B|Please put these numbers in the right ____: 3, 1, 2.|order|scene;effect;skill;moment|올바른 '순서'로 → order
+B|The last ____ of the movie made me cry.|scene|chef;wave;skill;editor|영화의 마지막 '장면' → scene
+B|You need good computer ____ for this job.|skills|waves;signals;scenes;moments|컴퓨터 '능력' → skills
+B|The singer is recording her new song in the ____.|studio|kitchen;library;wave;airport|노래를 녹음하는 곳 → studio
+B|The ____ were too high, so we couldn't swim in the sea.|waves|scenes;skills;orders;boats|바다의 '파도' → waves
+B|The ____ asked the soccer player many questions for the news.|reporter|chef;pilot;engineer;painter|뉴스를 위해 질문하는 사람 → reporter
+B|My uncle is a ____. He makes pasta at a big restaurant.|chef|pilot;editor;photographer;director|식당에서 파스타를 만드는 사람 → chef
+B|The ____ said, "We will land in ten minutes."|pilot|chef;editor;engineer on the ground;songwriter|"10분 뒤 착륙합니다" → pilot(조종사)
+B|My mother is an ____. She builds bridges.|engineer|editor;actor;artist;announcer|다리를 만드는 사람 → engineer
+B|He is a ____. He loves taking pictures of wild animals.|photographer|songwriter;pilot;chef;film editor|사진을 찍는 사람 → photographer
+B|I want to travel to space in the ____.|future|past;moment;order;scene|in the future: 미래에
+B|My ____ is to become a doctor and help sick people.|dream|wave;signal;effect;scene|의사가 되는 것이 나의 '꿈' → dream
+B|Are you ____ in Korean history?|interested|interesting;excited;exciting;famous|be interested in: ~에 관심이 있다
+B|The soccer game was so ____ that everyone stood up.|exciting|excited;bored;boring;interested|경기가 '신나게 하는' → exciting
+B|This soup is ____. Can I have some more?|delicious|terrible;difficult;real;boring|더 달라고 한다 → delicious(맛있는)
+B|Read the question ____ before you answer it.|carefully|carelessly;suddenly;never;loudly|답하기 전에 '주의 깊게' → carefully
+B|I usually walk to school, but ____ I take the bus.|sometimes|always;never;someday;yesterday|보통은 걷지만 '가끔' → sometimes
+B|I hope that I can visit Paris ____.|someday|sometimes ago;yesterday;already;last year|'언젠가' 가 보고 싶다 → someday
+B|Is this a ____ diamond or a piece of glass?|real|careful;delicious;excited;interested|'진짜' 다이아몬드 → real
+B|My sister takes ____ of the garden every weekend.|care|part;place;time off;turn|take care of: 돌보다
+B|She practiced every day ____ win the contest.|to|for;by;at;so|~하기 위해: to + 동사원형
+B|Call me ____ you get home.|when|what;that;but;so|집에 도착했을 '때' → when
+B|I brush my teeth ____ I go to bed.|before|after;during;while;until|자기 '전에' → before
+B|I washed the dishes ____ I had dinner.|after|before;until;during;so|저녁을 먹은 '뒤에' → after
+B|He is good at ____ songs. He wrote this one last week.|writing|write;wrote;written;writes|be good at + v-ing → writing
+B|You sing very well. ____ you want to be a singer?|Do|Are;Is;Does;Have|일반동사 want → Do you want ~?
+B|The game is ____. Our team won!|over|under;on it;off;into|be over: 끝나다
+W|This book is not {{easy}} for children.|simple|easy = simple (쉬운)
+W|I can {{erase}} this file from the computer.|delete;remove|erase = delete (삭제하다)
+W|God {{made}} the world. God ____ the world.|created;built;create|make = create (창조하다). 과거이므로 created
+W|I {{look after}} my little sister every day. I take ____ of her.|care|look after = take care of (돌보다)
+W|The movie {{ended}} at ten. The movie was ____ at ten.|over;finished;done|end = be over (끝나다)
+W|She is {{responsible for}} the music. She is in ____ of the music.|charge|responsible for = in charge of (~을 맡고 있는)
+W|Your cake is {{yummy}}.|delicious;tasty;good|yummy = delicious (맛있는)
+W|This picture is {{great}}.|awesome;amazing;fantastic;wonderful;excellent;cool;good|great = awesome (굉장한)
+W|I {{want to know more about}} music. I'm ____ in music.|interested|더 알고 싶다 = be interested in (관심이 있다)
+W|He {{taught}} his dog to dance. He ____ his dog.|trained;train|가르쳐서 할 수 있게 하다 = train (훈련시키다)
+W|The singer {{made the baby quiet}} with a song. She ____ the baby.|calmed;relaxed;calm|조용하게 하다 = calm (진정시키다)
+W|The flower is not {{fake}}. It is ____.|real;true;natural;genuine|not fake = real (진짜의)
+W|I'll come back in a {{very short time}}. Wait a ____.|moment;minute;second|very short time = moment (순간, 잠깐)
+W|My aunt {{cooks at a restaurant}}. She is a ____.|chef;cook|식당에서 요리하는 사람 = chef
+W|He {{flies airplanes}} for his job. He is a ____.|pilot|비행기를 조종하는 사람 = pilot
+W|She {{writes the news}}. She is a news ____.|reporter;writer;journalist|뉴스를 쓰는 사람 = reporter (기자)
+W|He {{tells the actors what to do}}. He is a movie ____.|director|감독 = director
+W|She {{takes pictures}} for a magazine. She is a ____.|photographer|사진을 찍는 사람 = photographer
+W|I will be a singer {{at some time in the future}}. I will be a singer ____.|someday|언젠가 = someday
+W|{{Pay attention}} when you cross the road. Cross the road ____.|carefully;safely|주의를 기울여 = carefully
+W|This is a good {{place}} for shooting. It's a good ____.|location;spot;site|place = location (장소)
+W|I {{hope to}} meet you soon. I ____ to meet you soon.|want;wish|hope to = want to
+W|Jiho and I are {{good friends}}. Our ____ is strong.|friendship|친구 사이의 정 = friendship (우정)
+W|It is {{hard}} to make a movie.|difficult;tough|hard = difficult (어려운)
+W|The dog was {{very happy and jumped up and down}}. The dog was ____.|excited;thrilled;happy|신나서 뛰다 = excited (흥분한)
+W|My {{work}} is to teach English.|job;career;occupation;task|work = job (직업)
+W|The {{time that will come}} is important. The ____ is important.|future|다가올 시간 = future (미래)
+W|Put the books {{one after another from A to Z}}. Put them in ____.|order|차례대로 = in order (순서대로)
+W|She {{is able to dance well}}. She has good dancing ____.|skills;skill;ability|잘하는 능력 = skill
+W|I saw many {{people}} there. ____ lot of people were there.|a|many = a lot of (많은)
+W|The {{film}} starts at seven.|movie;cinema|film = movie (영화)
+W|You can {{pick}} one of the songs.|choose;select|pick = choose (고르다)
+W|There are many people {{near here}}. There are many people ____.|around;nearby;here|near here = around (주변에)
+W|{{Let's}} go to the movies. Why ____ we go to the movies?|don't;dont|Let's = Why don't we ~?
+W|{{Sure}}, you can join us. Of ____, you can join us.|course|sure = of course (물론)
+W|The baby bird {{moved through the air}} for the first time. It ____.|flew;fly|공중에서 움직이다 = fly. 과거형 flew
+W|The movie has a good {{tale}}.|story;plot|tale = story (이야기)
+W|I {{make}} my dress {{different}} every day. I ____ my dress every day.|change|다르게 하다 = change (바꾸다)
+W|He {{made a picture in his mind}} of his future home. He ____ it.|imagined;pictured;imagine|머릿속에 그리다 = imagine. 과거형 imagined
+W|I walk to school {{on some days, but not always}}. I ____ walk to school.|sometimes;often|항상은 아닌 = sometimes (가끔)
+W|She {{began}} her new job in March.|started;start|begin = start. 과거이므로 started
+W|This is the {{room where the singer records songs}}. It is a ____.|studio|녹음하는 방 = studio
+W|The soldier gave a {{hand movement that means "Stop."}} He gave a hand ____.|signal;sign|손으로 하는 신호 = hand signal
+W|Do you hear the sea? I like the sound of {{water moving on the sea}}. I like the sound of ____.|waves;wave|바다 위에서 움직이는 물 = waves (파도)
+W|The {{short part}} with the dog was funny. The dog ____ in the movie was funny.|scene;part|영화의 한 부분 = scene (장면)
+W|He is {{known by people all over the world}}. He is world-____.|famous;renowned|세계에 알려진 = world-famous
+W|The two boys are {{pals}}.|friends;buddies;friend|pal = friend (친구)
+W|She {{draws plans for new clothes}}. She is a fashion ____.|designer|옷을 디자인하는 사람 = fashion designer
+W|The {{person who builds machines}} fixed the airplane. He is an ____.|engineer|기계를 만드는 사람 = engineer (기술자)
+W|My {{big wish}} is to be a songwriter. It is my ____.|dream;goal;hope|big wish = dream (꿈)

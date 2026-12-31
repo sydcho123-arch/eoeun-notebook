@@ -1,0 +1,238 @@
+#title Lesson 6|The Greatest Love for All
+#not independence freedom
+#not movement event
+#not situation
+#not medicine
+#not gather
+#not shout
+V|gather|v|to come together in one place|모이다|to go away in different directions
+V|hide|v|to stay in a place where no one can see you|숨다|to stay in a place where everyone can see you
+V|continue|v|to keep doing something without stopping|계속하다|to stop doing something and never do it again
+V|bury|v|to put a dead person in the ground|(땅에) 묻다|to take something out of the ground
+V|recommend|v|to say that something is good and someone should try it|추천하다|to say that something is bad and no one should try it
+V|believe|v|to think that something is true|믿다|to think that something is not true
+V|shout|v|to say something in a very loud voice|외치다|to say something in a very quiet voice
+V|share|v|to let other people have or know something too|나누다, 공유하다|to keep something only for yourself
+V|teach|v|to help someone learn something|가르치다|to stop someone from learning something
+V|sound|v|to seem a certain way when you hear it|~하게 들리다|to seem a certain way when you smell it
+V|introduce|v|to tell people about something or someone new|소개하다|to keep something or someone new a secret
+V|lose|v|to no longer have something|잃다|to get something again
+V|invitation|n|the act of asking someone to come somewhere|초대|the act of telling someone to leave somewhere
+V|independence|n|the freedom of a country from control by another country|독립|the control of a country by another country
+V|government|n|the group of people who run a country|정부|the group of people who visit a country for fun
+V|favor|n|a kind thing that you do to help someone|부탁, 호의|a mean thing that you do to hurt someone
+V|medicine|n|the study of treating sick people|의학|the study of stars and the sky
+V|article|n|a piece of writing in a newspaper or a magazine|기사, 글|a piece of music on the radio
+V|situation|n|what is happening at a certain time and place|상황|what never happened at any time or place
+V|cemetery|n|a place where dead people are buried|묘지|a place where new babies are born
+V|event|n|something important that happens|사건, 행사|a normal day when nothing happens
+V|camera|n|a tool for taking pictures|카메라|a tool for listening to music
+V|newspaper|n|sheets of paper with news that come out every day|신문|sheets of paper with stamps that you put on a letter
+V|novel|n|a long story in a book about people and events that are not real|소설|a short note about people and events that are real
+V|magazine|n|a thin book with pictures and articles that comes out every week or month|잡지|a thick book with pictures and words that comes out only once
+V|essay|n|a short piece of writing about one subject|에세이, 글|a long piece of music about one subject
+V|police|n|the people who protect others and catch criminals|경찰|the people who cook food and serve customers
+V|right|n|something that you are allowed to do or have by law|권리|something that you are never allowed to do or have by law
+V|movement|n|a group of people who work together to change something|(사회) 운동|a group of people who work together to keep everything the same
+V|pianist|n|a person who plays the piano|피아니스트|a person who makes the piano
+V|foreign|adj|from a country that is not your own|외국의|from the country where you were born
+V|independent|adj|free and not controlled by others|독립적인|always controlled by others
+V|historic|adj|very important in history|역사적으로 중요한|not important at all in history
+V|terrible|adj|very bad|끔찍한|very good
+V|touching|adj|making you feel strong and warm feelings|감동적인|making you feel nothing at all
+V|watchful|adj|looking carefully to see what happens|지켜보는, 주의 깊은|not looking at what happens
+V|unbelievable|adj|so surprising that it is hard to think it is true|믿을 수 없는|so usual that it is easy to think it is true
+V|volunteer|adj|working to help others without getting money|자원봉사의|working for others to get a lot of money
+V|strongly|adv|in a way that shows you really mean it|강력히|in a way that shows you do not really mean it
+V|outside|adv|not in a building|밖에|in a building
+Y|come came come;begin began begun;take took taken;hide hid hidden;hear heard heard;write wrote written;send sent sent;believe believed believed;continue continued continued;bury buried buried;teach taught taught;speak spoke spoken;lose lost lost;find found found;study studied studied;shout shouted shouted;sing sang sung;drink drank drunk;die died died;learn learned learned;gather gathered gathered;know knew known;share shared shared;meet met met;stand stood stood;read read read
+K|유의어|gather - get together;shout - cry out;continue - go on;terrible - awful;begin - start;similar - alike;famous - well-known;strongly - firmly
+K|반의어|foreign - domestic;terrible - wonderful;gather - scatter;lose - find;outside - inside;dependent - independent;poor - rich;remember - forget
+K|형용사 - 부사|strong - strongly;loud - loudly;quick - quickly;special - specially;sad - sadly;real - really
+K|명사 - 형용사|history - historic;independence - independent;rain - rainy;music - musical;nation - national;danger - dangerous
+K|동사 - 명사|invite - invitation;move - movement;govern - government;recommend - recommendation;believe - belief;act - action
+K|동사 - 사람|teach - teacher;act - actor;write - writer;sing - singer;help - helper;speak - speaker
+K|원형 - 과거형|begin - began;hide - hid;write - wrote;send - sent;teach - taught;hear - heard
+K|단수 - 복수|country - countries;story - stories;life - lives;child - children;person - people;newspaper - newspapers
+P|Dr. Schofield ____ to take pictures at 2 p.m. that day.|began|begun;beginned;begin;beginning|과거의 일 → begin - began - begun
+P|A man ____ to his house on February 28, 1919.|came|come;comed;coming;comes|과거의 일 → come - came - come
+P|He ____ an article and sent it to newspapers.|wrote|written;writed;write;writing|sent와 같은 과거 → write - wrote - written
+P|He was ____ in Seoul National Cemetery in 1970.|buried|bury;buryed;burying;buries|수동태 be + p.p. → y를 i로 바꾸고 -ed
+P|She ____ us English last year.|taught|teached;teach;thought;teaching|last year → 과거. teach - taught - taught. thought는 think의 과거형
+P|The cat has ____ under the bed.|hidden|hid;hided;hide;hiding|has + p.p. → hide - hid - hidden
+P|I ____ someone shouting outside last night.|heard|heared;hear;hearing;hard|last night → 과거. hear - heard - heard
+P|I have ____ my camera. I can't find it.|lost|lose;losed;losing;loss|have + p.p. → lose - lost - lost
+G|He was ____ in a building and saw many people.|hiding|hideing;hidding;hid;hidden|was + v-ing → hiding (e를 빼고)
+G|He heard people ____ for Korean independence.|shouting|shoutting;to shout;shouted;shouts|hear + 목적어 + v-ing → shouting
+G|A boy is ____ in the hospital bed.|lying|lieing;liing;lie;lied|lie(눕다) → lying (ie를 y로 바꾸고 -ing)
+G|He began ____ music to children.|teaching|teachhing;teach;taught;teaches|begin + v-ing → teaching
+S|Many people will {{gather}} tomorrow.|get together|go home;stay home;go to bed;fall asleep|gather = get together (모이다)
+S|He {{continued to write}} about Korea.|kept writing|stopped writing;began to write;forgot to write;wanted to write|continue to = keep v-ing (계속 ~하다)
+S|I have a {{special}} favor to ask you.|important|usual;strange;foreign;small|special = 특별한, 중요한
+S|The situation was {{terrible}}.|very bad|very good;very funny;very strange;very simple|terrible = very bad (끔찍한)
+S|He {{returned}} to Korea in 1958.|came back|looked back;called back;wrote;moved on|return = come back (돌아오다)
+S|I'm {{really}} interested in science.|very|never;a little;not;hardly|really = very (정말로)
+S|People were {{shouting}} in the park.|crying out|walking around;sitting down;speaking softly;standing up|shout = cry out (외치다)
+S|He {{was able to}} teach in Korean.|could|should;had to;wanted to;must|be able to = can. 과거이므로 could
+S|He began to learn Korean {{right away}}.|at once|at last;at times;at night;at least|right away = at once (즉시)
+S|This movie has a {{touching}} story.|moving|boring;funny;scary;simple|touching = moving (감동적인)
+S|{{Unbelievable!}} There are so many people here.|I can't believe it!|I don't like it!;I don't know it!;I already knew it!;I don't need it!|unbelievable = 믿을 수 없는
+S|He {{had to}} go back to Canada.|was forced to|was happy to;was ready to;decided not to;wanted to|had to = 어쩔 수 없이 ~해야 했다
+S|I'll {{give it a try}}.|try it|give it back;give it up;throw it away;buy it|give it a try = try it (한번 해 보다)
+S|He studied hard {{for the rest of his life}}.|until he died|when he was young;for a few years;before he was born;on his day off|for the rest of one's life = 남은 평생 동안
+S|His Korean name {{sounded similar to}} his real name.|sounded almost like|sounded better than;was shorter than;was different from;was as long as|similar to = almost like (~와 비슷한)
+S|{{Nobody}} knew his real name.|No one|Everyone;Someone;Anyone;Each one|nobody = no one (아무도 ~ 않다)
+S|She {{did a lot of volunteer work}}.|worked a lot for free|worked a lot for money;looked for a job;did her homework;never worked|volunteer work = 돈을 받지 않고 하는 봉사
+S|I {{strongly}} recommend this book.|really|hardly;never;quietly;partly|strongly = really (강력히, 정말로)
+S|What {{kinds}} of movies do you like?|types|titles;parts;stars;scenes|kind = type (종류)
+S|He was a {{Canadian}} doctor.|from Canada|in Canada now;living near Canada;working for Canada;going to Canada|Canadian = 캐나다 출신의
+S|A {{large group of}} people came.|many|few;some;little;most|a large group of = many (많은)
+S|It was an {{important}} event.|big|small;foreign;private;usual|important = big (중요한, 큰)
+S|I {{received}} a letter from him.|got|sent;lost;hid;wrote|receive = get (받다)
+S|I want to {{learn about}} his life.|get to know|forget;change;write;hide|learn about = get to know (알게 되다)
+S|{{Can you do me a favor?}}|Can you help me?|Can you hear me?;Can you believe me?;Can you see me?;Can you call me?|do ~ a favor = 부탁을 들어주다
+S|He {{moved to}} a small town.|went to live in|went to see;went away from;went past;went around|move to = ~로 이사하다
+S|He {{began}} teaching music.|started|finished;stopped;enjoyed;kept|begin = start (시작하다)
+S|The police were {{watching him all the time}}. He was under their ____ eye.|watchful|sleepy;kind;friendly;blind|watchful = 지켜보는
+S|I'm looking for books {{on}} famous people.|about|for;by;with;from|on = about (~에 관한)
+S|Many {{foreign}} newspapers wrote about it.|from other countries|from our town;from the past;from the government;from schools|foreign = from other countries (외국의)
+A|It was a {{terrible}} day.|wonderful|long;awful;rainy;busy|terrible(끔찍한) ↔ wonderful(훌륭한)
+A|People are waiting {{outside}}.|inside|together;alone;quietly;nearby|outside(밖에) ↔ inside(안에)
+A|He {{continued}} writing.|stopped|started;enjoyed;kept;tried|continue(계속하다) ↔ stop(멈추다)
+A|The box is too {{heavy}}.|light|large;strong;old;full|heavy(무거운) ↔ light(가벼운)
+A|He {{shouted}} my name.|whispered|called;wrote;forgot;remembered|shout(외치다) ↔ whisper(속삭이다)
+A|{{Poor}} students need help.|Rich|Smart;Lazy;Sick;Young|poor(가난한) ↔ rich(부유한)
+A|She {{lost}} her ring.|found|sold;bought;wore;hid|lose(잃어버리다) ↔ find(찾다)
+A|He {{taught}} English here.|learned|spoke;used;wrote;loved|teach(가르치다) ↔ learn(배우다)
+A|The people {{gathered}} in the park.|scattered|walked;met;rested;shouted|gather(모이다) ↔ scatter(흩어지다)
+A|He {{returned to}} Korea.|left|loved;visited;helped;reached|return to(돌아오다) ↔ leave(떠나다)
+A|The story is {{true}}.|false|real;sad;long;touching|true(사실인) ↔ false(거짓인)
+A|He {{died}} in 1970.|was born|was buried;was sick;was hidden;was lost|die(죽다) ↔ be born(태어나다)
+A|I {{believe}} his story.|doubt|know;like;tell;share|believe(믿다) ↔ doubt(의심하다)
+A|His name sounds {{similar to}} mine.|different from|better than;close to;next to;alike|similar to(비슷한) ↔ different from(다른)
+A|It is a {{special}} day for me.|ordinary|holy;important;happy;sad|special(특별한) ↔ ordinary(평범한)
+A|She came home {{after}} dinner.|before|during;for;with;without|after(~ 후에) ↔ before(~ 전에)
+A|The baby is {{asleep}}.|awake|alone;quiet;sick;lying|asleep(잠든) ↔ awake(깨어 있는)
+A|He is a {{famous}} actor.|unknown|great;popular;rich;handsome|famous(유명한) ↔ unknown(알려지지 않은)
+A|He {{sent}} the letter.|received|wrote;read;hid;opened|send(보내다) ↔ receive(받다)
+A|The movie is {{boring}}.|interesting|long;sad;quiet;slow|boring(지루한) ↔ interesting(재미있는)
+T|"Dr. Schofield, I have a special ____ to ask you." "What can I do for you?"|favor|event;article;government;medicine|부탁이 있다 → ask ~ a favor
+T|Many people are going to ____ tomorrow for the independence of Korea.|gather|bury;recommend;hide;lose|독립을 위해 많은 사람이 '모이다' → gather
+T|Many people are going to gather tomorrow for the ____ of Korea.|independence|independent;independently;medicine;cemetery|한국의 '독립' → 명사 independence
+T|Could you take pictures of the event and ____ them with the world?|share|bury;shout;lose;gather|세상과 '공유하다' → share A with B
+T|Dr. Schofield was ____ in a building and saw a large group of people gathering outside.|hiding|burying;shouting for;recommending;introducing|건물 안에 '숨어서' → hiding
+T|He saw a large group of people ____ outside.|gathering|gathers;to gather;gathered to;gatherer|see + 목적어 + v-ing → gathering
+T|"____! There are so many people here."|Unbelievable|Independent;Watchful;Touched;Foreign|믿기 어려울 만큼 많다 → Unbelievable
+T|I hope the world will learn about this important ____ through my pictures.|event|medicine;government;favor;cemetery|사진으로 알리려는 중요한 '사건' → event
+T|His Korean name ____ similar to his real name, and it also had a good meaning.|sounded|heard;listened;said;shouted|sound similar to: ~와 비슷하게 들리다
+T|Dr. Schofield first came to Korea in 1916 to teach ____.|medicine|cemetery;independence of;government;favor|의사로서 가르친 과목 → medicine(의학)
+T|He wanted to teach in Korean, so he began to learn Korean right ____.|away|now on;off;up;side|right away: 바로, 즉시
+T|He studied so hard ____ he was able to teach in Korean after only a few years.|that|what;because;to;if|so ~ that ...: 너무 ~해서 …하다
+T|He believed that every country has the ____ to be independent.|right|light;favor;article;situation|독립할 '권리' → right
+T|He believed that every country has the right to be ____.|independent|independence;foreign;watchful;independently|be + 형용사 → independent(독립한)
+T|He helped the Korean independence ____.|movement|move;medicine;invitation;cemetery|독립 '운동' → independence movement
+T|Dr. Schofield heard people ____ for Korean independence in Tapgol Park.|shouting|to shout;shouts;shouted at by;shouter|hear + 목적어 + v-ing → shouting
+T|He wrote an ____ about the historic event and sent it to foreign newspapers.|article|invitation;medicine;independence;camera|신문에 보낸 '기사' → article
+T|He wrote an article about the ____ event and sent it to newspapers.|historic|watchful;foreign to;history;historically|역사적으로 중요한 → historic
+T|He sent the article to ____ newspapers so that the world could know about Korea.|foreign|watchful;independent of;terrible;touching|세상에 알리려고 '외국' 신문에 → foreign
+T|Dr. Schofield's ____ for Korean independence didn't stop even after the March 1st Movement.|fight|favor;article;medicine;cemetery|독립을 위한 '싸움' → fight
+T|He ____ to write about the terrible situation in Korea.|continued|gathered;buried;lost;shouted|멈추지 않고 '계속했다' → continued
+T|He continued to write about the terrible ____ in Korea.|situation|independence;invitation;medicine;favor|한국의 끔찍한 '상황' → situation
+T|He was under the ____ eye of the Japanese police.|watchful|touching;historic;independent;volunteer|경찰의 '감시하는' 눈 → watchful
+T|The Japanese ____ were watching him, so he had to go back to Canada.|police|article;medicine;novel;camera|그를 감시한 일본 '경찰' → police
+T|In 1958, he returned to Korea at the ____ of the Korean government.|invitation|cemetery;medicine;article;situation|정부의 '초대'로 → at the invitation of
+T|In 1958, he returned to Korea at the invitation of the Korean ____.|government|medicine;article;cemetery;novel|그를 초대한 한국 '정부' → government
+T|For the ____ of his life, he worked hard to help Koreans.|rest|last;least;right;end|for the rest of one's life: 남은 평생 동안
+T|Dr. Schofield died in April 1970, and he was ____ in Seoul National Cemetery.|buried|hidden;gathered;recommended;shared|묘지에 '묻혔다' → buried
+T|This movie has great music and a ____ story, so I strongly recommend it.|touching|terrible;boring;watchful;silent|추천하는 까닭 → touching(감동적인)
+T|This is a good movie. I strongly ____ it.|recommend|bury;gather;shout;hide|좋은 영화라 '추천하다' → recommend
+B|I can't open this box. Can you do me a ____?|favor|flavor;right;novel;medicine|도와 달라 → do ~ a favor. flavor는 '맛'
+B|Thank you for your ____ to the party. I'll be there.|invitation|situation;cemetery;movement;government|파티 '초대' → invitation
+B|He studied ____ and became a doctor.|medicine|magazine;cemetery;music;government|의사가 되려고 공부한 것 → medicine(의학)
+B|I read an interesting ____ about robots in the newspaper.|article|cemetery;camera;favor;police|신문의 '기사' → article
+B|We visited my grandfather's grave in the ____.|cemetery|century;government;article;essay|무덤이 있는 곳 → cemetery(묘지)
+B|The ____ made a new law for children's safety.|government|cemetery;article;medicine;novel|법을 만드는 곳 → government(정부)
+B|Someone stole my bike, so I called the ____.|police|pianist;article;cemetery;novel|자전거를 도둑맞았다 → police(경찰)
+B|Harry Potter is my favorite ____. The story is great.|novel|article;camera;cemetery;medicine|이야기책 → novel(소설)
+B|I took many pictures with my new ____.|camera|article;novel;medicine;favor|사진 찍는 도구 → camera
+B|She is a great ____. I love to hear her play.|pianist|police;article;driver;novelist|연주를 듣는다 → pianist
+B|I have to write an ____ about my hero for homework.|essay|event;invitation to;cemetery;camera|숙제로 쓰는 '글' → essay
+B|The school festival is the biggest ____ of the year.|event|article;favor;medicine;right|일 년 중 가장 큰 '행사' → event
+B|Everyone has the ____ to speak freely.|right|favor;article;medicine;cemetery|말할 '권리' → right
+B|Please ____ some good books for me.|recommend|bury;shout;gather;continue|책을 '추천하다' → recommend
+B|The dog ____ its bone in the garden.|buried|shouted;gathered at;believed;continued|뼈를 정원에 '묻었다' → buried
+B|A boy was ____ behind the tree. No one could see him.|hiding|shouting;recommending;burying;teaching|아무도 못 봤다 → hiding(숨어 있는)
+B|You don't have to ____. I can hear you well.|shout|gather;hide;bury;whisper|잘 들리니 '소리칠' 필요 없다 → shout
+B|After a short break, they ____ the game.|continued|buried;recommended;shouted;hid|쉬고 나서 경기를 '계속했다' → continued
+B|All the family members ____ at my grandma's house on Chuseok.|gather|bury;hide;lose;continue|추석에 가족이 '모이다' → gather
+B|I have only one sandwich, but we can ____ it.|share|lose;shout;gather;recommend to|하나를 '나눠 먹다' → share
+B|I don't ____ him. He often tells lies.|believe|bury;shout;continue;recommend that|거짓말을 하니 '믿지' 않는다 → believe
+B|Your plan ____ great. Let's do it.|sounds|hears;listens;says;shouts|sound + 형용사: ~하게 들리다
+B|Can you speak a ____ language? – Yes, I can speak French.|foreign|watchful;historic;volunteer;terrible|프랑스어 → foreign language(외국어)
+B|July 20, 1969 was a ____ day. People walked on the moon for the first time.|historic|terrible;watchful;foreign;boring|역사에 남을 날 → historic
+B|The food was ____. I couldn't eat it.|terrible|wonderful;touching;delicious;independent|먹을 수 없었다 → terrible(형편없는)
+B|The movie was so ____ that I cried.|touching|boring;watchful;foreign;simple|울었다 → touching(감동적인)
+B|My sister is 20. She works and lives alone. She is ____.|independent|foreign;historic;watchful;terrible|혼자 힘으로 산다 → independent(독립적인)
+B|We do ____ work at a hospital every Sunday. We don't get paid.|volunteer|foreign;terrible;watchful;historic|돈을 받지 않는다 → volunteer work(봉사)
+B|It's ____! An 80-year-old woman finished the marathon in three hours.|unbelievable|usual;foreign;watchful;independent|여든 살이 세 시간 만에 → unbelievable(믿기 어려운)
+B|It's a nice day. Let's go ____ and play.|outside|inside;out of;before;away from|날씨가 좋으니 '밖에' 나가자 → outside
+B|I'm sorry to hear that. What a terrible ____!|situation|government;favor;medicine;novel|끔찍한 '상황' → situation
+B|What ____ of music do you like? – I like rock.|kinds|rights;favors;articles;events|음악의 '종류' → kinds of
+B|I saw a man ____ a guitar in the subway.|playing|to play;plays;played;player|see + 목적어 + v-ing → playing
+B|The box was so ____ that I couldn't lift it.|heavy|light;empty;small;heavily|들 수 없을 만큼 '무거운' → heavy
+B|She was sick, ____ she couldn't come to the event.|so|because;but;that;or|원인 → 결과: so(그래서)
+B|I'm looking for a book ____ dinosaurs.|on|at;of what;to;with|on: ~에 관한
+B|He lives alone, but he is never ____.|lonely|loneliness;along;only;lone of|혼자 살지만 '외롭지' 않다 → lonely
+B|Can you ____ English? – Yes, a little.|speak|say;tell;talk;shout|언어를 말할 때는 speak
+B|I was very tired, ____ I continued to study.|but|so;because;or;that|피곤했지만 계속 공부했다 → but
+B|My uncle was ____ in Canada, but he lives in Korea now.|born|bear;buried;died;bore|be born in: ~에서 태어나다
+W|People will {{get together}} in the park. People will ____ in the park.|gather;meet|get together = gather (모이다)
+W|He {{kept}} writing. He ____ to write.|continued|keep v-ing = continue to (계속하다). 과거이므로 continued
+W|The food was {{very bad}}. The food was ____.|terrible;awful;horrible;bad|very bad = terrible (끔찍한)
+W|He {{came back}} to Korea. He ____ to Korea.|returned|come back = return (돌아오다). 과거이므로 returned
+W|She {{cried out}} my name. She ____ my name.|shouted;yelled;screamed|cry out = shout (외치다). 과거이므로 shouted
+W|He {{could}} speak Korean. He was ____ to speak Korean.|able|could = was able to (~할 수 있었다)
+W|The story was {{moving}}.|touching;emotional|moving = touching (감동적인)
+W|Let's start {{at once}}. Let's start right ____.|away;now|at once = right away (즉시)
+W|{{Can you help me?}} Can you do me a ____?|favor;favour|도와줄래? = do me a favor
+W|The country is now {{free from control by another country}}. It is ____.|independent;free|다른 나라의 지배에서 벗어난 = independent (독립한)
+W|The cat {{went under the bed so no one could see it}}. The cat ____ under the bed.|hid|숨다 = hide. 과거형 hid
+W|They {{put the dead bird in the ground}}. They ____ the bird.|buried|땅에 묻다 = bury. 과거형 buried
+W|{{You should read}} this book. I strongly ____ this book.|recommend|권하다 = recommend (추천하다)
+W|I {{think that his story is true}}. I ____ his story.|believe;trust|사실이라고 생각하다 = believe (믿다)
+W|She {{helps children learn}} English. She ____ English.|teaches|배우도록 돕다 = teach (가르치다). 주어가 She이므로 teaches
+W|He is {{from another country}}. He speaks a ____ language.|foreign;different|다른 나라의 = foreign (외국의)
+W|{{They asked me to come}} to the party. I got an ____ to the party.|invitation|와 달라고 부탁함 = invitation (초대)
+W|I read {{a piece of writing in the newspaper}}. I read an ____.|article|신문에 실린 글 = article (기사)
+W|What {{types}} of books do you read? What ____ of books do you read?|kinds;sorts;kind;sort|type = kind (종류)
+W|{{That day was very important in history}}. It was a ____ day.|historic;historical|역사에서 중요한 = historic
+W|I {{can't find}} my camera anywhere. I ____ my camera.|lost|찾을 수 없다 = 잃어버렸다 = lost
+W|I'll {{try it}}. I'll give it a ____.|try;shot|try it = give it a try (한번 해 보다)
+W|It's {{hard to believe}}! It's ____!|unbelievable;incredible;amazing|믿기 어려운 = unbelievable
+W|I like stories {{about}} animals. I like stories ____ animals.|on;of|about = on (~에 관한)
+W|He {{didn't have much money}}. He was ____.|poor|돈이 별로 없는 = poor (가난한)
+W|He works {{for others without getting money}}. He does ____ work.|volunteer|돈을 받지 않고 돕는 일 = volunteer work (봉사)
+W|The kids are playing {{out of the house}}. They are playing ____.|outside;outdoors|집 밖에서 = outside
+W|She {{plays the piano for her job}}. She is a ____.|pianist;musician|피아노 치는 사람 = pianist
+W|I {{let my friend have some of}} my lunch. I ____ my lunch with my friend.|shared|나누다 = share. 과거이므로 shared
+W|He {{started}} to learn Korean. He ____ to learn Korean.|began|start = begin (시작하다). 과거형 began
+W|{{I had to stay home because I was very sick}}. I was so sick ____ I had to stay home.|that|너무 ~해서 …하다 = so ~ that
+W|{{Many Koreans fought to be free}}. They fought for ____.|independence;freedom|자유로워지는 것 = independence (독립)
+W|I {{must}} go back now. I ____ to go back now.|have;need|must = have to (~해야 한다)
+W|He was {{a doctor from Canada}}. He was a ____ doctor.|Canadian|캐나다 출신의 = Canadian
+W|His story is {{not true}}. It is ____.|false;wrong;fake|not true = false (거짓인)
+W|{{What is happening there}} is very bad. The ____ is very bad.|situation|벌어지고 있는 일 = situation (상황)
+W|This story {{seems like a lie when I hear it}}. It ____ like a lie.|sounds|~하게 들리다 = sound. 주어가 단수이므로 sounds
+W|Everyone {{is allowed to}} vote at 18. Everyone has the ____ to vote at 18.|right|~할 수 있는 권리가 있다 = have the right to
+W|This is a {{long story about people who are not real}}. It is a ____.|novel|지어낸 긴 이야기 = novel (소설)
+W|We took {{photos}} of the event. We took ____ of the event.|pictures;photographs|photo = picture (사진)
+W|He {{went to live in}} a new town. He ____ to a new town.|moved|살러 가다 = move to (이사하다). 과거이므로 moved
+W|I {{really like}} science. I'm really ____ in science.|interested|아주 좋아하다 = be interested in (관심이 있다)
+W|The two names sound {{almost the same}}. They sound ____.|similar;alike|almost the same = similar (비슷한)
+W|There was {{something big and important}} in the park. There was an ____ in the park.|event|중요한 일 = event (행사, 사건)
+W|He worked {{to be a doctor}}. He studied ____.|medicine|의사가 되기 위한 공부 = medicine (의학)
+W|{{He is dead now.}} He ____ in 1970.|died|죽다 = die. 과거이므로 died
+W|She {{told us about}} her new friend. She ____ her new friend to us.|introduced|새 친구를 알려 주다 = introduce (소개하다). 과거이므로 introduced
+W|People in this country {{chose a new group to run it}}. They have a new ____.|government|나라를 운영하는 집단 = government (정부)
+W|The guards {{looked carefully all the time}}. They were ____.|watchful;careful;alert|계속 살피는 = watchful (주의 깊게 지켜보는)
+W|I {{listened to and noticed}} a strange sound. I ____ a strange sound.|heard|소리를 듣다 = hear. 과거형 heard

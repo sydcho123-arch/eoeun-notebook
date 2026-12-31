@@ -1,0 +1,237 @@
+#title Lesson 3|What a Great Idea!
+#not invent create
+#not explode burn
+#not correct fix
+#not solution answer result
+#not huge
+V|invent|v|to make something new that did not exist before|발명하다|to copy something old that existed before
+V|explode|v|to burst suddenly with a loud noise|폭발하다|to close slowly without any noise
+V|correct|v|to change something wrong and make it right|고치다, 정정하다|to change something right and make it wrong
+V|notice|v|to see or become aware of something|알아차리다|to pass by something without seeing it
+V|push|v|to move something away from you with your hands or feet|밀다|to move something toward you with your hands or feet
+V|create|v|to make something happen or exist|만들어 내다|to stop something from happening or existing
+V|travel|v|to go from one place to another|여행하다, 이동하다|to stay in one place for a long time
+V|kill|v|to make a person or an animal die|죽이다|to keep a person or an animal alive
+V|hurry|v|to move or do something quickly|서두르다|to move or do something slowly
+V|need|v|to have to have something|필요하다|to have too much of something
+V|catch|v|to get on a bus or arrive at a show in time|(시간에 맞게) 잡다, 타다|to get to a bus or a show too late
+V|check|v|to look at something to find out if it is right|확인하다|to believe something is right without looking at it
+V|volcano|n|a mountain that can throw out hot rocks and ash|화산|a mountain that is always covered with trees and flowers
+V|crop|n|a plant that farmers grow for food|농작물|an animal that farmers keep for milk
+V|result|n|something that happens because of something else|결과|something that makes something else happen
+V|wheel|n|a round thing under a car or a bicycle that turns|바퀴|a round thing that you wear on your head
+V|solution|n|a way to solve a problem|해결책|a way to make a problem bigger
+V|mistake|n|something that you do wrong without meaning to|실수|something that you do right after a lot of practice
+V|page|n|one side of a piece of paper in a book|쪽, 페이지|the front cover of a book
+V|bank|n|a place where you can keep or borrow money|은행|a place where you can keep or borrow books
+V|forecast|n|a report that says what the weather will be like|예보|a report that says what the weather was like last year
+V|lecture|n|a long talk that someone gives to teach people about something|강의|a short song that someone sings to make people happy
+V|inventor|n|a person who makes something new for the first time|발명가|a person who buys something new for the first time
+V|researcher|n|a person who studies something carefully to find new facts|연구원|a person who writes stories that are not true
+V|century|n|a period of one hundred years|세기, 100년|a period of ten years
+V|necessity|n|the need for something|필요(성)|the love for something
+V|building|n|something with walls and a roof, such as a house or a school|건물|a wide place without walls or a roof, such as a park
+V|network|n|computers that are connected to each other|네트워크, 통신망|computers that are not connected to each other
+V|poster|n|a large picture or notice that you put on a wall|포스터, 벽보|a small letter that you put in an envelope
+V|wooden|adj|made of wood|나무로 된|made of stone
+V|whole|adj|all of something|전체의|only half of something
+V|empty|adj|having nothing inside|비어 있는|having a lot of things inside
+V|disappointing|adj|not as good as you hoped|실망스러운|much better than you hoped
+V|huge|adj|very, very big|거대한|very, very small
+V|local|adj|in or about the area near you|지역의|in or about a country far from you
+V|present-day|adj|of today; existing now|오늘날의|of a long time ago; not existing now
+V|surprisingly|adv|in a way that you did not expect|놀랍게도|in a way that everybody expected
+V|simply|adv|in an easy way|간단히|in a difficult way
+V|forward|adv|toward the front|앞으로|toward the back
+V|quite|adv|very, but not extremely|꽤, 상당히|not at all
+Y|make made made;create created created;fail failed failed;ride rode ridden;push pushed pushed;see saw seen;begin began begun;take took taken;set set set;stop stopped stopped;copy copied copied;change changed changed;move moved moved;catch caught caught;leave left left;say said said;know knew known;win won won;use used used;notice noticed noticed;hurry hurried hurried;keep kept kept;think thought thought;eat ate eaten;try tried tried
+K|유의어|correct - fix;huge - very big;solution - answer;whole - entire;begin - start;quite - pretty;error - mistake;hurry - rush;create - make
+K|반의어|push - pull;empty - full;forward - backward;fail - succeed;difficult - easy;begin - end;sunny - cloudy;small - large;leave - arrive
+K|형용사 - 부사|simple - simply;surprising - surprisingly;sudden - suddenly;special - specially;slow - slowly;correct - correctly
+K|명사 - 형용사|wood - wooden;rain - rainy;sun - sunny;wind - windy;gold - golden;fog - foggy;snow - snowy
+K|동사 - 명사|explode - explosion;invent - invention;solve - solution;create - creation;disappoint - disappointment;begin - beginning
+K|동사 - 사람|invent - inventor;ride - rider;paint - painter;research - researcher;type - typist;farm - farmer
+K|원형 - 과거형|ride - rode;begin - began;see - saw;make - made;win - won;catch - caught
+K|단수 - 복수|century - centuries;watch - watches;foot - feet;activity - activities;bus - buses;man - men;leaf - leaves
+P|Whiteout was ____ by Bette Graham.|invented|inventing;invent;invents;to invent|수동태 be + p.p. → was invented
+P|In those days, people ____ horses.|rode|ridden;rided;riding;rides|in those days → 과거. ride - rode - ridden
+P|Many horses were ____ for food at that time.|killed|killing;kill;kills;to kill|수동태 be + p.p. → were killed
+P|One day, Graham ____ some window painters.|saw|seen;seed;seeing;sees|과거 → see - saw - seen
+P|Soon, everybody at the bank ____ using it.|began|begun;beginned;beginning;begin|과거 → begin - began - begun
+P|The researchers ____ up a camera in front of the machine yesterday.|set|setted;sat;setting;sets|yesterday → 과거. set - set - set
+P|The camera ____ pictures of the pot last night.|took|taken;taked;taking;take|last night → 과거. take - took - taken
+P|The bread was ____ by the children this morning.|eaten|ate;eated;eat;eating|수동태 be + p.p. → eat - ate - eaten
+G|They corrected mistakes by ____ over them.|painting|paintting;painted;paint;to paint|by(전치사) + v-ing → painting
+G|Everybody at the bank began ____ it.|using|useing;use;used;uses|begin + v-ing → using (e를 빼고)
+G|Two scientists were ____ at a computer lab.|working|workking;worked;work;works|were + v-ing → working
+G|My brother is ____ pictures of the volcano.|taking|takeing;takking;took;taken|is + v-ing → taking (e를 빼고)
+S|She {{corrected}} the mistake.|fixed|made;found;repeated;hid|correct = fix (고치다)
+S|They needed a {{solution}} to the problem.|answer|question;reason;name;rule|solution = answer (해결책)
+S|The {{whole}} building was dark.|entire|old;next;half;wooden|whole = entire (전체의)
+S|The explosion made a {{huge}} cloud.|very big|very dark;very low;very fast;very strange|huge = very big (거대한)
+S|I'm {{quite}} sure.|pretty|never;hardly;not;almost|quite = pretty (꽤)
+S|{{Soon}}, everybody began using it.|Before long|Long ago;At first;At last;For long|soon = before long (곧)
+S|Let's leave {{right away}}.|immediately|tomorrow;later;quietly;together|right away = immediately (당장)
+S|We should {{hurry}}.|move quickly|move slowly;stay here;turn around;be quiet|hurry = 서두르다
+S|{{As a result}}, people didn't have enough food.|So|But;Because;However;For example|as a result = so (그 결과, 그래서)
+S|{{In those days}}, people rode horses.|At that time|These days;In a few days;One day;Every day|in those days = at that time (그 당시에)
+S|Nobody {{noticed}} the change.|saw|liked;made;wanted;hid|notice = see (알아차리다)
+S|All the activities are {{free}}.|for no money|for no reason;for children;very cheap;not busy|여기서 free = 돈을 내지 않는 (무료의)
+S|They {{set up}} a camera there.|put|broke;sold;lost;bought|set up = put (설치하다)
+S|He made a {{mistake}}.|error|noise;choice;plan;promise|mistake = error (실수)
+S|I {{changed my mind}}.|decided on something else|forgot everything;got angry;lost my way;moved to a new house|change one's mind = 마음을 바꾸다
+S|This movie {{begins}} at 6:30.|starts|ends;stops;waits;changes|begin = start (시작하다)
+S|I {{can't wait}} for the festival.|am very excited|am very late;am very busy;am very tired;am very sorry|can't wait = 몹시 기다려지다
+S|Crops {{failed}} around the world.|didn't grow well|grew fast;were sold;were free;became popular|crops fail = 농작물이 잘 자라지 않다
+S|{{Surprisingly}}, nobody knew it.|I didn't expect it, but|I was sad, so;As everybody knew;First of all;As usual|surprisingly = 예상과 다르게 (놀랍게도)
+S|We need {{lots of}} coffee.|much|many;few;little;no|lots of + 셀 수 없는 명사 = much
+S|She is a {{bad}} typist. She is ____ at typing.|poor|strong;quick;famous;careful|bad = poor (서툰)
+S|Riders {{simply}} pushed the bicycle.|just|never;hardly;quickly;finally|simply = just (그저, 간단히)
+S|He gave a {{lecture}} on AI.|talk|book;prize;test;party|lecture = talk (강의)
+S|The {{present-day}} bicycle is very light.|modern|old;wooden;first;broken|present-day = modern (오늘날의)
+S|The bus stop is {{only}} 1 km from here.|just|over;almost;more than;far|only = just (단지)
+S|I like {{both}} of them.|the two|none;one;neither;some|both = 둘 다
+S|He is interested in {{flying}} drones.|making drones move in the air|buying drones in a shop;breaking drones;selling drones;drawing drones on paper|fly a drone = 드론을 날리다
+S|The scientist {{created}} a new kind of paper.|made|lost;sold;used;copied|create = make (만들어 내다)
+S|I know the {{answer}} to this question.|right reply|right time;right place;right person;right size|answer = 답
+S|It is {{difficult}} to travel without a car.|not easy|not safe;not cheap;not fun;not fast|difficult = not easy (어려운)
+A|He {{pushed}} the door.|pulled|closed;opened;broke;painted|push(밀다) ↔ pull(당기다)
+A|The coffee pot was {{empty}}.|full|hot;clean;broken;old|empty(비어 있는) ↔ full(가득 찬)
+A|Move {{forward}}, please.|backward|slowly;quickly;outside;again|forward(앞으로) ↔ backward(뒤로)
+A|The plan {{failed}}.|succeeded|started;changed;stopped;continued|fail(실패하다) ↔ succeed(성공하다)
+A|It was a {{disappointing}} result.|satisfying|surprising;strange;final;sad|disappointing(실망스러운) ↔ satisfying(만족스러운)
+A|Traveling was {{difficult}} then.|easy|popular;dangerous;fun;slow|difficult(어려운) ↔ easy(쉬운)
+A|A {{huge}} bird sat on the tree.|tiny|heavy;strange;noisy;pretty|huge(거대한) ↔ tiny(아주 작은)
+A|It's {{sunny}} now.|cloudy|warm;bright;hot;fine|sunny(맑은) ↔ cloudy(흐린)
+A|The camera is {{in front of}} the machine.|behind|next to;on;above;near|in front of(앞에) ↔ behind(뒤에)
+A|{{Nobody}} likes this movie.|Everybody|Somebody;Anybody;Few people;No one|nobody(아무도) ↔ everybody(모두)
+A|{{With}} pedals, it moves fast.|Without|Within;By;For;About|with(가지고) ↔ without(없이)
+A|He is a {{bad}} typist.|good|slow;young;poor;busy|bad(서툰) ↔ good(잘하는)
+A|The answer is {{correct}}.|wrong|short;simple;true;clear|correct(맞는) ↔ wrong(틀린)
+A|We {{bought}} the bicycle.|sold|rode;pushed;painted;fixed|buy(사다) ↔ sell(팔다)
+A|I {{remember}} his name.|forget|know;write;hear;like|remember(기억하다) ↔ forget(잊다)
+A|The Reds {{won}} the game.|lost|played;watched;finished;started|win(이기다) ↔ lose(지다)
+A|It is the {{same}} color.|different|new;bright;similar;favorite|same(같은) ↔ different(다른)
+A|We have {{enough}} food.|too little|too much;good;a lot of;fresh|enough(충분한) ↔ too little(너무 적은)
+A|It was the {{first}} webcam.|last|best;next;new;only|first(처음의) ↔ last(마지막의)
+A|He {{turned on}} the camera.|turned off|turned up;turned around;took out;set up|turn on(켜다) ↔ turn off(끄다)
+T|Mt. Tambora, a ____ in Indonesia, exploded in 1815.|volcano|crop;wheel;bank;solution|폭발하는 산 → volcano(화산)
+T|Mt. Tambora, a volcano in Indonesia, ____ in 1815.|exploded|noticed;pushed;invented;corrected|화산이 '폭발했다' → exploded
+T|The ____ created a huge cloud of ash.|explosion|explode;solution;exploded;invention|관사 The 뒤의 명사 → explosion(폭발)
+T|The explosion created a huge cloud of ash, so ____ failed around the world.|crops|wheels;pages;banks;posters|재로 덮여 잘 자라지 못한 '농작물' → crops
+T|Crops failed around the world. As a ____, people didn't have enough food to eat.|result|solution;page;mistake;century|As a result: 그 결과
+T|People needed a new way to ____, because many horses were killed.|travel|notice;explode;correct;fail|말이 없어 새로운 '이동' 방법이 필요 → travel
+T|Karl von Drais ____ the first bicycle in Germany in 1817.|invented|noticed;corrected;exploded;retyped|최초의 자전거를 '발명했다' → invented
+T|Drais's bicycle had two wooden ____ but no pedals.|wheels|crops;banks;feet;pages|자전거의 나무 '바퀴' → wheels
+T|Riders simply ____ the bicycle forward with their feet.|pushed|noticed;corrected;exploded;invented|발로 '밀었다' → pushed
+T|The present-day bicycle is the result of many ____ work in the 19th century.|inventors'|inventions;inventing;invented;drivers'|많은 '발명가들의' 노력 → inventors'
+T|The bicycle was developed by many people in the 19th ____.|century|page;building;result;kilometer|19'세기' → the 19th century
+T|People had to ____ the whole page when they made even a small mistake.|retype|return;notice;explode;invent|실수하면 전체를 '다시 쳐야' 했다 → retype
+T|People had to retype the ____ page when they made even a small mistake.|whole|empty;wooden;local;disappointing|'전체' 페이지 → whole
+T|Graham was a bad typist, so she needed a ____.|solution|mistake;volcano;crop;lecture|타자를 못 쳐서 '해결책'이 필요 → solution
+T|When the painters made a mistake, they ____ it by simply painting over it.|corrected|exploded;noticed;invented;hurried|덧칠해서 '고쳤다' → corrected
+T|She used her white paint on her typing mistakes. Surprisingly, nobody ____!|noticed|exploded;pushed;invented;corrected it with|아무도 '알아차리지' 못했다 → noticed
+T|She used the white paint and, ____, nobody noticed!|surprisingly|surprise;surprised;surprising;carefully|문장 전체를 꾸미는 부사 → surprisingly(놀랍게도)
+T|Whiteout ____ invented by Bette Graham.|was|did;has;is being;were|Whiteout은 단수이고 과거의 일 → was invented
+T|There was only one coffee machine in the ____.|building|page;crop;century;forecast|건물 안에 커피 기계가 하나 → building
+T|They had to make many ____ trips to the empty coffee pot.|disappointing|disappoint;exciting;disappointment;delicious|갔더니 비어 있어 '실망스러운' → disappointing
+T|They walked a long way, but the coffee pot was often ____.|empty|full;wooden;whole;local|실망한 까닭은 주전자가 '비어서' → empty
+T|The two ____ set up a camera in front of the coffee machine.|researchers|research;searches;volcanoes;crops|카메라를 설치한 두 '연구원' → researchers
+T|The camera took pictures of the coffee pot three ____ a minute.|times|time;hours;turns to;days|three times a minute: 1분에 세 번
+T|All the researchers could see the pictures on their local ____.|network|volcano;crop;wheel;century|지역 '통신망' → local network
+T|Check the weather ____. It says it's going to rain on Monday.|forecast|lecture;result;building;necessity|날씨 '예보' → weather forecast
+T|I want to go to Dr. Lee's ____ on AI.|lecture|volcano;wheel;crop;forecast|AI에 관한 '강의' → lecture
+T|You said the ____ thing about Joe's Pizza last week. Remember?|same|whole;local;wooden;empty|지난주에도 '같은' 말을 했다 → same
+T|The next show starts at 6:30. If we leave now, we can ____ it.|catch|explode;invent;correct;push|상영 시간에 '맞춰 가다' → catch
+T|I changed my ____. Magic Island looks more fun.|mind|page;result;solution;crop|change one's mind: 마음을 바꾸다
+T|It's already 6. The concert begins at 7, so we should ____.|hurry|notice;explode;fail;invent|시간이 없으니 '서둘러야' → hurry
+B|Who ____ the telephone? – Alexander Graham Bell did.|invented|noticed;exploded;hurried;corrected|전화기를 '발명했다' → invented
+B|The gas tank ____ with a loud noise.|exploded|noticed;invented;corrected;traveled|큰 소리와 함께 '폭발했다' → exploded
+B|The teacher ____ the wrong words in red.|corrected|exploded;hurried;invented;traveled|틀린 단어를 '고쳤다' → corrected
+B|She got a haircut, but nobody ____.|noticed|invented;pushed;exploded;traveled|머리를 잘랐는데 아무도 '몰랐다' → noticed
+B|The door won't open. ____ it harder.|Push|Notice;Invent;Correct;Explode|문을 더 세게 '밀어' → push
+B|The movie starts in five minutes. ____ up!|Hurry|Notice;Take;Grow;Explode|Hurry up!: 서둘러!
+B|My family will ____ to Europe this summer.|travel|visit;notice;push;explode|travel to: ~로 여행 가다. visit은 to 없이 쓴다.
+B|Farmers grow ____ like rice and corn.|crops|wheels;pages;banks;volcanoes|쌀, 옥수수 같은 '농작물' → crops
+B|A bus has more ____ than a bicycle.|wheels|crops;pages;centuries;banks|버스가 자전거보다 '바퀴'가 많다 → wheels
+B|She keeps her money in the ____.|bank|page;volcano;forecast;lecture|돈을 맡기는 곳 → bank(은행)
+B|Open your book to ____ 25.|page|bank;crop;century;wheel|25'쪽' → page
+B|I called him Tom by ____. His name is Tim.|mistake|result;solution;hand;necessity|by mistake: 실수로
+B|The test ____ will come out next Friday.|results|crops;volcanoes;mistakes;centuries|시험 '결과' → results
+B|We talked for hours but couldn't find a ____ to the problem.|solution|lecture;volcano;century;forecast|문제의 '해결책' → solution to the problem
+B|Seoul has many tall ____.|buildings|pages;crops;forecasts;centuries|높은 '건물' → buildings
+B|There are one hundred years in a ____.|century|month;page;week;decade|100년 = century(세기). decade는 10년
+B|There is a ____ on the wall about the school festival.|poster|crop;volcano;bank;wheel|벽에 붙은 축제 '포스터' → poster
+B|Hallasan is a famous ____ on Jeju-do.|volcano|crop;bank;forecast;network|한라산은 '화산' → volcano
+B|We sat on a ____ chair. It was made from an old tree.|wooden|wood of;empty;local;plastic|나무로 만든 의자 → wooden
+B|I was so hungry that I ate the ____ pizza by myself.|whole|empty;present;wooden;thirsty|혼자 피자 '한 판 전체' → the whole pizza
+B|The box is ____. There is nothing in it.|empty|full;whole;heavy;huge|아무것도 없다 → empty(비어 있는)
+B|The food was ____. We thought it would be much better.|disappointing|excellent;wooden;perfect;delicious|기대에 못 미친 → disappointing
+B|An elephant is a ____ animal.|huge|tiny;wooden;local;empty|코끼리는 '거대한' 동물 → huge
+B|We buy fresh vegetables from ____ farmers in our town.|local|foreign;empty;wooden;whole|우리 마을의 '지역' 농부 → local
+B|He was the weakest player, but ____, he won the game.|surprisingly|usually;naturally;of course;hardly|가장 약한데 이겼다 → surprisingly(놀랍게도)
+B|Don't look back. Just walk ____.|forward|backward;behind;away from;never|뒤돌아보지 말고 '앞으로' → forward
+B|This question is ____ difficult. Only a few students got it right.|quite|not;never;hardly;less|몇 명만 맞혔으니 '꽤' 어렵다 → quite
+B|You can make this dish very ____. Just add hot water.|simply|difficultly;never;hardly;loudly|뜨거운 물만 부으면 되니 '간단히' → simply
+B|Water is a ____. We can't live without it.|necessity|mistake;forecast;volcano;result|물 없이는 살 수 없다 → necessity(꼭 필요한 것)
+B|"Are you ____?" "Yes. I saw it with my own eyes."|sure|sorry;late;free;empty|직접 봤으니 '확실하다' → sure
+B|Entrance is ____ for children under seven. They don't have to pay.|free|expensive;full;busy;whole|돈을 안 내도 된다 → free(무료의)
+B|We ____ to wait for an hour because the bus was late.|had|must;should;have been;were|과거의 '~해야 했다' → had to
+B|The window was broken ____ the boys.|by|with;for;of;to|수동태에서 '~에 의해' → by
+B|I'm interested ____ science and robots.|in|on;at;of;for|be interested in: ~에 관심이 있다
+B|The clock stopped, so I ____ a new battery in it.|put|noticed;invented;corrected;hurried|건전지를 '넣었다' → put (put - put - put)
+B|The kids ____ up a tent by the river.|set|got;took on;gave;grew|set up a tent: 텐트를 치다
+B|I brush my teeth three times ____ day.|a|the;in;for;at|three times a day: 하루에 세 번
+B|What will the weather be ____ tomorrow?|like|about;look;how;as|What will ~ be like?: ~은 어떨까?
+B|The two shirts are good. I like ____ of them.|both|much;also;every;each other|두 개 '모두' → both
+B|She fell down and broke her arm. She had to stay in ____ for a week.|bed|crop;page;bank;wheel|stay in bed: 침대에 누워 지내다
+W|Can you {{fix}} this mistake? Can you ____ this mistake?|correct|fix = correct (고치다)
+W|I ate the {{entire}} cake. I ate the ____ cake.|whole;full|entire = whole (전체의)
+W|An elephant is {{very big}}.|huge;large;enormous;giant|very big = huge (거대한)
+W|There is an {{error}} on this page. There is a ____ on this page.|mistake|error = mistake (실수)
+W|The box {{has nothing in it}}. The box is ____.|empty|아무것도 없는 = empty (비어 있는)
+W|This chair is {{made of wood}}. This is a ____ chair.|wooden;wood|나무로 만든 = wooden
+W|He {{made the first car}}. He ____ the car.|invented;created|처음으로 만들다 = invent (발명하다). 과거이므로 invented
+W|We need a {{way to solve}} this problem. We need a ____ to this problem.|solution;answer|해결하는 방법 = solution (해결책)
+W|{{So}}, we lost the game. As a ____, we lost the game.|result;consequence|so = as a result (그 결과)
+W|Let's leave {{immediately}}. Let's leave right ____.|away;now|immediately = right away (당장)
+W|I'm {{very}} sure. I'm ____ sure.|quite;pretty;really;so|very = quite (꽤, 아주)
+W|The show {{starts}} at seven.|begins;opens|start = begin. 주어가 3인칭 단수이므로 begins
+W|{{Move quickly}}! We are late.|hurry;rush;hurry up|빨리 움직이다 = hurry (서두르다)
+W|The bomb {{burst with a loud noise}}. The bomb ____.|exploded|큰 소리와 함께 터지다 = explode (폭발하다). 과거이므로 exploded
+W|Nobody {{saw}} the change on the wall.|noticed;found|see = notice (알아차리다). 과거이므로 noticed
+W|One {{hundred years}} is a long time. One ____ is a long time.|century|100년 = century (세기)
+W|We {{put}} a camera on the wall. We ____ up a camera on the wall.|set|설치하다 = set up. 과거형도 set
+W|{{I didn't expect it, but}} he won. ____, he won.|surprisingly;amazingly;unexpectedly|예상 밖으로 = surprisingly (놀랍게도)
+W|You can use it {{for no money}}. It's ____.|free|돈을 내지 않는 = free (무료의)
+W|He {{gave a talk}} on space. He gave a ____ on space.|lecture;speech;presentation|강연 = lecture (강의)
+W|The {{answer to the math problem}} is not right. It is ____.|wrong;incorrect|not right = wrong (틀린)
+W|It is {{not easy}} to ride a horse. It is ____.|difficult;hard;tough|not easy = difficult (어려운)
+W|She {{goes to many countries}}. She ____ around the world.|travels|여러 나라에 다니다 = travel (여행하다). 주어가 She이므로 travels
+W|{{Rice and corn}} are important ____.|crops;foods;plants;grains|쌀, 옥수수 = crops (농작물)
+W|A bicycle has two {{round things under it}}. It has two ____.|wheels|자전거의 둥근 것 = wheels (바퀴)
+W|My plan {{didn't succeed}}. My plan ____.|failed|성공하지 못하다 = fail (실패하다). 과거이므로 failed
+W|{{Everyone}} likes him.|everybody|everyone = everybody (모두)
+W|{{No one}} knows the answer.|nobody|no one = nobody (아무도 ~ 않다)
+W|I {{must}} go now. I ____ to go now.|have;need|must = have to (~해야 한다)
+W|Don't pull the door. {{Move it away from you}}. ____ it.|push|몸에서 멀어지게 움직이다 = push (밀다)
+W|{{A person who makes new things}} visited us. An ____ visited us.|inventor|발명하는 사람 = inventor (발명가)
+W|{{The two of them}} are great. ____ of them are great.|both;two|둘 다 = both
+W|{{In those days}}, people rode horses. At that ____, people rode horses.|time|in those days = at that time (그 당시에)
+W|The movie was {{not as good as I hoped}}. It was ____.|disappointing;bad|기대보다 못한 = disappointing (실망스러운)
+W|I first wanted pizza, but now I want pasta. I {{decided differently}}. I changed my ____.|mind|결정을 바꾸다 = change one's mind
+W|What does the {{weather report}} say? What does the weather ____ say?|forecast|날씨 보도 = weather forecast (일기 예보)
+W|He {{walked toward the front}}. He walked ____.|forward;forwards;ahead|앞쪽으로 = forward (앞으로)
+W|The {{modern}} bicycle is fast. The bicycle of ____ is fast.|today|modern = of today (오늘날의)
+W|I'll be there {{before long}}. I'll be there ____.|soon;shortly|before long = soon (곧)
+W|I can swim {{very well}}. I'm ____ at swimming.|good;great;excellent|아주 잘하다 = be good at
+W|You can save money {{at this place}}. It is a ____.|bank|돈을 맡기는 곳 = bank (은행)
+W|He {{went there on a horse}}. He ____ a horse there.|rode|말을 타다 = ride. 과거형 rode
+W|{{I'm sure}} he will come. I'm ____ that he will come.|certain;confident|sure = certain (확신하는)
+W|It's {{raining}} now. It's a ____ day.|rainy;wet|비 오는 = rainy
+W|{{Make sure}} that the door is closed. ____ the door.|check;close|확인하다 = check
+W|They {{study things carefully to find new facts}}. They are ____.|researchers;scientists|연구하는 사람들 = researchers (연구원)
+W|{{Many}} people came to the lecture. ____ of people came to the lecture.|lots;plenty|many = lots of (많은)
+W|I have {{as much money as I need}}. I have ____ money.|enough;sufficient|필요한 만큼의 = enough (충분한)
+W|The mountain {{may throw out hot rocks}}. It's a ____.|volcano|뜨거운 돌을 내뿜는 산 = volcano (화산)
+W|He was {{the winner of the game}}. He ____ the game.|won|승자였다 = 이겼다 = won

@@ -1,0 +1,231 @@
+#title Lesson 6|Good for the Earth, Good for Us
+#not reuse recycle reduce reusable
+#not fix save sew
+V|produce|v|to make or grow something|만들어 내다, 생산하다|to use up or throw away something
+V|reduce|v|to make something smaller or less|줄이다|to make something bigger or more
+V|reuse|v|to use something again|재사용하다|to use something only once
+V|recycle|v|to change used things, such as paper or cans, so that people can use them again|재활용하다|to put used things, such as paper or cans, in the sea
+V|save|v|to keep someone or something safe from danger|구하다|to put someone or something in danger
+V|share|v|to use, tell, or enjoy something together with other people|나누다, 공유하다|to keep something for yourself and not tell other people
+V|decide|v|to choose what you are going to do after thinking|결정하다|to forget what you are going to do
+V|fix|v|to make something broken work again|고치다|to make something that works well stop working
+V|tear|v|to pull something, such as paper or cloth, into pieces|찢다|to put pieces of something, such as paper or cloth, together
+V|carry|v|to hold something and take it to another place|나르다, 들고 가다|to leave something on the floor and go to another place
+V|learn|v|to get new knowledge or a new skill|배우다|to teach someone new knowledge or a new skill
+V|forget|v|to be unable to remember something|잊다|to be able to remember something well
+V|deliver|v|to take something to a person's house or office|배달하다|to get something from a person's house or office without asking
+V|waste|n|things that people throw away because they are not useful|쓰레기, 폐기물|things that people keep because they are very useful
+V|leftover|n|food that you did not eat and that stays after a meal|남은 음식|food that you are going to cook before a meal
+V|challenge|n|something new and difficult that you try to do|도전|something old and easy that you do every day
+V|container|n|something, such as a box or a bottle, that you can keep things in|용기, 그릇|something, such as a table or a desk, that you can put things under
+V|delivery|n|the act of taking food or things to someone's house|배달|the act of cooking food in someone's house
+V|service|n|work that a person or a company does for other people|서비스|work that a person does only for himself or herself
+V|bottle|n|a thing made of glass or plastic that holds water or juice|병|a thing made of paper that holds books or pens
+V|machine|n|something with moving parts that does work for people|기계|a person with a job who does work for other people
+V|member|n|a person who belongs to a group or a club|회원|a person who does not belong to a group or a club
+V|birthday|n|the day of the year when you were born|생일|the day of the year when you finish school
+V|plastic|n|a light and strong material used to make bottles and bags|플라스틱|a heavy and soft material that comes from sheep
+V|idea|n|a plan or a thought that comes to your mind|생각, 아이디어|a real thing that you can hold in your hand
+V|trash|n|things that you put in a garbage can|쓰레기|things that you take out of a gift box
+V|reusable|adj|able to be used again and again|재사용할 수 있는|able to be used only one time
+V|important|adj|having a lot of value or meaning|중요한|having little value or meaning
+V|forgetful|adj|often not remembering things|잘 잊어버리는|always remembering things very well
+V|heavy|adj|hard to lift because it weighs a lot|무거운|easy to lift because it weighs little
+V|busy|adj|having a lot of things to do|바쁜|having nothing to do
+V|hungry|adj|wanting to eat something|배고픈|not wanting to eat anything because you are full
+V|sick|adj|not healthy; feeling bad in your body|아픈|very healthy; feeling good in your body
+V|completely|adv|in every way; with nothing left|완전히|in only a small part; with a lot left
+V|instead|adv|in the place of another thing or person|대신에|together with another thing or person
+V|often|adv|many times|자주|almost never
+V|away|adv|to another place; not here|떨어져, 다른 데로|to this place; near here
+V|together|adv|with each other|함께|without each other; alone
+Y|produce produced produced;tear tore torn;reduce reduced reduced;learn learned learned;decide decided decided;reuse reused reused;hear heard heard;put put put;bring brought brought;forget forgot forgotten;fix fixed fixed;carry carried carried;jog jogged jogged;pick picked picked;eat ate eaten;make made made;take took taken;go went gone;buy bought bought;think thought thought;stop stopped stopped;try tried tried;save saved saved;give gave given;drink drank drunk;begin began begun;win won won
+K|유의어|fix - repair;waste - trash;right away - at once;begin - start;hard - difficult;cool - great;choose - pick;completely - totally;Earth - world
+K|반의어|heavy - light;increase - reduce;save - waste;open - close;remember - forget;hungry - full;busy - free;buy - sell;together - alone;clean - dirty
+K|형용사 - 부사|complete - completely;perfect - perfectly;easy - easily;real - really;heavy - heavily;safe - safely;usual - usually
+K|명사 - 형용사|importance - important;hunger - hungry;help - helpful;danger - dangerous;health - healthy;sun - sunny;use - useful
+K|동사 - 명사|deliver - delivery;decide - decision;invite - invitation;move - movement;collect - collection;act - action
+K|원형 - 과거형|tear - tore;hear - heard;think - thought;bring - brought;make - made;eat - ate;forget - forgot
+K|원급 - 비교급|sick - sicker;heavy - heavier;good - better;bad - worse;clean - cleaner;hot - hotter
+P|My dog ____ my bag yesterday, so I had to fix it.|tore|torn;teared;tears;tearing|yesterday → 과거. tear - tore - torn에서 과거형은 tore
+P|I ____ that plastic never goes away completely.|heard|hearing;heared;to hear;hears|I가 주어이고 과거의 일 → heard. hear - heard - heard
+P|She ____ some glass bottles to the recycling machine yesterday.|took|taken;taked;take;taking|yesterday → 과거. take - took - taken
+P|They ____ the leftovers home last night.|brought|bought up;bringed;bring;brang|last night → 과거. bring - brought - brought
+P|Somebody has ____ to turn off the water again.|forgotten|forget;forgets;forgetting;forgetted|has + p.p. → forgotten
+P|We ____ out last Saturday because it was my birthday.|ate|eaten;eat;eated;eats|last Saturday → 과거. eat out의 과거형은 ate out
+P|I have ____ to join the zero-waste challenge.|decided|decide;deciding;decides;decision|have + p.p. → decided
+P|He ____ the cans into the machine one by one an hour ago.|put|puts;putted;putting;to put|put은 원형 - 과거형 - p.p.가 모두 put이다. an hour ago이므로 과거 put
+G|The Earth is ____ sicker and sicker.|getting|geting;get;got;gets|is + v-ing → getting (t를 한 번 더)
+G|I'm ____ with my club members in the park.|jogging|joging;jog;jogs;jogged|am + v-ing → jogging (g를 한 번 더)
+G|I learned that ____ is important for zero-waste living.|reusing|reuseing;reused;reuses;reuse of|주어 자리의 동명사 → reuse는 e를 빼고 reusing
+G|I'm not very good at ____.|sewing|sew;sewed;to sew;sews|be good at + v-ing → sewing (바느질)
+S|Can you please {{fix}} my bike?|repair|ride;sell;wash;borrow|fix = repair (고치다)
+S|Every day, we produce {{lots of}} waste.|much|many;a little;few;no|lots of + 셀 수 없는 명사 = much. many는 셀 수 있는 명사와 쓴다.
+S|I'll close it {{right away}}.|at once|later;one day;again;for a while|right away = at once (당장)
+S|Plastic never goes away {{completely}}.|totally|quickly;clearly;usually;safely|completely = totally (완전히)
+S|{{Somebody}} forgot to turn off the water.|Someone|Nobody;Everybody;Anybody else;No one|somebody = someone (누군가)
+S|I {{guess}} it's all right.|think|know;hear;hope;forget|guess = think (~라고 생각하다)
+S|We {{jog}} every Saturday morning.|run slowly|walk fast;swim;stand up;ride a bike|jog = run slowly (천천히 달리다)
+S|I {{picked up}} the trash on the beach.|collected|threw;burned;saw;hid|pick up = collect (줍다, 모으다)
+S|Plastic never {{goes away}}.|disappears|changes;arrives;breaks;grows|go away = disappear (사라지다)
+S|I got some points {{in return}}.|for doing it|on the way back;by mistake;at last;at first|in return = 그 대가로
+S|Don't you think that's {{cool}}?|great|cold;strange;simple;warm|여기서 cool = great (멋진). '시원한'이라는 뜻이 아니다.
+S|I put the bottles into the machine {{one by one}}.|one at a time|all at once;once a day;two by two;for one hour|one by one = one at a time (하나씩)
+S|I'm {{really}} sorry, Dad, but I'm late for my class.|very|a little;hardly;never;almost|really = very (정말)
+S|Can you {{carry}} this box to my car?|take|open;sell;make;throw|carry = take (나르다, 가져가다)
+S|I'll ask {{somebody else}}.|another person|the same person;everyone;nobody;myself|somebody else = another person (다른 사람)
+S|Do you want to {{save}} the Earth?|protect|visit;leave;study;change|save = protect (구하다, 지키다)
+S|I heard your {{story}} about reusing bags.|tale|question;problem;lesson;reason|story = tale (이야기)
+S|She made a {{nice}} lunch for us.|good|small;quick;late;cheap|nice = good (좋은)
+S|This box is {{hard}} to open.|difficult|easy;heavy;possible;soft|hard = difficult (어려운)
+S|Do you want to {{take part in}} the challenge?|join|start;win;lose;finish|take part in = join (참가하다)
+S|We should {{use less}} water.|save|waste;drink;pour;need|use less = save (아껴 쓰다)
+S|Let's {{begin}} the zero-waste challenge today.|start|stop;miss;change;leave|begin = start (시작하다)
+S|This idea is very {{helpful}}.|useful|careful;hopeful;expensive;strange|helpful = useful (유용한)
+S|The air is getting {{dirtier}} every year.|less clean|less hot;more useful;more expensive;colder|dirtier = less clean (더 더러운)
+S|They {{made up their minds}} to reduce food waste.|decided|refused;forgot;learned;stopped|make up one's mind = decide (결심하다)
+S|People are so {{forgetful}}.|bad at remembering|good at sharing;afraid of cleaning;tired of working;full of ideas|forgetful = 잘 잊어버리는
+S|Use a container {{again and again}}.|many times|only once;at night;for a second;with care|again and again = many times (여러 번)
+S|The machine is not {{working}} now.|running|resting;walking;stopping;cooking|기계가 work = run (작동하다)
+S|The Earth is our only {{home}}.|place to live|place to work;way to travel;thing to sell;time to rest|home = place to live (사는 곳)
+S|I do yoga and listen to music {{at the same time}}.|together|one after another;every day;in turn;again|at the same time = together (동시에, 함께)
+A|We should {{reduce}} food waste.|increase|recycle;collect;share;produce again|reduce(줄이다) ↔ increase(늘리다)
+A|It's {{heavy}}. Can you help me?|light|big;empty;weak;soft|heavy(무거운) ↔ light(가벼운)
+A|Can you please {{close}} the door?|open|lock;push;paint;fix|close(닫다) ↔ open(열다)
+A|I'm sorry, but I can't. I'm {{busy}} now.|free|tired;sick;hungry;late|busy(바쁜) ↔ free(한가한)
+A|I'm so {{hungry}}, but there's no food at home.|full|thirsty;angry;sleepy;empty|hungry(배고픈) ↔ full(배부른)
+A|The Earth is getting {{sicker}}.|healthier|hotter;older;weaker;smaller|sick(아픈) ↔ healthy(건강한)
+A|She {{put on}} her gloves to pick up trash.|took off|bought;picked up;washed;looked for|put on(끼다, 입다) ↔ take off(벗다)
+A|Let's {{turn off}} the lights.|turn on|turn around;turn over;turn away;turn into|turn off(끄다) ↔ turn on(켜다)
+A|Don't {{waste}} water when you brush your teeth.|save|use;drink;spill;need|waste(낭비하다) ↔ save(아끼다)
+A|We plog {{together}} every weekend.|alone|early;outside;again;slowly|together(함께) ↔ alone(혼자)
+A|Reusing bags is {{important}}.|unimportant|impossible;difficult;expensive;necessary|important(중요한) ↔ unimportant(중요하지 않은)
+A|The beach was very {{clean}}.|dirty|crowded;wide;dry;quiet|clean(깨끗한) ↔ dirty(더러운)
+A|He was {{late}} for school.|early|slow;ready;fast;absent|late(늦은) ↔ early(이른)
+A|I {{often}} use food delivery services.|rarely|always;usually;sometimes;already|often(자주) ↔ rarely(드물게)
+A|She {{borrowed}} a bag from me.|lent|bought;kept;returned to;stole|borrow(빌리다) ↔ lend(빌려주다)
+A|This is a {{useful}} container.|useless|used;reusable;cheap;clean|useful(쓸모 있는) ↔ useless(쓸모없는)
+A|The bottle is {{empty}}.|full|broken;clean;light;closed|empty(빈) ↔ full(가득 찬)
+A|We have {{more}} trash than last year.|less|much;most;enough;many|more(더 많은) ↔ less(더 적은)
+A|He {{agreed}} with my idea.|disagreed|helped;started;listened;argued for|agree(동의하다) ↔ disagree(동의하지 않다)
+A|The weather is getting {{warmer}}.|cooler|better;hotter;worse;wetter|warm(따뜻한) ↔ cool(시원한)
+T|Every day, we ____ lots of waste.|produce|reduce;reuse;save;share|쓰레기를 '만들어 낸다' → produce
+T|The Earth is getting ____ and sicker.|sicker|sick;sickest;more sick;the sickest|비교급 and 비교급: 점점 더 ~한 → sicker and sicker
+T|Do you want to ____ the Earth? Then, join the zero-waste challenge.|save|waste;tear;forget;sew|지구를 '구하다' → save
+T|Join the zero-waste ____, and share your stories.|challenge|machine;birthday;delivery;container|제로웨이스트 '도전' → challenge
+T|My birthday was last Saturday, and my family and I ate ____.|out|away;off;on;over|eat out: 외식하다
+T|There were lots of ____ after dinner, but we brought them home.|leftovers|members;challenges;services;machines|남은 음식 → leftovers
+T|The next day, I made a nice lunch ____ of the leftovers.|out|away;up;off;instead|make A out of B: B로 A를 만들다
+T|My dog ____ my bag, so there was a big hole in it.|tore|fixed;carried;washed;shared|개가 가방을 '찢었다' → tore
+T|I wanted to buy a new bag, but I thought ____.|again|away;ago;still;also|think again: 다시 생각하다
+T|I learned that ____ is important for zero-waste living, so I used my old bag again.|reusing|producing;wasting;buying;forgetting|다시 쓰는 것 → reusing
+T|So, I decided to ____ the bag and reuse it.|fix|tear;sell;waste;lose|찢어진 가방을 '고치기로' → fix
+T|I'm not very good ____ sewing.|at|in;to;by;on|be good at: ~을 잘하다
+T|I don't think that the bag looks ____. There is a small hole in it.|perfect|broken;hungry;busy;forgetful|완벽해 보이지는 않는다 → perfect
+T|I often use food ____ services, but today I didn't. I walked to the restaurant.|delivery|discovery;danger;diary;dream|음식 '배달' 서비스 → delivery
+T|____, I walked to my favorite restaurant with a container.|Instead|Because;Almost;Also not;Usually|배달을 시키는 '대신' → Instead
+T|I walked to the restaurant with a ____ container. I can use it many times.|reusable|single-use;broken;heavy;plastic only|여러 번 쓸 수 있는 → reusable
+T|I heard that plastic never goes ____ completely.|away|by car;in;out of;up|go away: 사라지다
+T|I didn't use any ____ plastic today. I used my own cup.|single-use|reusable;recycled;useful;important|한 번 쓰고 버리는 → single-use(일회용)
+T|I took some plastic and glass ____ to a recycling machine.|bottles|battles;buttons;birthdays;butters|플라스틱'병'과 유리'병' → bottles
+T|I put the bottles into the ____ one by one.|machine|member;leftover;message;service|재활용 '기계'에 넣었다 → machine
+T|I got some points in ____.|return|turn on;again;back;away|in return: 그 대가로
+T|What can I do with those points? I can use them ____ money.|like|as if;alike;likely;of|돈'처럼' → like
+T|The air ____ is on. Please close the door.|conditioner|condition;container;service;machinery|air conditioner: 에어컨
+T|Can you please put my smoothie in a plastic cup, not in a ____?|glass|grass;class;bag;gas|유리잔 → glass
+T|Somebody forgot to ____ off the water.|turn|take;put;get;go|turn off: 잠그다, 끄다
+T|Can you please ____ this box to my car? It's heavy.|carry|tear;turn;join;forget|상자를 '옮겨' 주세요 → carry
+T|Plogging means jogging and ____ up trash at the same time.|picking|putting;getting;waking;growing|pick up: 줍다
+T|So you're a ____ of a plogging club.|member|machine;container;customer service;birthday|동아리 '회원' → member
+T|We plog together every Saturday morning ____ 10 to 12.|from|at;between;for;since|from A to B: A부터 B까지
+T|____ the way, can you please help me with this trash bag?|By|On;In;To;For|by the way: 그런데 (화제를 바꿀 때)
+B|If we ____ paper, we can save many trees.|recycle|tear;waste;burn;throw away|나무를 살리려면 종이를 '재활용' → recycle
+B|You should ____ your time on the phone. Two hours a day is too much.|reduce|produce;increase;reuse;share|너무 많으니 '줄여야' → reduce
+B|Bees ____ honey.|produce|reduce;recycle;order;fix|벌은 꿀을 '만든다' → produce
+B|My computer is broken. Can you ____ it?|fix|share;tear;save money;carry|고장 난 것을 '고치다' → fix
+B|The firefighter ____ the little girl from the fire.|saved|wasted;forgot;tore;reduced|불에서 '구했다' → saved
+B|I had two sandwiches, so I ____ them with my friend.|shared|forgot;tore;produced;learned|친구와 '나눠' 먹었다 → shared
+B|I can't choose between the two bags. It's hard to ____.|decide|deliver;reuse;reduce;learn|고르기 어렵다 → decide(결정하다)
+B|He ____ up the letter because he was angry.|tore|fixed;wrote;shared;carried on|화가 나서 편지를 '찢었다' → tore
+B|My little brother is ____ to ride a bike these days.|learning|teaching;forgetting it;fixing;recycling|자전거 타는 법을 '배우는' 중 → learning
+B|Don't ____ your homework tomorrow. The teacher will check it.|forget|remember;bring;finish;reuse|숙제를 '잊지' 마라 → forget
+B|We put the ____ in the refrigerator and ate them the next day.|leftovers|bottles;birthdays;containers of soap;members|먹고 남은 음식 → leftovers
+B|Climbing that mountain was a big ____ for me, but I did it.|challenge|service;machine;container;leftover|힘든 일 → challenge(도전)
+B|Please put the cookies in this ____ and close it.|container|machine;service;member;birthday|과자를 담는 '용기' → container
+B|The pizza ____ took one hour because of the snow.|delivery|service station;recycling;oven;challenge|피자 '배달' → delivery
+B|The washing ____ is broken, so I washed my clothes by hand.|machine|bottle;member;container;waste|세탁'기' → washing machine
+B|Would you like to become a ____ of our reading club?|member|leader's;machine;challenge;customer|동아리 '회원'이 되다 → member
+B|He drank a ____ of water after the race.|bottle|piece;loaf;slice;pair|a bottle of water: 물 한 병
+B|This box is too ____ for me. I can't lift it.|heavy|light;busy;hungry;useful|들 수 없다 → heavy(무거운)
+B|My grandfather is ____. He often loses his glasses.|forgetful|useful;helpful;careful;hopeful|안경을 자주 잃어버린다 → forgetful
+B|I didn't eat breakfast, so I'm very ____ now.|hungry|full;busy;heavy;lazy|아침을 안 먹어서 '배고프다' → hungry
+B|Mom is ____ now. She has a lot of work to do.|busy|free;full;bored;empty|할 일이 많다 → busy
+B|It is ____ to drink enough water every day for your health.|important|dangerous;impossible;forgetful;useless|건강을 위해 '중요하다' → important
+B|These shopping bags are ____. You can use them many times.|reusable|single-use;broken;forgetful;wasteful|여러 번 쓸 수 있다 → reusable
+B|I don't like coffee. Can I have tea ____?|instead|either;together;away;again|커피 '대신' → instead
+B|The snow is ____ gone. There's nothing left.|completely|partly;hardly;never;rarely|아무것도 안 남음 → completely(완전히)
+B|Let's work ____. We can finish it faster.|together|alone;away;apart;instead|'함께' 일하면 더 빠르다 → together
+B|My dog ran ____ last night. We are looking for him.|away|together;instead;back home;in|run away: 도망가다
+B|She is good at ____. She made this skirt by herself.|sewing|swimming;cooking;driving;jogging|치마를 직접 만들었다 → sewing(바느질)
+B|Please turn ____ the water when you brush your teeth.|off|out;in;over;after|turn off: 잠그다
+B|I wake up and check the weather. ____, I choose my clothes.|Then|But;Or;Because;If|날씨를 본 '다음에' → Then
+B|We ate ____ because there was no food at home.|out|in;up;off;down|eat out: 외식하다
+B|He says one thing and does another at the same ____.|time|day off;way;thing;hour|at the same time: 동시에
+B|I ____ that the new Korean restaurant is very good. My sister told me.|heard|saw;forgot;decided;wanted|누나가 말해 주었다 → heard(들었다)
+B|I helped my neighbor, and he gave me some apples in ____.|return|time;fact;front;danger|in return: 보답으로
+B|Jina picked ____ the coins from the floor.|up|on;off;out of;away|pick up: 줍다
+B|Is this for here or to ____?|go|take;eat;carry;leave|For here or to go?: 드시고 가세요, 포장이세요?
+B|There is too much food ____ in the school cafeteria. Students throw away a lot of rice.|waste|delivery;challenge;order;service|밥을 많이 버린다 → food waste(음식 쓰레기)
+B|We need clean ____ to breathe.|air|water;soil;plastic;glass|숨 쉬는 데 필요한 것 → air(공기)
+B|Can you help me ____ my homework?|with|at;for it;to;from|help + 사람 + with + 명사: ~을 도와주다
+B|I think ____ this movie is boring.|that|what;who;it;to|think + that + S + V → that
+W|Can you {{repair}} my watch?|fix;mend|repair = fix (고치다)
+W|We must {{use less}} plastic. We must ____ plastic use.|reduce;cut;decrease;limit|use less = reduce (줄이다)
+W|Let's {{use}} these bags {{again}}. Let's ____ them.|reuse;recycle|use again = reuse (재사용하다)
+W|I'm not {{free}} now. I'm ____.|busy;occupied|not free = busy (바쁜)
+W|I {{made up my mind}} to join the club. I ____ to join the club.|decided;chose;decide|make up one's mind = decide (결정하다)
+W|I will do it {{at once}}. I will do it right ____.|away;now|at once = right away (당장)
+W|My sister {{pulled the paper into pieces}}. She ____ the paper.|tore;ripped;tear|종이를 조각내다 = tear. 과거형 tore
+W|This bag is {{not light}}.|heavy|not light = heavy (무거운)
+W|I {{didn't remember}} his birthday. I ____ his birthday.|forgot;forget;missed|not remember = forget (잊다). 과거형 forgot
+W|Factories {{make}} cars. They ____ cars.|produce;build;manufacture|make = produce (생산하다)
+W|I {{want to eat something}}. I'm ____.|hungry;starving|먹고 싶다 = hungry (배고픈)
+W|She often {{doesn't remember things}}. She is ____.|forgetful|잘 기억하지 못하는 = forgetful
+W|{{Someone}} is at the door.|somebody|someone = somebody (누군가)
+W|The snow {{disappeared}}. It went ____.|away|disappear = go away (사라지다)
+W|The work is {{totally}} finished.|completely;fully;entirely;perfectly;wholly|totally = completely (완전히)
+W|He {{collected}} trash on the beach. He picked ____ trash.|up|collect = pick up (줍다)
+W|Mina {{belongs to}} the music club. She is a ____ of the club.|member|belong to = be a member of (회원이다)
+W|There is a lot of {{garbage}} on the street.|trash;waste;rubbish;litter|garbage = trash (쓰레기)
+W|We must {{protect}} the Earth.|save;keep;guard|protect = save (지키다, 구하다)
+W|We {{had dinner at a restaurant}} last night. We ate ____.|out;outside|식당에서 먹다 = eat out (외식하다)
+W|This question is {{difficult}}.|hard;tough;tricky|difficult = hard (어려운)
+W|The {{day when you were born}} is a special day. Happy ____!|birthday|태어난 날 = birthday (생일)
+W|This box can {{keep food in it}}. It is a food ____.|container;box|담는 것 = container (용기)
+W|Tom and I {{both used}} one umbrella. We ____ an umbrella.|shared;share|함께 쓰다 = share. 과거이므로 shared
+W|My grandmother is {{not healthy}} these days.|sick;ill;weak;unhealthy|not healthy = sick (아픈)
+W|Health {{means a lot}} to everyone. Health is ____.|important;valuable;necessary|의미가 크다 = important (중요한)
+W|Don't go {{by yourself}}. Let's go ____.|together|by yourself(혼자)가 아니라 함께 = together
+W|They {{bring food to your house}}. They have a ____ service.|delivery|집으로 가져다주는 것 = delivery (배달)
+W|I {{often}} jog in the park. I jog there many ____.|times|often = many times (여러 번, 자주)
+W|Please {{put}} the light {{out}}. Please turn ____ the light.|off;out|put out the light = turn off the light (불을 끄다)
+W|Can you {{take}} this chair to the kitchen for me?|carry;move;bring|take = carry (나르다)
+W|I don't want juice. I want water {{in place of juice}}. I want water ____.|instead|in place of = instead (대신에)
+W|He {{got new knowledge}} about the sea. He ____ about the sea.|learned;learnt;studied;learn|지식을 얻다 = learn (배우다). 과거형 learned
+W|I have a {{good thought}} for the party. I have a good ____.|idea;plan|thought = idea (생각)
+W|You can use this cup {{again and again}}. It is a ____ cup.|reusable|여러 번 쓸 수 있는 = reusable
+W|The class will {{begin}} soon.|start|begin = start (시작하다)
+W|I'll {{take part in}} the challenge.|join;enter|take part in = join (참가하다)
+W|Your new shoes are {{cool}}!|great;awesome;nice;amazing;fantastic;wonderful;good;excellent|cool = great (멋진)
+W|Don't {{use too much}} water. Don't ____ water.|waste|너무 많이 쓰다 = waste (낭비하다)
+W|Running up the hill was {{hard but exciting to try}}. It was a big ____.|challenge;adventure|어렵지만 해 볼 만한 일 = challenge (도전)
+W|We {{jogged}} in the park. We ____ slowly in the park.|ran;run|jog = run slowly. 과거이므로 ran
+W|I put the books in the box {{one at a time}}. I put them in one by ____.|one|one at a time = one by one (하나씩)
+W|The room is {{not clean}}.|dirty;messy;unclean|not clean = dirty (더러운)
+W|{{My guess is}} that he is late. I ____ that he is late.|think;believe;suppose|my guess is = I think (~라고 생각하다)
+W|I'm {{very}} sorry.|really;so;terribly;truly;extremely|very = really (정말)
+W|She can {{make clothes with a needle}}. She can ____.|sew|바늘로 옷을 만들다 = sew (바느질하다)
+W|He came {{after the right time}}. He was ____.|late|after the right time = late (늦은)
+W|The {{food that was not eaten}} is in the refrigerator. We will eat the ____ tomorrow.|leftovers;leftover;rest|먹고 남은 음식 = leftovers
+W|He {{gave me the pen for a short time}}. He ____ me the pen.|lent;lend;loaned|잠깐 쓰게 해 주다 = lend (빌려주다). 과거형 lent
+W|There is {{nothing}} in this bottle. It is ____.|empty|nothing in it = empty (빈)

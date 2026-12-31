@@ -1,0 +1,237 @@
+#title Lesson 4|Are You Money Smart?
+#not influence affect
+#not spread
+#not product
+#not strategy
+#not information clue
+V|influence|v|to change how someone thinks or acts|영향을 주다|to leave how someone thinks or acts just the same
+V|spread|v|to move quickly to more people or places|퍼지다|to stay in one place without moving to other people
+V|remember|v|to keep something in your mind|기억하다|to lose something from your mind
+V|rely|v|to trust or need someone or something (~ on)|의지하다|to doubt and not need someone or something (~ on)
+V|miss|v|to be too late for something or not get a chance|놓치다|to be in time for something and get a chance
+V|sell|v|to give something to someone for money|팔다|to get something from someone by paying money
+V|become|v|to begin to be something|~이 되다|to stop being something
+V|wear|v|to have clothes, shoes, or glasses on your body|입고 있다|to take clothes, shoes, or glasses off your body
+V|show|v|to let someone see something|보여 주다|to stop someone from seeing something
+V|learn|v|to get new knowledge or a new skill|배우다|to give new knowledge or a new skill to others
+V|try|v|to eat, use, or do something to see if you like it|시도하다, 먹어 보다|to throw something away before you eat or use it
+V|end|v|to finish or stop|끝나다|to start or go on
+V|budget|n|the amount of money that you can spend|예산|the amount of time that you can sleep
+V|product|n|something that is made to be sold|제품, 상품|something in nature that cannot be sold
+V|strategy|n|a careful plan for reaching a goal|전략|a sudden mistake that you make without a plan
+V|decision|n|a choice that you make after thinking|결정|a dream that you have while sleeping
+V|souvenir|n|something you buy to remember a trip|기념품|something you throw away before a trip
+V|discount|n|an amount of money taken off the usual price|할인|an amount of money added to the usual price
+V|price|n|the money you have to pay for something|가격|the time you need to make something
+V|salesperson|n|someone whose job is to sell things in a store|판매원|someone who comes to a store to buy things
+V|shopper|n|a person who is buying things in a store|쇼핑객|a person who is making things in a factory
+V|virus|n|a very small thing that makes people or computers sick|바이러스|a very small thing that makes people or computers healthy
+V|information|n|facts about someone or something|정보|untrue stories about someone or something
+V|effect|n|a change that is caused by something|영향, 효과|a reason why something happens
+V|example|n|something that shows what you mean or what others are like|예, 예시|something that hides what you mean from others
+V|marketing|n|ways to make people want to buy something|마케팅|ways to make people stop buying something
+V|style|n|a way of dressing or doing something that someone likes|스타일, 취향|a way of dressing or doing something that nobody has
+V|anchor|n|a heavy thing that keeps a ship in one place|닻|a light thing that makes a ship move faster
+V|sale|n|a time when a store sells things at lower prices|할인 판매|a time when a store sells things at higher prices
+V|traditional|adj|done or used in a country for a very long time|전통적인|made or used in a country for the first time today
+V|popular|adj|liked by a lot of people|인기 있는|disliked by a lot of people
+V|expensive|adj|costing a lot of money|비싼|costing only a little money
+V|unique|adj|very special and not like anything else|독특한|very common and like everything else
+V|similar|adj|almost the same|비슷한|completely different
+V|limited|adj|not allowed to go over a certain amount or time|제한된|allowed to go on without any end
+V|smart|adj|able to think and learn quickly|똑똑한|not able to think or learn quickly
+V|quickly|adv|at a fast speed|빠르게|at a slow speed
+V|widely|adv|in many places or by many people|널리|in only one place or by one person
+V|naturally|adv|in a way that you would expect|자연스럽게, 당연히|in a way that you would never expect
+V|usually|adv|on most days or in most cases|보통, 대개|on only one day or in no case
+Y|buy bought bought;sell sold sold;spread spread spread;become became become;wear wore worn;show showed shown;feel felt felt;fall fell fallen;miss missed missed;influence influenced influenced;give gave given;see saw seen;hold held held;think thought thought;learn learned learned;rely relied relied;stop stopped stopped;drop dropped dropped;pay paid paid;choose chose chosen;spend spent spent;cost cost cost;try tried tried;get got gotten;find found found
+K|유의어|smart - clever;influence - affect;quickly - fast;similar - alike;unique - special;rely on - depend on;end - finish;decision - choice;buy - purchase
+K|반의어|expensive - cheap;popular - unpopular;similar - different;quickly - slowly;remember - forget;buy - sell;limited - unlimited;traditional - modern
+K|형용사 - 부사|quick - quickly;wide - widely;natural - naturally;usual - usually;real - really;clear - clearly;soft - softly
+K|명사 - 형용사|tradition - traditional;hunger - hungry;anger - angry;color - colorful;thirst - thirsty;fame - famous
+K|동사 - 명사|decide - decision;inform - information;choose - choice;sell - sale;produce - product;invent - invention
+K|동사 - 사람|shop - shopper;sell - seller;buy - buyer;make - maker;work - worker;own - owner
+K|원형 - 과거형|buy - bought;wear - wore;spread - spread;sell - sold;pay - paid;fall - fell
+K|원급 - 비교급|smart - smarter;hot - hotter;pretty - prettier;cheap - cheaper;high - higher;good - better
+P|I ____ a dress at a higher price yesterday.|bought|buyed;buy;buying;brought|yesterday → 과거. buy - bought - bought. brought는 bring의 과거형
+P|The news ____ quickly on the Internet last night.|spread|spreaded;spred;spreading;spreads|last night → 과거. spread - spread - spread
+P|The salesperson ____ me a 50-dollar lipstick first, so I got angry.|showed|shown;showing;show;shew|과거 → show - showed - shown
+P|Lots of people ____ that hat last summer.|wore|worn;weared;wear;wearing|last summer → 과거. wear - wore - worn
+P|The dress has ____ very popular.|become|became;becomed;becoming;becomes|has + p.p. → become - became - become
+P|I have already ____ all my money.|spent|spend;spended;spending;spends|have + p.p. → spend - spent - spent
+P|I ____ I could buy it for 30 dollars, but I was wrong.|thought|thinked;think;thinking;taught|과거 → think - thought - thought. taught는 teach의 과거형
+P|This hat was ____ to me by my dad.|given|gave;gived;give;giving|수동태 be + p.p. → give - gave - given
+G|You are ____ the sneakers just because of the sale.|buying|buing;buy;bought;buys|are + v-ing → buying
+G|Lots of people are ____ that dress now.|wearing|wearring;wear;wore;worn|are + v-ing → wearing
+G|____ about them will make you a smarter shopper.|Learning|Learnning;Learned;Learns;Learn|주어 자리의 동명사 → Learning
+G|Thank you for ____ me the way.|showing|shown;show;showwing;showed|for(전치사) + v-ing → showing
+S|You are a {{smart}} shopper.|clever|busy;rich;young;kind|smart = clever (똑똑한)
+S|Marketing {{influences}} your decisions.|affects|hides;likes;hates;copies|influence = affect (영향을 주다)
+S|Don't {{rely on}} the first price.|depend on|put on;turn on;try on;get on|rely on = depend on (의존하다)
+S|{{Hold on}}, Somi!|Wait|Run;Smile;Listen;Go on|Hold on! = Wait! (잠깐!)
+S|I'll {{take}} it. Here's the money.|buy|sell;borrow;leave;return|물건을 살 때 take = buy
+S|This hat is {{unique}}.|special|cheap;common;heavy;old|unique = special (독특한)
+S|You'll {{soon}} see a similar sale.|before long|long ago;at first;never;already|soon = before long (곧)
+S|That's the {{hottest}} dress now.|most popular|warmest;most expensive;thickest;longest|여기서 hot = popular (인기 있는)
+S|People {{fall for}} this strategy.|are fooled by|are afraid of;are proud of;are tired of;are good at|fall for = 속아 넘어가다
+S|I {{have to}} get that dress.|must|can;may;could;will not|have to = must (~해야 한다)
+S|It'll be 25,000 won {{each}}.|for one|for two;for all;in total;for free|each = 하나당
+S|I'm {{looking for}} a gift.|trying to find|taking care of;looking at;waiting for;asking about|look for = try to find (찾다)
+S|This color is {{similar to}} that one.|almost the same as|quite different from;better than;darker than;as old as|similar to = almost the same as (~와 비슷한)
+S|{{Oh, that will do.}} I'll take it.|That is good enough.|That is too much.;That is not true.;That will be late.;That is hard work.|That will do. = 그거면 되겠어요.
+S|The news spread {{quickly}}.|fast|late;slowly;quietly;badly|quickly = fast (빠르게)
+S|I saw it {{again and again}}.|many times|only once;just now;last time;for a second|again and again = many times (몇 번이고)
+S|We can {{give you a discount}}.|make the price lower|make the price higher;give you a gift;show you a new one;count the money|give a discount = 할인해 주다
+S|{{How about}} this key ring?|What about|Where is;How much is;Who made;How big is|How about ~? = What about ~? (~은 어때요?)
+S|It isn't {{just}} you.|only|really;never;about;like|just = only (단지)
+S|There are {{various}} strategies.|many different|only a few;the same;very old;no|various = many different (다양한)
+S|The sale {{ends}} in two hours.|finishes|starts;opens;moves;continues|end = finish (끝나다)
+S|{{Usually}}, the first price becomes an anchor.|In most cases|In no case;For the last time;By chance;At last|usually = in most cases (대개)
+S|It's {{a little}} expensive.|a bit|not;a lot;never;too much|a little = a bit (조금)
+S|She made a {{decision}} to buy it.|choice|mistake;product;promise;price|decision = choice (결정, 선택)
+S|This is {{right for}} you.|good for|next to;sold to;far from;made by|right for = good for (~에게 맞는)
+S|The {{price}} of this lipstick is too high.|cost|color;size;name;taste|price = cost (가격)
+S|{{Lots of}} people like it.|Many|Few;Some;No;Most|lots of = many (많은)
+S|This T-shirt {{is on sale}}.|is being sold at a lower price|is not for sale;is being sold at a higher price;is given for free;is already sold out|on sale = 할인 중인
+S|The store {{gave}} me a cap.|let me have|let me see;let me sell;asked me for;took from|give = 주다
+S|They {{picked}} the blue one.|chose|made;lost;sold;broke|pick = choose (고르다)
+A|This bag is {{expensive}}.|cheap|heavy;pretty;popular;large|expensive(비싼) ↔ cheap(싼)
+A|This singer is very {{popular}}.|unpopular|unhappy;famous;unkind;old|popular(인기 있는) ↔ unpopular(인기 없는)
+A|The two hats are {{similar}}.|different|new;pretty;alike;expensive|similar(비슷한) ↔ different(다른)
+A|Viruses spread {{quickly}}.|slowly|easily;widely;fast;quietly|quickly(빠르게) ↔ slowly(느리게)
+A|I'll {{buy}} the sneakers.|sell|wear;wash;try;order|buy(사다) ↔ sell(팔다)
+A|{{Remember}} the price.|Forget|Pay;Tell;Check;Lower|remember(기억하다) ↔ forget(잊다)
+A|The price is {{high}}.|low|short;right;good;tall|high(높은) ↔ low(낮은)
+A|I {{caught}} the last bus.|missed|took;saw;drove;waited for|catch(잡다) ↔ miss(놓치다)
+A|It is a {{traditional}} house.|modern|large;wooden;famous;quiet|traditional(전통적인) ↔ modern(현대적인)
+A|The {{salesperson}} was kind.|customer|neighbor;owner;maker;manager|salesperson(판매원) ↔ customer(손님)
+A|She is my {{younger}} sister.|older|taller;kinder;smarter;only|younger(나이가 더 어린) ↔ older(나이가 더 많은)
+A|This cookie is {{sweet}}.|bitter|delicious;soft;fresh;hot|sweet(단) ↔ bitter(쓴)
+A|{{Put on}} the hat, please.|Take off|Turn on;Try on;Pick up;Hold on|put on(쓰다) ↔ take off(벗다)
+A|I have {{enough}} money.|too little|a lot of;too much;some;paper|enough(충분한) ↔ too little(너무 적은)
+A|This is a {{common}} name.|rare|long;pretty;simple;usual|common(흔한) ↔ rare(드문)
+A|I {{like}} blue.|dislike|wear;choose;love;paint|like(좋아하다) ↔ dislike(싫어하다)
+A|He {{saves}} money.|wastes|needs;makes;wants;counts|save(아끼다) ↔ waste(낭비하다)
+A|The gift shop is {{open}}.|closed|full;busy;large;empty|open(열린) ↔ closed(닫힌)
+A|Your answer is {{right}}.|wrong|short;clear;good;late|right(맞는) ↔ wrong(틀린)
+A|It is a {{wide}} street.|narrow|long;busy;clean;short|wide(넓은) ↔ narrow(좁은)
+T|There are various marketing ____ which influence your decisions.|strategies|souvenirs;viruses;anchors;budgets|마케팅 '전략' → marketing strategies
+T|There are marketing strategies which influence your ____.|decisions|souvenirs;discounts;hairpins;sales|영향을 받는 것은 너의 '결정' → decisions
+T|There are strategies which ____ your decisions.|influence|sell;wear;rely;miss|결정에 '영향을 주다' → influence
+T|Learning about them will make you a ____ shopper.|smarter|smart than;most smart;smartly;smartest of|a + 비교급 + 명사 → a smarter shopper
+T|If I don't buy the sneakers now, I will have to buy them at a higher ____.|price|prize;budget;effect;anchor|더 높은 '가격' → price. prize는 '상'
+T|You're buying the sneakers just because you don't want to ____ the sale.|miss|spread;rely;influence;remember|할인을 '놓치고' 싶지 않다 → miss
+T|You're ____ for a hunger marketing strategy.|falling|looking after;calling;feeling;filling|fall for: ~에 속아 넘어가다
+T|If people can buy a product only for a ____ time, they often feel "hungry" for it.|limited|traditional;similar;unique;popular|'제한된' 시간 동안만 → limited
+T|People often feel "____" for it and want to buy it.|hungry|hunger;expensive;hungrily;sick|feel + 형용사 → hungry (너무 갖고 싶어 하는)
+T|Don't worry, Junho. You'll soon see a ____ sale again.|similar|limited to;simple;expensive;unique|비슷한 할인이 또 온다 → similar
+T|That's the hottest dress on social ____ now.|media|virus;budget;anchor;price|social media: 소셜 미디어
+T|You only want the dress because you saw it again and ____.|again|over;more;later;ever|again and again: 몇 번이고
+T|There are a lot of people ____ fall for a viral marketing strategy.|who|which;whose;what;where|선행사가 사람(people)인 주격 관계대명사 → who
+T|Information about a product can ____ quickly and widely on the Internet.|spread|rely;wear;miss;sell|정보가 '퍼지다' → spread
+T|Information can spread quickly and ____ on the Internet.|widely|wide;width;widen;narrow|동사 spread를 꾸미는 부사 → widely(널리)
+T|Information about a product can spread just like a "____."|virus|budget;anchor;souvenir;discount|빠르게 퍼지는 것 → virus
+T|If a product becomes hot on social media, people ____ want to have it.|naturally|natural;nature;hardly;never|동사 want를 꾸미는 부사 → naturally(자연스럽게)
+T|Just remember that a ____ product isn't always right for you.|popular|population;limited to;popularly;popularity|'인기 있는' 제품 → popular
+T|Your ____ is 30 dollars, but you are buying a 40-dollar lipstick.|budget|virus;souvenir;anchor;effect|쓸 수 있는 돈 → budget(예산)
+T|The ____ showed you a 50-dollar lipstick first.|salesperson|shopper's bag;virus;souvenir;inventor|립스틱을 보여 준 '판매원' → salesperson
+T|This is an ____ of the anchoring effect.|example|anchor;exam;effect;error|닻 내림 효과의 '예' → example
+T|Usually, the first ____ of information becomes an "anchor."|piece|cup;pair;slice;bottle|information은 셀 수 없어서 a piece of로 센다.
+T|The first piece of information becomes an "____" and influences the shopper's decision.|anchor|virus;souvenir;discount;sale|첫 정보가 기준이 되는 것 → anchor(닻)
+T|Don't just ____ on the first piece of information.|rely|spread;influence;miss;remember|rely on: ~에 의존하다
+T|I'm looking for a ____ for my friend. How about this key ring?|souvenir|budget;virus;strategy;decision|여행지에서 친구에게 줄 '기념품' → souvenir
+T|This is a gat, a ____ Korean hat for men.|traditional|limited;foreign;modern;tradition|갓은 '전통' 모자 → traditional
+T|Oh, it's ____. I've never seen such a hat. I love it.|unique|common;boring;terrible;usual|이런 모자는 처음 본다 → unique(독특한)
+T|We can give you a ____ if you buy two. It'll be 25,000 won each.|discount|budget;decision;virus;strategy|두 개 사면 '할인' → discount
+T|We're having a ____, so this box is 8,000 won.|sale|sail;virus;budget;sell|할인 판매 중 → sale. sail은 '돛, 항해하다'
+T|I don't really like blue. Can you show me something ____?|else|other;another;more one;different one|something else: 다른 것
+B|The TV show had a bad ____ on children.|effect|budget;souvenir;affect;price|나쁜 '영향' → effect(명사). affect는 동사
+B|My ____ for the party is 50,000 won. I can't spend more.|budget|virus;anchor;strategy;souvenir|더 쓸 수 없는 돈 → budget(예산)
+B|I bought this small tower in Paris as a ____.|souvenir|virus;decision;budget;strategy|파리에서 산 작은 탑 → souvenir(기념품)
+B|Students can get a 20% ____ on tickets.|discount|budget;anchor;effect;decision|20% '할인' → discount
+B|You must make a ____ now. Will you go or stay?|decision|virus;product;souvenir;discount|갈지 말지 '결정' → decision
+B|The company will sell a new ____ next month.|product|virus;effect;anchor;decision|회사가 파는 새 '제품' → product
+B|Our team needs a good ____ to win the game.|strategy|souvenir;price;virus;discount|이기기 위한 '전략' → strategy
+B|My computer is very slow. I think it has a ____.|virus|budget;price;souvenir;decision|컴퓨터가 느려진 까닭 → virus
+B|You can find more ____ on our website.|information|informations;inform;decide;souvenir of|information은 셀 수 없어서 -s를 붙이지 않는다.
+B|The ship dropped its ____ near the island.|anchor|budget;virus;discount;price|배가 내린 '닻' → anchor
+B|What is the ____ of this bag? – It's 30 dollars.|price|prize;budget;effect;sale|30달러 → price(가격)
+B|The fire ____ quickly because of the strong wind.|spread|relied;missed;wore;sold|불이 바람 때문에 '번졌다' → spread
+B|I got up late, so I ____ the school bus and walked to school.|missed|caught;relied;spread;sold|늦게 일어나 버스를 '놓쳤다' → missed
+B|Do you ____ my birthday? – Of course. It's May 3.|remember|spread;forget;rely;influence|생일을 '기억하니?' → remember
+B|She ____ glasses only when she reads.|wears|spreads;sells;relies;misses|안경을 '쓰다' → wear
+B|He is honest. You can ____ on him.|rely|spread;miss;influence;sell|정직하니 '믿어도' 된다 → rely on
+B|Good friends can ____ you in a good way.|influence|miss out;sell;rely;wear|좋은 '영향을 주다' → influence
+B|My dad ____ his old car for 5,000 dollars.|sold|spread;wore;relied;missed|5,000달러에 '팔았다' → sold
+B|Water ____ ice at 0℃.|becomes|spreads;misses;relies;wears|물이 얼음이 '되다' → becomes
+B|Hanbok is ____ Korean clothing.|traditional|limited;modern;foreign;similar|한복은 '전통' 의상 → traditional
+B|The restaurant is so ____ that we had to wait for an hour.|popular|unpopular;cheap for;empty;limited|한 시간 기다릴 만큼 '인기 있는' → popular
+B|A diamond ring is too ____ for me. I don't have that much money.|expensive|cheap;similar;popular;traditional|돈이 부족하다 → expensive(비싼)
+B|My bag is ____ to yours. Only the color is different.|similar|different;same;limited;expensive|색만 다르다 → similar to(~와 비슷한). same은 the same as로 쓴다.
+B|Seats are ____, so please come early.|limited|similar;traditional;unlimited;unique|일찍 와야 한다 → limited(한정된)
+B|Every person has a ____ fingerprint. No two are the same.|unique|similar;common;limited;popular|같은 지문은 없다 → unique(유일한)
+B|She is a ____ student. She understands everything quickly.|smart|limited;slow;similar;lazy|빨리 이해한다 → smart(똑똑한)
+B|The ambulance arrived ____. It took only three minutes.|quickly|slowly;late;rarely;widely|3분 만에 '빠르게' → quickly
+B|English is ____ used around the world.|widely|narrowly;hardly;wide;never|전 세계에서 '널리' 쓰인다 → widely
+B|I ____ get up at seven, but today I got up at nine.|usually|never;finally;suddenly;already|평소에는 7시 → usually(보통)
+B|He practiced every day, so ____, he became a good player.|naturally|surprisingly;hardly;badly;sadly|매일 연습했으니 '당연히' → naturally
+B|A good ____ makes a list before going to the store.|shopper|seller;virus;anchor;product|가게 가기 전에 목록을 쓴다 → shopper(쇼핑하는 사람)
+B|If it ____ tomorrow, we will stay home.|rains|will rain;rained;raining;rain|조건 if절은 미래의 일도 현재 시제로 쓴다.
+B|I bought a new pair ____ sneakers.|of|for;in;with;to|a pair of: 한 켤레의
+B|This coat looks nice. Can I try it ____?|on|off;up;in for;out of|try on: 입어 보다
+B|I'll buy two caps. How ____ are they?|much|many;long;often;far|가격을 물을 때 → How much
+B|This cake looks good. I'll ____ two of them, please.|take|spread;miss;rely;wear|물건을 살 때 I'll take ~.
+B|The store will close ____ ten minutes. Hurry up!|in|ago;since;at;on|in + 시간: ~ 뒤에
+B|I know a boy ____ can speak five languages.|who|which;whom;whose;what|선행사가 사람인 주격 관계대명사 → who
+B|This is a machine ____ makes ice.|which|who;whose;what;where|선행사가 사물인 주격 관계대명사 → which
+B|I like this shirt, but do you have ____ one in blue?|another|other;else;others;the others|another one: 다른 하나 (단수)
+W|He is a {{clever}} boy.|smart;bright;intelligent;wise|clever = smart (똑똑한)
+W|Friends {{affect}} your decisions.|influence;change|affect = influence (영향을 주다)
+W|You can {{depend on}} me. You can ____ on me.|rely;count|depend on = rely on (의지하다)
+W|{{Wait}}, Somi! ____ on, Somi!|hold;hang|wait = hold on (잠깐 기다리다)
+W|This hat is {{very special and not like others}}. It's ____.|unique;special|특별하고 다른 것과 같지 않은 = unique (독특한)
+W|The bag {{costs a lot of money}}. It is ____.|expensive;costly|돈이 많이 드는 = expensive (비싼)
+W|This singer is {{liked by many people}}. She is ____.|popular;famous;loved|많은 사람이 좋아하는 = popular (인기 있는)
+W|These shoes are {{almost the same}}. They are ____.|similar;alike|거의 같은 = similar (비슷한)
+W|He runs {{fast}}.|quickly;rapidly|fast = quickly (빠르게)
+W|You must {{choose now}}. You must make a ____ now.|decision;choice|고르다 = make a decision (결정하다)
+W|I bought it {{to remember my trip}}. It's a ____.|souvenir;gift|여행을 기억하려고 사는 것 = souvenir (기념품)
+W|They {{made the price lower}} for me. They gave me a ____.|discount|값을 깎아 줌 = discount (할인)
+W|{{The money I can spend}} is 30 dollars. My ____ is 30 dollars.|budget|쓸 수 있는 돈 = budget (예산)
+W|{{How much is it?}} What is the ____?|price;cost|얼마예요? = What is the price? (가격)
+W|I was {{too late for}} the bus. I ____ the bus.|missed|버스를 놓치다 = miss. 과거이므로 missed
+W|{{Don't forget}} my name. ____ my name.|remember|잊지 마라 = remember (기억해라)
+W|The meeting will {{finish}} at five.|end;close|finish = end (끝나다)
+W|I {{must}} leave now. I ____ to leave now.|have;need|must = have to (~해야 한다)
+W|I'm {{trying to find}} my key. I'm looking ____ my key.|for|try to find = look for (찾다)
+W|I called him {{many times}}. I called him ____ and again.|again|many times = again and again (몇 번이고)
+W|{{Many}} people wear it. ____ of people wear it.|lots;plenty|many = lots of (많은)
+W|{{What about}} this fan? ____ about this fan?|how|What about ~? = How about ~? (~은 어때요?)
+W|There are {{many different}} colors. There are ____ colors.|various;diverse;several|many different = various (다양한)
+W|He {{gave me the car for money}}. He ____ me the car.|sold|돈을 받고 주다 = sell (팔다). 과거형 sold
+W|I {{let him see}} my picture. I ____ him my picture.|showed|보게 해 주다 = show (보여 주다). 과거이므로 showed
+W|I {{had a red coat on}}. I ____ a red coat.|wore|옷을 걸치고 있다 = wear. 과거형 wore
+W|{{In most cases}}, he is right. He is ____ right.|usually;mostly;generally;normally|in most cases = usually (대개)
+W|The story {{moved to more and more people}}. The story ____ quickly.|spread;traveled|점점 퍼지다 = spread. 과거형도 spread
+W|The {{person who sells things in the store}} was kind. The ____ was kind.|salesperson;seller;clerk|파는 사람 = salesperson (판매원)
+W|I'll be back {{before long}}. I'll be back ____.|soon;shortly|before long = soon (곧)
+W|This bag is {{not expensive}}. It's ____.|cheap;inexpensive|비싸지 않은 = cheap (싼)
+W|You can get it {{only for a short time}}. It is sold for a ____ time.|limited;short|정해진 기간만 = for a limited time (한정된)
+W|He {{began to be}} a doctor. He ____ a doctor.|became|~이 되다 = become. 과거형 became
+W|{{We have used this hat for hundreds of years}}. It is a ____ hat.|traditional|아주 오래 써 온 = traditional (전통적인)
+W|I {{picked}} the red one.|chose;selected;took|pick = choose (고르다). 과거형 chose
+W|Our {{careful plan}} worked. Our ____ worked.|strategy|신중한 계획 = strategy (전략)
+W|I need {{some facts}} about this city. I need some ____ about this city.|information;data|사실, 자료 = information (정보)
+W|The music {{changed how I feel}}. It had an ____ on me.|effect;influence;impact|~에게 영향을 주다 = have an effect on
+W|{{I got}} good grades. I ____ good grades.|received;earned;had|get = receive (받다). 과거이므로 received
+W|I don't like this cap. Show me {{a different one}}. Show me something ____.|else;different|다른 것 = something else
+W|She is a singer {{that everyone knows}}. She is a ____ singer.|famous;popular;well-known|모두가 아는 = famous (유명한)
+W|He {{can't see things well without glasses}}. He ____ glasses.|needs;wears|안경이 필요하다 = need / 안경을 쓰다 = wear
+W|This soup {{has a great taste}}. It is ____.|delicious;tasty;good;yummy|맛이 아주 좋은 = delicious
+W|I {{got it for ten dollars}}. I ____ it for ten dollars.|bought|돈을 내고 사다 = buy. 과거형 bought
+W|{{The things that they make and sell}} are good. Their ____ are good.|products;goods|만들어 파는 것 = products (제품)
+W|English is spoken {{in many places}}. It is ____ spoken.|widely|여러 곳에서 = widely (널리)
+W|Everything is {{cheaper today}}. The store is having a ____.|sale|싸게 파는 행사 = sale (할인 판매)
+W|Dolphins are smart. {{Let me give you one case}}. Here is an ____.|example|한 가지 경우 = example (예)
+W|The two bags {{are not the same}}. They are ____.|different|not the same = different (다른)
+W|It's {{a bit}} expensive. It's a ____ expensive.|little|a bit = a little (조금)

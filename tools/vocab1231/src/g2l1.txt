@@ -1,0 +1,237 @@
+#title Lesson 1|The Future Is in Our Hands
+#not worried nervous
+#not experience chance
+#not return join
+#not goal project
+V|introduce|v|to tell people about someone or something for the first time|소개하다|to hide someone or something from people for the first time
+V|join|v|to become a member of a group|가입하다|to stop being a member of a group
+V|search|v|to look carefully for something|찾다, 검색하다|to put something carefully in a secret place
+V|survive|v|to stay alive in a difficult or dangerous situation|살아남다|to die in a difficult or dangerous situation
+V|return|v|to go or send something back to a place|돌아가다, 돌려보내다|to go or send something away and never let it back
+V|hold|v|to have an event, such as a party or a meeting|(행사를) 열다|to miss an event, such as a party or a meeting
+V|prepare|v|to get ready for something|준비하다|to do something without getting ready
+V|plant|v|to put seeds or small trees in the ground to grow|심다|to pull flowers or small trees out of the ground
+V|wave|v|to move your hand from side to side to say hello or goodbye|손을 흔들다|to keep your hand still when you say hello or goodbye
+V|cry|v|to have water coming from your eyes because you are sad or happy|울다|to have a smile on your face because you are sad or happy
+V|finish|v|to come to the end of doing something|끝내다|to come to the beginning of doing something
+V|chance|n|a time when you can do something that you want to do|기회|a time when you can never do something that you want to do
+V|issue|n|an important subject that people talk about or worry about|(사회) 문제|a funny story that nobody talks about or worries about
+V|activity|n|something that people do for fun or for a purpose|활동|the time when people do nothing and rest
+V|goal|n|something that you want to do or get by working hard|목표|something that you got a long time ago without working
+V|culture|n|the way of life, food, art, and ideas of a group of people|문화|the number of people who live in a country
+V|history|n|all the things that happened in the past|역사|all the things that will happen in the future
+V|contest|n|an event where people try to win something|대회|an event where people buy and sell something
+V|prize|n|something that you get when you win a game or a contest|상|something that you pay when you enter a game or a contest
+V|flight|n|a trip by airplane|비행|a trip by ship
+V|errand|n|a short trip to do a small job for someone|심부름|a long trip to have fun with someone
+V|ceremony|n|a formal event for a special day|의식, 식|a normal meal on an ordinary day
+V|experience|n|something that happens to you and that you learn from|경험|something that never happens to you but you read about
+V|member|n|one of the people in a group|회원|one of the things in a box
+V|danger|n|a situation in which someone may be hurt or killed|위험|a situation in which no one can be hurt or killed
+V|waste|n|things that are thrown away after they are used|쓰레기|things that are kept to be used later
+V|wild|n|a place in nature where animals live freely|야생|a place in the city where animals live with people
+V|teenager|n|a person between thirteen and nineteen years old|십 대|a person between twenty and twenty-nine years old
+V|project|n|a piece of work that is planned and done over a period of time|프로젝트, 과제|a piece of work that is done in a minute without any plan
+V|nervous|adj|worried and a little afraid about something that will happen|긴장한|calm and not at all afraid about something that will happen
+V|endangered|adj|in danger because there are only a few of them left in the world|멸종 위기에 처한|safe because there are a lot of them in the world
+V|various|adj|of many different kinds|다양한|of only one kind
+V|emotional|adj|having strong feelings|감정이 북받친|having no feelings at all
+V|social|adj|about people and how they live together|사회의|about plants and how they grow alone
+V|latest|adj|the newest|최신의|the oldest
+V|main|adj|most important|주된|least important
+V|perfect|adj|exactly right for someone or something|완벽한|completely wrong for someone or something
+V|freely|adv|without anyone stopping or controlling you|자유롭게|with someone always stopping or controlling you
+V|luckily|adv|by good luck|운 좋게|by bad luck
+V|however|adv|used to say something that is different from what you just said|그러나|used to say the same thing that you just said again
+V|once|adv|at some time in the past|한때, 언젠가|at some time in the future
+Y|run ran run;grow grew grown;learn learned learned;think thought thought;find found found;take took taken;see saw seen;hold held held;get got gotten;win won won;feel felt felt;cry cried cried;prepare prepared prepared;return returned returned;survive survived survived;plan planned planned;plant planted planted;wave waved waved;become became become;make made made;know knew known;leave left left;send sent sent;stop stopped stopped;study studied studied;swim swam swum
+K|유의어|goal - aim;chance - opportunity;various - different;nervous - anxious;trip - journey;ocean - sea;finish - complete;return - go back;prize - award;latest - newest
+K|반의어|danger - safety;worried - relaxed;remember - forget;win - lose;luckily - unluckily;first - last;easy - hard;arrive - leave;sick - healthy;wild - tame
+K|형용사 - 부사|free - freely;lucky - luckily;easy - easily;emotional - emotionally;real - really;careful - carefully;sad - sadly
+K|명사 - 형용사|danger - dangerous;emotion - emotional;society - social;nature - natural;culture - cultural;health - healthy;history - historic
+K|동사 - 명사|act - activity;survive - survival;prepare - preparation;introduce - introduction;fly - flight;celebrate - celebration
+K|동사 - 사람|train - trainer;win - winner;swim - swimmer;travel - traveler;run - runner;lead - leader
+K|원형 - 과거형|grow - grew;hold - held;win - won;take - took;feel - felt;send - sent;get - got
+K|단수 - 복수|activity - activities;story - stories;wife - wives;tooth - teeth;life - lives;beach - beaches
+P|I ____ up in Jeju-do, so I had many chances to see dolphins.|grew|grown;growed;grow;grows|had와 같은 과거 → grow up의 과거형은 grew up
+P|I ____ part in a beach cleanup party yesterday.|took|taken;taked;take;taking|yesterday → 과거. take part in의 과거형은 took part in
+P|The students ____ a small ceremony last Friday.|held|holded;hold;holding;helded|last Friday → 과거. hold - held - held
+P|I ____ some errands for my mom yesterday morning.|ran|run;runned;runs;running|yesterday morning → 과거. run errands의 과거형은 ran
+P|My sister has ____ first prize in the dance contest.|won|win;winned;winning;wins|has + p.p. → win - won - won
+P|Luckily, he ____ the chance to work with dolphins last year.|got|gets;getting;geted;to get|last year → 과거. get - got - gotten
+P|Have you ever ____ a dolphin in the sea?|seen|saw;see;seeing;seed|Have + p.p. → see - saw - seen
+P|He ____ goodbye to his friends and left.|waved|waving;wave;waves;wove|left와 같은 과거 → waved
+G|____ up the beach was not easy, but I enjoyed it.|Cleaning|Cleanning;Cleaned;Cleans;Clean|주어 자리의 동명사 → Cleaning
+G|The group does activities such as ____ dolphins.|helping|helpping;help;helped;helps|such as(전치사처럼 쓰임) + v-ing → helping
+G|I'm ____ a marathon this weekend.|running|runing;run;ran;runs|am + v-ing → running (n을 한 번 더)
+G|Many animals are ____ because of plastic waste.|dying|dieing;diing;die;died|die → dying (ie를 y로 바꾸고 -ing)
+S|I'm a little {{nervous}} about the math test.|anxious|excited;angry;proud;bored|nervous = anxious (불안한, 긴장한)
+S|Our {{goal}} is to stop global warming.|aim|chance;rule;problem;idea|goal = aim (목표)
+S|I had many {{chances}} to see dolphins.|opportunities|problems;dreams;reasons;ways|chance = opportunity (기회)
+S|We do {{various}} activities on the beach.|different kinds of|only a few;the same;very hard;no|various = 여러 종류의 (다양한)
+S|I {{took part in}} a beach cleanup party.|joined|planned;watched;missed;left|take part in = join (참가하다)
+S|Many dolphins are {{in danger}}.|not safe|not alive;not wild;not clean;not hungry|in danger = not safe (위험에 처한)
+S|The {{latest}} project is to help Halla and Olle.|newest|largest;hardest;last ever;first|latest = newest (최신의)
+S|They {{returned}} to the sea after ten years.|went back|went on;looked back;moved away;ran into|return = go back (돌아가다)
+S|{{After some thought}}, I joined the group.|After thinking about it|After talking to them;Before thinking;Without thinking;While sleeping|after some thought = 생각해 본 뒤에
+S|You'll {{do fine}}. Don't worry.|be all right|be late;be busy;be sorry;be alone|do fine = be all right (잘 해내다)
+S|I hope you {{feel better}} soon.|get well|get up;get lost;get tired;get ready|feel better = get well (회복하다)
+S|This is my first {{flight}}.|trip by plane|trip by train;walk in the park;visit to a zoo;ride on a bus|flight = 비행기 여행
+S|The ceremony made us quite {{emotional}}.|full of feeling|full of energy;tired of waiting;ready to leave;free from work|emotional = 감정이 북받친
+S|We {{hold}} tree planting events every spring.|have|stop;visit;miss;paint|hold an event = have an event (행사를 열다)
+S|She is the {{best}} dancer in our school.|greatest|youngest;tallest;fastest;newest|best = greatest (최고의)
+S|I {{searched}} the Internet for a good NGO.|looked through|turned off;got out of;gave up;ran after|search = look through (찾아보다)
+S|{{Luckily}}, I got the chance.|By good luck|By mistake;By hand;By bus;By then|luckily = by good luck (운 좋게)
+S|I'll {{do my best}} in the race.|try as hard as I can|do nothing at all;sleep as long as I can;be the best of all;stop trying|do one's best = 최선을 다하다
+S|You can {{make a difference}} in the world.|change something for the better|see things differently;do the same thing;be different from others;make many friends|make a difference = 변화를 가져오다
+S|{{However}}, I was very happy.|But|So;Because;And then;For example|however = but (그러나)
+S|I was {{part of}} the project.|a member of|a boss of;a fan of;the end of;the reason for|be part of = ~의 일원이다
+S|We {{finished}} the race in four hours.|completed|started;watched;lost;left|finish = complete (끝내다)
+S|He has a {{terrible}} cold.|very bad|very light;very long;very strange;very rare|terrible = very bad (심한)
+S|This job is the {{perfect}} choice for you.|best|only;easy;wrong;common|perfect = 가장 알맞은
+S|It is a {{great}} way to learn about social issues.|very good|very big;very old;very long;very difficult|여기서 great = very good
+S|{{In fact}}, I cried a little.|Actually|Finally;Usually;Hardly;Instead|in fact = actually (사실은)
+S|I was happy {{at the same time}}.|also|again;later;alone;always|at the same time = also (동시에, 또한)
+S|He {{once}} talked about it in class.|before|always;never;soon;later|once = before (전에 한 번)
+S|What a {{small}} world!|little|wide;clean;wonderful;busy|small = little. What a small world!: 세상 참 좁다!
+S|I'm {{interested in}} Korean history.|curious about|tired of;good at;worried about;famous for|be interested in = be curious about
+A|I'm a little {{worried}} about the test.|relaxed|nervous;bored;surprised;tired|worried(걱정하는) ↔ relaxed(느긋한)
+A|{{Luckily}}, I found my bag.|Unfortunately|Suddenly;Finally;Actually;Quickly|luckily(운 좋게) ↔ unfortunately(불행히도)
+A|It was a {{short}} flight.|long|small;fast;safe;late|short(짧은) ↔ long(긴)
+A|Many animals {{die}} because of plastic.|survive|leave;suffer;disappear;hide|die(죽다) ↔ survive(살아남다)
+A|I {{joined}} the club last month.|left|liked;started;entered;visited|join(가입하다) ↔ leave(탈퇴하다, 떠나다)
+A|He {{won}} the contest.|lost|held;missed;entered;finished|win(이기다) ↔ lose(지다)
+A|The baby is {{crying}}.|laughing|sleeping;eating;shouting;crawling|cry(울다) ↔ laugh(웃다)
+A|Two {{wild}} birds came to our garden.|tame|small;strange;white;free|wild(야생의) ↔ tame(길들여진)
+A|You can't go there {{alone}}.|together|lonely;again;early;quickly|alone(혼자) ↔ together(함께)
+A|This is the {{main}} road.|minor|clean;first;long;central|main(주된) ↔ minor(덜 중요한)
+A|I {{often}} run errands for my mom.|rarely|usually;always;sometimes;already|often(자주) ↔ rarely(드물게)
+A|The ceremony was in the {{large}} hall.|small|wide;old;empty;huge|large(큰) ↔ small(작은)
+A|My English is {{good enough}}.|too poor|too good;quite good;very fluent;a little fast|good enough(충분히 좋은) ↔ too poor(너무 부족한)
+A|He was {{absent}} from the meeting.|present|late;early;tired;away|absent(결석한) ↔ present(참석한)
+A|We live in a {{safe}} place.|dangerous|quiet;clean;warm;secure|safe(안전한) ↔ dangerous(위험한)
+A|The water is very {{deep}} here.|shallow|cold;clear;dark;wide|deep(깊은) ↔ shallow(얕은)
+A|She {{answered}} my question.|asked|repeated;forgot;heard;wrote|answer(대답하다) ↔ ask(묻다)
+A|He {{succeeded}} in the end.|failed|tried;stopped;rested;improved|succeed(성공하다) ↔ fail(실패하다)
+A|The plants need {{fresh}} water.|salt|sweet;cold;enough;running|fresh water(민물) ↔ salt water(바닷물)
+A|The sun {{rises}} in the east.|sets|shines;moves;burns;turns|rise(뜨다) ↔ set(지다)
+T|You can work with NGOs as a ____. You don't have to be an adult.|teenager|member of adults;trainer;dolphin;parent|어른이 아니어도 된다 → teenager(십 대)
+T|It is a great way to learn about social ____ and make the world better.|issues|errands;flights;prizes;ceremonies|사회 '문제' → social issues
+T|I grew up in Jeju-do, so I had many ____ to see dolphins.|chances|prizes;errands;flights;goals|돌고래를 볼 '기회' → chances
+T|I learned that many dolphins are in ____.|danger|dangerous;endanger;safe;dangerously|in danger: 위험에 처한. 전치사 뒤에는 명사가 온다.
+T|There are only a few of them left. Some dolphins are even ____.|endangered|various;latest;social;emotional|몇 마리 안 남은 → endangered(멸종 위기의)
+T|I ____ the Internet and found an NGO, Dolphin Lovers.|searched|returned;survived;prepared;waved|인터넷을 '검색했다' → searched
+T|It does various activities ____ as cleaning up beaches and helping dolphins.|such|so;same;like;just|such as: ~ 같은
+T|After some ____, I joined it today.|thought|think;through;though;thoughtful|after some thought: 생각해 본 뒤에. 명사 thought
+T|Many dolphins get sick or even die because of plastic ____ and fishing nets.|waste|prize;project;activity;experience|플라스틱 '쓰레기' → plastic waste
+T|There was a beach cleanup party today, and I took ____ in it.|part|place;care;time;turn|take part in: 참가하다
+T|She is also a ____ of Dolphin Lovers.|member|goal;contest;danger;ceremony|단체의 '회원' → member
+T|The latest project of Dolphin Lovers is to ____ them to the sea.|return|survive;introduce about;wave;cry|바다로 '돌려보내다' → return
+T|Halla and Olle first need to learn some ____ to live in the sea.|skills|prizes;flights;errands;contests|바다에서 살기 위한 '기술' → skills
+T|They will need the skills to ____ in the wild.|survive|introduce;prepare for;search for;hold|야생에서 '살아남다' → survive
+T|They will need them to survive in the ____.|wild|aquarium tank;contest;ceremony;flight|수족관 밖 '야생' → in the wild
+T|I just ran some ____ in the training class today.|errands|issues;goals;chances;dangers|run errands: 심부름을 하다
+T|I just did small jobs, but the ____ made me so excited.|experience|danger;prize;waste;history|처음 해 본 '경험' → experience
+T|There was a small ____, and all the members of Dolphin Lovers were there.|ceremony|errand;flight;danger;chance|회원이 모두 모인 '식' → ceremony
+T|The ceremony made us quite ____. In fact, I cried a little.|emotional|emotion;emotionally;motion;various|make + 목적어 + 형용사 → emotional(감정이 북받친)
+T|"Live ____ and happily ever after!" I shouted.|freely|free;freedom;freed;freer|동사 live를 꾸미는 부사 → freely
+T|I shouted and ____ goodbye to them.|waved|held;searched;prepared;returned|손을 '흔들어' 작별 인사했다 → waved
+T|I'm running a marathon for the first ____.|time|day;turn;way;place|for the first time: 처음으로
+T|I have a math test tomorrow. I don't think I'm well ____.|prepared|prepare;emotional;endangered;returned|잘 '준비된' → prepared
+T|Today is the first day of school. I'm good, but I'm a little ____.|nervous|various;endangered;latest;freely|학교 첫날이라 '긴장한' → nervous
+T|Its main ____ is to introduce Korea to the world.|goal|prize;errand;flight;danger|주된 '목표' → main goal
+T|Its main goal is to ____ Korea to the world.|introduce|survive;return;plant;finish|한국을 세계에 '소개하다' → introduce
+T|You're interested in Korean history. Then, it's the ____ choice for you.|perfect|nervous;endangered;emotional;latest|너에게 '딱 맞는' 선택 → perfect
+T|For this, we ____ zero-waste challenges and tree planting events.|hold|cry;survive;grow up;return to|행사를 '열다' → hold
+T|I hope we can make a ____ together.|difference|different;differently;differ;same thing|make a difference: 변화를 만들다
+T|You'll do great. I hope you win first ____.|prize|price;pride;place to go;practice|win first prize: 1등상을 받다. price는 '가격'
+B|This is your last ____. Don't miss it.|chance|errand;history;waste;culture|마지막 '기회' → chance
+B|Let me ____ my friend Mina to you.|introduce|survive;hold;plant;search|친구를 '소개하다' → introduce
+B|Only two people ____ the plane crash.|survived|held;returned from there;introduced;waved|사고에서 '살아남았다' → survived
+B|Please ____ this book to the library by Friday.|return|borrow;search;plant;finish|책을 도서관에 '돌려주다' → return
+B|On Tree Day, we ____ ten small trees in the park.|planted|survived;cried;joined;introduced|나무를 '심었다' → planted
+B|She ____ her hand and said, "See you tomorrow!"|waved|planted;won;returned;prepared|손을 '흔들었다' → waved
+B|Our school will ____ a music festival next month.|hold|search;survive;return;cry|축제를 '열다' → hold
+B|Mom is ____ dinner in the kitchen now.|preparing|surviving;returning;holding on;planting|저녁을 '준비하는' 중 → preparing
+B|The police ____ the house for the lost ring.|searched|waved;survived;introduced;finished|반지를 찾으려고 집을 '뒤졌다' → searched
+B|My ____ is to read fifty books this year.|goal|prize;flight;danger;waste|올해의 '목표' → goal
+B|Seollal is an important part of Korean ____.|culture|contest;errand;danger;flight|한국 '문화' → culture
+B|I like ____ because I can learn about the past.|history|future;flight;contest;errand|과거를 배운다 → history(역사)
+B|Our ____ to New York takes about fourteen hours.|flight|history;ceremony;errand;contest|뉴욕까지 가는 '비행' → flight
+B|I went to the store to buy milk for my dad. I ran an ____ for him.|errand|activity;event;ocean;issue|아빠 '심부름' → errand
+B|The graduation ____ starts at ten in the school hall.|ceremony|errand;culture;danger;waste|졸업'식' → graduation ceremony
+B|She won first prize in the singing ____.|contest|contact;content;context;concrete|노래 '대회' → contest
+B|Pandas are ____ animals. There are not many of them left.|endangered|dangerous;various;latest;social|얼마 안 남은 → endangered. dangerous는 '위험한'
+B|This shop sells ____ kinds of tea. You can choose from fifty.|various|same;endangered;nervous;emotional|50가지 → various(다양한)
+B|I'm always ____ before I speak in front of many people.|nervous|various;latest;endangered;relaxed|많은 사람 앞에서 '긴장되는' → nervous
+B|Everyone cried because the movie was so ____.|emotional|social;latest;various;main|모두 울었다 → emotional(감동적인)
+B|Have you heard the ____ news? It came out an hour ago.|latest|oldest;late;lately;later than|한 시간 전에 나온 '최신' 소식 → latest. lately는 '최근에'
+B|Air pollution is a big ____ problem. We must solve it together.|social|personal;emotional;wild;private|다 함께 풀어야 할 '사회' 문제 → social
+B|The ____ reason for his success is hard work.|main|wild;late;nervous;endangered|'주된' 이유 → main
+B|The birds are flying ____ in the sky. No one can stop them.|freely|free from;nervously;heavily;rarely|'자유롭게' 날다 → freely
+B|I missed the bus, but ____, my friend gave me a ride.|luckily|unluckily;sadly;badly;however|친구가 태워 줘서 '다행히' → luckily
+B|I like dogs. ____, I can't have one because of my sister's health.|However|So;Because;For example;And|앞뒤가 반대 → However(그러나)
+B|Swimming in this river is a real ____. The water is too fast.|danger|chance;prize;culture;goal|물살이 빨라 '위험' → danger
+B|Don't throw food ____ into the sea.|waste|prize;issue;danger;project|음식물 '쓰레기' → food waste
+B|What after-school ____ do you like? – I like the drama club.|activities|flights;dangers;prizes;ceremonies|방과 후 '활동' → activities
+B|He went to Africa and had a wonderful ____.|experience|experiment;danger;expression;expert|훌륭한 '경험' → experience. experiment는 '실험'
+B|Our science ____ is to make a small robot. We have two months.|project|prize;history;errand;flight|두 달 동안 할 '과제' → project
+B|I hope you ____ do well on the test.|will|to;are;does;have|hope + (that) + S + will + V
+B|We need to clean ____ the park after the festival.|up|on;off;down with;over|clean up: 청소하다
+B|My brother ran a marathon ____ the first time.|for|at;on;in;by|for the first time: 처음으로
+B|She is good at sports ____ as swimming and tennis.|such|so;like;same;much|such as: ~ 같은
+B|He felt sick ____ of the bad fish.|because|since;so;due;for|because of + 명사: ~ 때문에
+B|I'm interested ____ working with animals.|in|on;to;at;for|be interested in: ~에 관심이 있다
+B|I can't play with you ____ more. I have to go home.|any|no;some;every;many|not ~ any more: 더 이상 ~ 않다
+B|Don't worry ____ the test. You'll do great.|about|for that;of;with;at|worry about: ~에 대해 걱정하다
+B|I once lived in Busan, but I live in Daejeon ____.|now|ago;before;once;then|예전엔 부산, '지금은' 대전 → now
+W|I'm a little {{nervous}} about the test. I'm ____ about it.|worried;anxious;afraid;concerned|nervous = worried (걱정하는)
+W|This is a good {{opportunity}} for you.|chance|opportunity = chance (기회)
+W|Our {{aim}} is to save the dolphins.|goal;target;purpose|aim = goal (목표)
+W|I will {{become a member of}} the club.|join;enter|become a member of = join (가입하다)
+W|I {{took part in}} the event. I ____ in the event.|participated;joined|take part in = participate in (참가하다)
+W|We {{went back}} to the sea. We ____ to the sea.|returned|go back = return. 과거이므로 returned
+W|The dog {{stayed alive}} in the cold snow. It ____.|survived;lived|살아남다 = survive. 과거이므로 survived
+W|These animals are {{not safe}}. They are in ____.|danger;trouble|not safe = in danger (위험에 처한)
+W|There are {{many different}} kinds of flowers here.|various;diverse;several|many different = various (다양한)
+W|I {{tried as hard as I could}}. I did my ____.|best|최선을 다하다 = do one's best
+W|{{But}} I was very happy. ____, I was very happy.|however;yet;still|but = however (그러나)
+W|{{Actually}}, I cried a little. In ____, I cried a little.|fact;reality;truth|actually = in fact (사실은)
+W|This is the {{newest}} phone.|latest|newest = latest (최신의)
+W|We {{had}} a party for the new members. We ____ a party.|held;threw;gave|have a party = hold a party. 과거이므로 held
+W|I {{looked for}} the word on the Internet. I ____ for it.|searched|look for = search for (찾다). 과거이므로 searched
+W|He is {{fifteen years old}}. He is a ____.|teenager;teen|열다섯 살 = teenager (십 대)
+W|I {{got ready for}} the trip. I ____ for the trip.|prepared|get ready for = prepare for. 과거이므로 prepared
+W|My dad asked me to {{go and buy some eggs for him}}. I ran an ____.|errand|심부름 = errand
+W|She got a {{gold cup because she won}}. It was a ____.|prize;award;trophy|이겨서 받는 것 = prize (상)
+W|{{By good luck}}, no one was hurt.|luckily;fortunately|by good luck = luckily (운 좋게)
+W|We {{put small trees in the ground}}. We ____ them.|planted;plant|심다 = plant. 과거이므로 planted
+W|I {{moved my hand to say goodbye}}. I ____ goodbye.|waved;wave|손을 흔들다 = wave. 과거이므로 waved
+W|The movie {{gave me strong feelings}}. It was ____.|emotional;touching;moving|감정을 일으키는 = emotional
+W|He told us about his town {{for the first time}}. He ____ his town to us.|introduced|처음으로 알려 주다 = introduce (소개하다). 과거이므로 introduced
+W|Our {{trip by plane}} took two hours. The ____ took two hours.|flight|비행기로 가는 것 = flight (비행)
+W|{{All the things that happened in the past}} are important. Learn from ____.|history|과거에 있었던 일 = history (역사)
+W|The {{most important}} idea is this. This is the ____ idea.|main;key;central|most important = main (주된)
+W|{{There are only a few of these birds left}}. They are ____.|endangered|얼마 남지 않은 = endangered (멸종 위기의)
+W|We {{collected the trash and made}} the beach clean. We cleaned ____ the beach.|up|깨끗이 치우다 = clean up
+W|She {{ended}} her homework. She ____ her homework.|finished;completed;did|end = finish (끝내다). 과거이므로 finished
+W|I {{had tears in my eyes}} at the ceremony. I ____.|cried;wept;cry|눈물을 흘리다 = cry. 과거형 cried
+W|You will {{be all right}}. You will do ____.|fine;well;great;okay|be all right = do fine (잘 해내다)
+W|I {{hope to}} see you again. I ____ to see you again.|want;wish;expect|hope to = want to
+W|I'm {{curious about}} Korean culture. I'm ____ in it.|interested|be curious about = be interested in
+W|You can go and come {{without anyone stopping you}}. You can go and come ____.|freely|자유롭게 = freely
+W|I {{became an adult}} in Seoul. I ____ up in Seoul.|grew|자라다 = grow up. 과거형 grew up
+W|The {{big race}} has many runners. It is a running ____.|contest;competition;event|겨루는 행사 = contest (대회)
+W|He is {{one of the people in}} our team. He is a ____ of our team.|member;part|~의 일원 = member of
+W|The food and art of a country are its {{way of life}}. They are its ____.|culture|삶의 방식 = culture (문화)
+W|I {{have a cold and}} don't feel well. I'm ____.|sick;ill|아픈 = sick
+W|I met him {{one time}} before. I met him ____.|once|one time = once (한 번)
+W|Living in Canada was {{something new that taught me a lot}}. It was a good ____.|experience;lesson|배움이 있었던 일 = experience (경험)
+W|We made our school better. We {{changed something}}. We made a ____.|difference;change|make a difference = 변화를 만들다
+W|They live {{in nature, not in a zoo}}. They live in the ____.|wild;nature|자연에서 = in the wild (야생에서)
+W|The fire {{was dangerous}}. The people were not ____.|safe|dangerous의 반대 = safe (안전한)
+W|The {{things we threw away}} hurt the sea animals. The ____ hurt them.|waste;trash;garbage;rubbish|버린 것 = waste (쓰레기)
+W|The event for the new students is {{formal and special}}. It is a ____.|ceremony|격식 있는 행사 = ceremony (식)
+W|He {{looks a bit worried}}. He looks a ____ worried.|little|a bit = a little (조금)
+W|I {{think}} you will win. I'm ____ that you will win.|sure;certain;confident|확신하다 = be sure
+W|{{I don't live there now}}. I don't live there any ____.|more;longer|not now = not ~ any more (더 이상)

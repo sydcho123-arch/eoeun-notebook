@@ -1,0 +1,238 @@
+#title Lesson 7|Let's Enjoy Festivals
+#not celebrate welcome
+#not symbolize mean
+#not decorate
+#not statue
+#not altar
+#not hold
+V|celebrate|v|to do something fun because it is a special day|축하하다, 기념하다|to do nothing at all on a special day
+V|participate|v|to take part in something|참가하다|to stay away from something
+V|symbolize|v|to be a sign of an idea|상징하다|to have nothing to do with an idea
+V|decorate|v|to make something look nice by putting pretty things on it|장식하다|to make something look plain by taking pretty things off it
+V|burn|v|to destroy something with fire|태우다|to wash something with water
+V|set|v|to go down below the sky line (of the sun)|(해가) 지다|to come up above the sky line (of the sun)
+V|welcome|v|to say hello in a friendly way to someone who arrives|환영하다|to say goodbye in an angry way to someone who leaves
+V|invite|v|to ask someone to come to a party or an event|초대하다|to ask someone to leave a party or an event
+V|enjoy|v|to have a good time doing something|즐기다|to have a bad time doing something
+V|order|v|to ask for food in a restaurant|주문하다|to cook food for someone in a restaurant
+V|matter|v|to be important|중요하다|to be not important
+V|forget|v|to not remember something|잊다|to remember something very well
+V|ski|v|to move over snow on two long thin boards|스키를 타다|to move over water in a small boat
+V|festival|n|a time when many people enjoy special events together|축제|a time when everyone stays at home and rests alone
+V|parade|n|a group of people walking down the street for a special event|퍼레이드, 행진|a group of people sitting in a room for a quiet meeting
+V|firework|n|a thing that makes bright lights and loud sounds in the sky|불꽃놀이|a thing that makes soft music and warm air in a room
+V|statue|n|a figure of a person or an animal made of stone, wood, or metal|조각상|a picture of a person or an animal drawn on paper
+V|altar|n|a special table that people use to remember the dead or for a religion|제단|a special table that people use to play games
+V|skeleton|n|all the bones in a body|해골, 뼈대|all the clothes on a body
+V|cemetery|n|a place where dead people are buried|묘지|a place where young children play
+V|spring|n|the season between winter and summer|봄|the season between summer and winter
+V|pole|n|a long thin piece of wood or metal|막대기, 기둥|a short thick piece of paper or cloth
+V|recipe|n|a list of steps that tells you how to cook something|조리법|a list of steps that tells you how to fix a car
+V|chef|n|a person whose job is to cook in a restaurant|요리사|a person whose job is to clean a restaurant
+V|costume|n|special clothes that you wear for a festival or a play|(축제나 연극의) 의상|normal clothes that you wear every day at home
+V|exam|n|an important test|시험|a long holiday
+V|race|n|a contest to find out who is the fastest|경주|a contest to find out who is the strongest
+V|visitor|n|a person who goes to see a place or a person|방문객|a person who never leaves home
+V|area|n|a part of a town, a country, or the world|지역|a part of a day, a month, or a year
+V|giant|adj|very big|거대한|very small
+V|seasonal|adj|happening at a certain time of the year|계절의|happening every hour of the day
+V|traditional|adj|done by people for a very long time|전통적인|done by people for the first time
+V|spicy|adj|having a hot taste, like red pepper|매운|having a sweet taste, like sugar
+V|dead|adj|no longer alive|죽은|still alive
+V|heavy|adj|hard to lift|무거운|easy to lift
+V|light|adj|easy to lift|가벼운|hard to lift
+V|possible|adj|able to happen or be done|가능한|not able to happen or be done
+V|hardly|adv|almost not|거의 ~ 않다|almost always
+V|especially|adv|more than other people or things|특히|less than other people or things
+V|together|adv|with each other|함께|without anyone else
+Y|begin began begun;hold held held;set set set;burn burned burned;eat ate eaten;celebrate celebrated celebrated;ride rode ridden;run ran run;meet met met;wear wore worn;come came come;invite invited invited;forget forgot forgotten;sing sang sung;order ordered ordered;take took taken;symbolize symbolized symbolized;decorate decorated decorated;welcome welcomed welcomed;dance danced danced;plan planned planned;know knew known;tell told told;carry carried carried;leave left left
+K|유의어|exam - test;giant - huge;participate - join;tasty - delicious;symbolize - represent;enjoy - like;especially - particularly;race - contest
+K|반의어|heavy - light;dead - alive;possible - impossible;remember - forget;dark - bright;long - short;tall - short;first - last;begin - end
+K|형용사 - 부사|special - specially;traditional - traditionally;bright - brightly;loud - loudly;warm - warmly;safe - safely
+K|명사 - 형용사|season - seasonal;tradition - traditional;wood - wooden;health - healthy;spice - spicy;snow - snowy
+K|동사 - 명사|celebrate - celebration;decorate - decoration;invite - invitation;participate - participation;enjoy - enjoyment;die - death
+K|동사 - 사람|visit - visitor;dance - dancer;run - runner;ski - skier;sing - singer;ride - rider
+K|원형 - 과거형|hold - held;ride - rode;wear - wore;begin - began;forget - forgot;run - ran
+K|원급 - 비교급|heavy - heavier;light - lighter;big - bigger;good - better;fast - faster;spicy - spicier
+P|The fallas were ____ on the last day of the festival.|burned|burning;burn;burns;to burn|수동태 be + p.p. → were burned
+P|They ____ a big festival in Mexico last November.|held|holded;hold;holding;hald|last November → 과거. hold - held - held
+P|The sun ____ at seven yesterday evening.|set|setted;sat;setting;sets|yesterday evening → 과거. set - set - set
+P|People ____ fun costumes and ran with the reindeer last year.|wore|worn;weared;wear;wearing|ran과 같은 과거 → wear - wore - worn
+P|We ____ Mr. Kumar to the food festival last year.|invited|invite;inviteed;inviting;invites|last year → 과거. e로 끝나면 -d만 붙인다.
+P|I have never ____ a horse before.|ridden|rode;rided;ride;riding|have + p.p. → ride - rode - ridden
+P|She has ____ my name again.|forgotten|forgot to;forgetted;forget;forgetting|has + p.p. → forget - forgot - forgotten
+P|The festival has already ____.|begun|began;begin;beginned;beginning|has + p.p. → begin - began - begun
+G|____ them symbolizes saying goodbye to old things.|Burning|Burnning;Burned;Burns;Burn|주어 자리의 동명사 → Burning
+G|I like ____ at home more than at the library.|studying|studing;study;studied;studies|like + v-ing → studying (y를 그대로 두고 -ing)
+G|I love winter activities like ____.|skiing|sking;ski;skied;skis|like(전치사: ~ 같은) + v-ing → skiing (i가 두 개)
+G|Everyone is just ____ fun!|having|haveing;havving;had;has|is + v-ing → having (e를 빼고)
+S|People {{celebrate}} the coming of spring.|have a party for|forget about;worry about;wait for;ask about|celebrate = 축하하다, 기념하다
+S|The festival {{takes place}} in March.|is held|is over;is closed;is late;is gone|take place = be held (열리다)
+S|The {{giant}} statues are made of wood.|huge|old;pretty;famous;cheap|giant = huge (거대한)
+S|Burning them {{symbolizes}} a new start.|stands for|asks for;waits for;looks for;pays for|symbolize = stand for (상징하다)
+S|Many people {{participate in}} the race.|take part in|look at;talk about;run away from;hear about|participate in = take part in (참가하다)
+S|The sun {{hardly}} sets there.|almost never|almost always;quickly;usually;often|hardly = almost never (거의 ~ 않다)
+S|It {{doesn't matter}}.|is not important|is not possible;is not true;is not funny;is not easy|not matter = 중요하지 않다
+S|{{Hundreds of}} statues are in the city.|Very many|Very few;Only one;About ten;No|hundreds of = 수백 개의 (아주 많은)
+S|They can enjoy it {{all night long}}.|the whole night|late at night;once a night;every other night;tomorrow night|all night long = 밤새도록
+S|I have an {{exam}} on Monday.|test|party;idea;trip;event|exam = test (시험)
+S|People {{set up}} altars at home.|put up|take down;give up;look at;clean up|set up = put up (세우다, 설치하다)
+S|You can get the book {{for free}}.|without paying|without reading;without asking;at a high price;by mail|for free = 돈을 내지 않고 (무료로)
+S|{{Not at all.}} It's very light.|Not even a little.|Not yet.;Not only that.;Not again.;Not today.|not at all = 전혀 아니에요
+S|They {{dress up like}} skeletons.|wear clothes to look like|draw pictures of;buy toys like;run away from;tell stories about|dress up like = ~처럼 분장하다
+S|This tteokbokki is {{delicious}}.|tasty|spicy;hot;cheap;ready|delicious = tasty (맛있는)
+S|The race is {{one of the biggest events}} here.|a very big event|the only event;a very small event;the last event;an old event|one of the biggest events = 가장 큰 행사 중 하나
+S|{{Every year}}, we invite great chefs.|Once a year|Once a day;Twice a month;All day;One day|every year = once a year (해마다)
+S|They {{welcome}} summer.|are happy to see|are sad to see;are afraid of;are tired of;are late for|welcome = 반갑게 맞이하다
+S|Visitors can {{enjoy}} winter sports.|have fun with|be careful with;be tired of;stay away from;learn nothing from|enjoy = have fun with (즐기다)
+S|There are {{various}} games.|different kinds of|only a few;the same;very hard;no|various = different kinds of (다양한)
+S|{{Is it possible to}} run faster than reindeer?|Can we|Must we;Should we;May we;Do we have to|possible = 할 수 있는
+S|I like the T-shirt {{better}}.|more|less;most;much;many|like ~ better = like ~ more (더 좋아하다)
+S|They {{call it}} the Midsummer festival.|say its name is|hear about;are late for;ask for;look for|call A B = A를 B라고 부르다
+S|He is a {{world-famous}} chef.|known all over the world|known only in his town;born in another country;traveling around the world;cooking for his family|world-famous = 세계적으로 유명한
+S|The festival {{begins}} on Friday.|starts|ends;stops;closes;waits|begin = start (시작하다)
+S|People {{especially}} like the fireworks.|above all|not at all;hardly;at last;by mistake|especially = above all (특히)
+S|{{Going for a boat ride}} will be fun.|Riding a boat|Making a boat;Buying a boat;Painting a boat;Watching a boat|go for a boat ride = 배를 타러 가다
+S|Let's {{order}} pizza.|ask for|cook;share;finish;throw away|음식점에서 order = ask for (주문하다)
+S|We rode bikes {{until}} 7 p.m.|up to|after;from;since;at|until = up to (~까지)
+S|{{What a surprise!}} I didn't expect to see you here.|I'm so surprised!|I'm so tired!;I'm so sorry!;I'm so hungry!;I'm so angry!|What a surprise! = 정말 놀랐어!
+A|The bag is {{heavy}}.|light|large;strong;full;old|heavy(무거운) ↔ light(가벼운)
+A|It is {{possible}} to finish it today.|impossible|important;easy;necessary;better|possible(가능한) ↔ impossible(불가능한)
+A|The bird is {{dead}}.|alive|asleep;sick;wild;lost|dead(죽은) ↔ alive(살아 있는)
+A|The sun {{sets}} at six.|rises|shines;moves;burns;falls|set(지다) ↔ rise(뜨다)
+A|Winter there is long and {{dark}}.|bright|cold;warm;quiet;short|dark(어두운) ↔ bright(밝은)
+A|This {{tall}} pole is made of wood.|short|long;thin;heavy;big|tall(높은) ↔ short(짧은, 낮은)
+A|Don't {{forget}} Korea.|remember|leave;visit;miss;love|forget(잊다) ↔ remember(기억하다)
+A|It's the {{longest}} day of the year.|shortest|hottest;happiest;darkest;latest|longest(가장 긴) ↔ shortest(가장 짧은)
+A|The {{last}} day of the festival is Sunday.|first|best;next;final;only|last(마지막의) ↔ first(첫 번째의)
+A|{{Alone}}, we can do little.|Together|Lonely;Quickly;Slowly;Early|alone(혼자) ↔ together(함께)
+A|I am {{hungry}} now.|full|thirsty;angry;tired;sleepy|hungry(배고픈) ↔ full(배부른)
+A|People {{put up}} the pole.|took down|looked at;painted;held up;made|put up(세우다) ↔ take down(내리다, 철거하다)
+A|He is {{older}} than me.|younger|taller;smarter;busier;kinder|older(나이가 더 많은) ↔ younger(더 어린)
+A|She said {{goodbye}} to her friends.|hello|sorry;thanks;yes;again|goodbye(작별 인사) ↔ hello(만날 때 인사)
+A|Everyone {{arrived}} at noon.|left|came;ate;rested;met|arrive(도착하다) ↔ leave(떠나다)
+A|They {{love}} spicy food.|hate|order;make;try;enjoy|love(매우 좋아하다) ↔ hate(싫어하다)
+A|My hands are {{clean}}.|dirty|cold;wet;small;dry|clean(깨끗한) ↔ dirty(더러운)
+A|He comes here {{often}}.|rarely|always;usually;early;sometimes|often(자주) ↔ rarely(드물게)
+A|We {{turned on}} the lights.|turned off|turned up;turned around;took off;put on|turn on(켜다) ↔ turn off(끄다)
+A|The store is {{noisy}}.|quiet|busy;clean;loud;open|noisy(시끄러운) ↔ quiet(조용한)
+T|People in Valencia ____ the coming of spring with the Fallas festival.|celebrate|burn;forget;order;invite|봄이 오는 것을 '기념하다' → celebrate
+T|This festival takes ____ from March 15 to 19.|place|part;care;time;off|take place: 열리다. take part는 '참가하다'
+T|During the festival, people enjoy ____ and fireworks.|parades|altars;exams;recipes;seasons|거리 '행진' → parades
+T|The stars of the festival are fallas, giant wooden ____.|statues|seasons;recipes;exams;fireworks|나무로 만든 큰 '조각상' → statues
+T|You can find ____ of them all over the city.|hundreds|hundred;a hundred;hundredth;hundred's|hundreds of: 수백 개의
+T|Surprisingly, the fallas are ____ on the last day of the festival.|burned|invited;participated;forgot;ordered|마지막 날 불에 '태워진다' → burned
+T|Burning them ____ saying goodbye to old things and hello to a new start.|symbolizes|decorates;participates;invites;orders|~을 '상징한다' → symbolizes
+T|Burning them symbolizes saying goodbye to old things and hello to a new ____.|start|exam;altar;cemetery;pole|옛것과 작별하고 새로운 '시작' → start
+T|Winter in Sweden is long and dark, so the people there ____ welcome summer.|especially|hardly;never;specialty;special|겨울이 길어서 여름을 '특히' 반긴다 → especially
+T|To ____ the longest day of the year, they have a special festival.|celebrate|burn;forget;set;order|가장 긴 날을 '기념하려고' → celebrate
+T|They ____ it the Midsummer festival.|call|say;tell;speak;talk|call A B: A를 B라고 부르다
+T|People ____ a tall pole with flowers and green leaves.|decorate|participate;celebrate to;order;forget|기둥을 꽃으로 '장식하다' → decorate A with B
+T|People decorate a tall ____ with flowers and green leaves and dance around it.|pole|recipe;costume;parade;exam|꽃으로 장식하고 그 둘레에서 춤추는 '기둥' → pole
+T|People enjoy ____ dances around the pole.|traditional|possible;tradition;dead;heavy|'전통' 춤 → traditional
+T|Because the sun ____ sets at this time of year in Sweden, people can enjoy the festival all night long.|hardly|hard;always;usually;often|해가 '거의 지지 않아서' 밤새 → hardly. hard는 '열심히'
+T|Because the sun hardly ____ at this time of year, people can enjoy the festival all night long.|sets|burns out;begins;holds;matters|해가 '지다' → set
+T|Many Mexicans believe that once a year ____ people come back home to meet their family.|dead|die;death;died;dying of|명사 people을 꾸미는 형용사 → dead(죽은)
+T|To welcome dead people, Mexicans ____ a festival on November 1 and 2.|hold|set;burn;matter;participate|축제를 '열다' → hold a festival
+T|People set ____ altars in their homes and have big parties in cemeteries.|up|off to;down on;out to;away|set up: 세우다, 차리다
+T|To welcome dead people, they set up ____ in their homes.|altars|exams;parades;seasons;races|집에 차리는 '제단' → altars
+T|People set up altars in their homes and have big parties in ____.|cemeteries|recipes;costumes;exams;statues|죽은 사람을 기리는 '묘지' → cemeteries
+T|In some areas, people dress up like ____ and hold big parades.|skeletons|altars;recipes;fireworks;exams|'해골'처럼 분장하다 → skeletons
+T|Visitors can enjoy ____ winter sports and Alaskan traditional games.|various|vary;dead;variety;possible|'다양한' 겨울 스포츠 → various
+T|People who ____ in this race wear fun costumes.|participate|matter;decorate;symbolize;invite|경주에 '참가하다' → participate in
+T|People who participate in this race wear fun ____ and run with reindeer.|costumes|altars;exams;recipes;poles|재미있는 '의상'을 입다 → costumes
+T|They try to run ____ than reindeer.|faster|fast;fastest;more fast;most fast|than → 비교급 faster
+T|Is it ____ to run faster than reindeer? Not really.|possible|heavy;dead;spicy;possibly|순록보다 빨리 달리는 것이 '가능한' → possible
+T|You can't run faster than reindeer, but it doesn't ____. Everyone is just having fun!|matter|burn;set;order;decorate|이기지 못해도 '중요하지' 않다 → doesn't matter
+T|This year, we ____ Mr. Kumar, a world-famous Indian chef.|invited|decorated;burned;symbolized;participated|요리사를 '초대했다' → invited
+T|Don't miss his cooking class. You can also get his ____ book for free.|recipe|exam;skeleton;altar;costume|요리사의 '조리법' 책 → recipe book
+B|We ____ the Christmas tree with lights and stars.|decorated|participated;celebrated;invited;ordered|트리를 '장식했다' → decorated
+B|How do you ____ your birthday? – I have a party with my friends.|celebrate|decorate;participate;symbolize;burn|생일을 '축하하다' → celebrate
+B|A red heart ____ love.|symbolizes|decorates;participates;invites;celebrates|빨간 하트가 사랑을 '상징하다' → symbolizes
+B|Over 200 students will ____ in the contest.|participate|celebrate;invite;decorate;matter|participate in: ~에 참가하다
+B|Don't play with fire. You can ____ yourself.|burn|order;set;invite;decorate|불장난하면 '데다' → burn yourself
+B|I ____ my friends to dinner, and they all came.|invited|decorated;participated;symbolized;burned|저녁 식사에 '초대했다' → invited
+B|Are you ready to ____? – Yes. I'll have the steak.|order|burn;decorate;invite;matter|스테이크로 할게요 → order(주문하다)
+B|Don't ____ to bring your umbrella. It's going to rain.|forget|remember;invite;matter;order|우산 가져오는 것을 '잊지' 마 → forget
+B|It doesn't ____ if you are late. We can wait.|matter|order;invite;burn;celebrate|늦어도 '중요하지' 않다 → doesn't matter
+B|The sun rises in the east and ____ in the west.|sets|burns;orders;holds;matters|서쪽으로 '진다' → sets
+B|There is a big ____ of King Sejong in Gwanghwamun.|statue|season;recipe;parade;exam|세종대왕 '동상' → statue
+B|We watched the ____ in the night sky. They were so bright.|fireworks|altars;costumes;recipes;poles|밤하늘의 '불꽃놀이' → fireworks
+B|A big ____ with music and dancers passed through the street.|parade|altar;exam;recipe;statue|음악과 춤이 있는 거리 '행진' → parade
+B|I got this cookie ____ from my grandma. You need two eggs and some sugar.|recipe|exam;altar;costume;race|쿠키 만드는 '방법' → recipe
+B|He is a ____ at an Italian restaurant. His pasta is great.|chef|visitor;runner;skeleton;customer|파스타를 만드는 '요리사' → chef
+B|I'm going to wear a ghost ____ on Halloween.|costume|custom;recipe;altar;statue|유령 '의상' → costume. custom은 '관습'
+B|I have to study tonight. I have an important ____ tomorrow.|exam|parade;costume;recipe;altar|내일 중요한 '시험' → exam
+B|She won the 100-meter ____.|race|recipe;altar;costume;season|100미터 '경주' → race
+B|The museum had more than a thousand ____ yesterday.|visitors|visits to;altars;recipes;seasons|천 명이 넘는 '방문객' → visitors
+B|My favorite season is ____. I love to see the first flowers.|spring|winter;fall;season;string|첫 꽃을 보는 계절 → spring(봄)
+B|The dinosaur ____ in the museum is made of real bones.|skeleton|parade;altar;recipe;costume|진짜 뼈로 된 → skeleton(뼈대)
+B|This bag is too ____. I can't lift it.|heavy|light;possible;dead;thin|들 수 없다 → heavy(무거운)
+B|This laptop is so ____ that I can carry it with one hand.|light|heavy;large;dead;seasonal|한 손으로 든다 → light(가벼운)
+B|I can't eat ____ food. My mouth feels like it's on fire.|spicy|sweet;light;dead;seasonal|입에 불이 난 듯하다 → spicy(매운)
+B|Without water, the flowers will be ____ soon.|dead|alive;die;death;spicy|물이 없으면 '죽은' 상태가 된다 → dead(형용사)
+B|Watermelon is a ____ fruit. We usually eat it in summer.|seasonal|giant of;possible;dead;spicy|여름에 먹는 '계절' 과일 → seasonal
+B|Is it ____ to finish this in ten minutes? – No, we need more time.|possible|impossible;important;heavy;traditional|10분에 끝내는 것이 '가능한가' → possible
+B|I was so tired that I could ____ walk.|hardly|hard;easily;always;quickly|너무 피곤해서 '거의' 걷지 못했다 → hardly
+B|I like all sports, ____ soccer. I play it every day.|especially|hardly;never;except;finally|모든 운동 중 '특히' 축구 → especially
+B|Let's go to the park ____. I don't want to go alone.|together|each other;alone;lonely;by myself|혼자 가기 싫으니 '함께' → together
+B|Which do you like ____, pizza or pasta?|better|good;well;very;many|둘 중 어느 것을 '더' → better
+B|I called my cat Coco, but my sister ____ it Milk.|calls|says;tells;speaks;talks|call A B: A를 B라고 부르다
+B|It is important ____ breakfast every day.|to eat|eat;ate;eaten;eats|It ~ to부정사 구문 → to eat
+B|The shop gives cookies to visitors ____ free.|for|in;at;by;with|for free: 무료로
+B|I met my uncle ____ the summer vacation.|during|while;for two;when;until|during + 명사: ~ 동안. while 뒤에는 주어 + 동사가 온다.
+B|He runs ____ faster than his brother.|much|very;so;many;too|비교급을 강조하는 말 → much
+B|We danced all night ____.|long|tall;far;wide;large|all night long: 밤새도록
+B|I'm looking forward to the show! I can't ____!|wait|forget;stand;order;matter|기대된다 → I can't wait!
+B|Kids like to ____ up like ghosts on Halloween.|dress|set;grow;hold;make|dress up like: ~처럼 분장하다
+B|I want to buy a gift, but I don't have any ____.|money|exam;pole;recipe;race|선물을 살 '돈' → money
+W|The fireworks show {{takes place}} in fall. It is ____ in fall.|held|take place = be held (열리다)
+W|The {{huge}} statue is made of stone.|giant;enormous;big|huge = giant (거대한)
+W|A dove {{stands for}} peace. A dove ____ peace.|symbolizes;represents;means|stand for = symbolize (상징하다). 주어가 단수이므로 symbolizes
+W|I will {{take part in}} the race. I will ____ in the race.|participate;compete;run|take part in = participate in (참가하다)
+W|I have a {{test}} tomorrow. I have an ____ tomorrow.|exam;examination|test = exam (시험)
+W|This pizza is {{very tasty}}. It is ____.|delicious;good;yummy|very tasty = delicious (맛있는)
+W|This box is {{hard to lift}}. It is ____.|heavy|들기 어려운 = heavy (무거운)
+W|My bag is {{not heavy}}. It is ____.|light|무겁지 않은 = light (가벼운)
+W|The plant is {{not alive}}. It is ____.|dead|살아 있지 않은 = dead (죽은)
+W|{{We can do it}}. It is ____ to do it.|possible|할 수 있다 = possible (가능한)
+W|I can {{almost not}} hear you. I can ____ hear you.|hardly;barely;scarcely|almost not = hardly (거의 ~ 않다)
+W|It {{is not important}}. It doesn't ____.|matter|중요하지 않다 = not matter
+W|{{The season after winter}} is my favorite. I love ____.|spring|겨울 다음 계절 = spring (봄)
+W|He {{cooks in a restaurant for his job}}. He is a ____.|chef;cook|요리하는 사람 = chef (요리사)
+W|We {{asked him to come}} to the party. We ____ him to the party.|invited|와 달라고 하다 = invite (초대하다). 과거이므로 invited
+W|They {{put flowers on}} the wall to make it look nice. They ____ the wall with flowers.|decorated|예쁘게 꾸미다 = decorate (장식하다). 과거이므로 decorated
+W|We {{had a party for}} her birthday. We ____ her birthday.|celebrated|파티를 열어 축하하다 = celebrate. 과거이므로 celebrated
+W|I {{don't remember}} his name. I ____ his name.|forgot;forget|기억하지 못하다 = forget (잊다)
+W|{{Let me have}} a pizza, please. I'd like to ____ a pizza, please.|order;have;get|식당에서 달라고 하다 = order (주문하다)
+W|I got the book {{without paying}}. I got the book for ____.|free;nothing|돈을 내지 않고 = for free (무료로)
+W|This kimchi is {{hot like red pepper}}. It is ____.|spicy|고추처럼 매운 = spicy
+W|People put {{special clothes for the festival}} on. They wore ____.|costumes;costume|축제 때 입는 옷 = costumes (의상)
+W|I like fruit, {{and more than any other fruit}}, I like apples. I like fruit, ____ apples.|especially;particularly|무엇보다 = especially (특히)
+W|This dance is {{hundreds of years old}}. It is a ____ dance.|traditional;old|오래 이어져 온 = traditional (전통적인)
+W|There are {{different kinds of}} games. There are ____ games.|various;diverse;many|different kinds of = various (다양한)
+W|We walked {{with each other}}. We walked ____.|together|서로 같이 = together (함께)
+W|They {{put up}} a tent. They ____ up a tent.|set|put up = set up (세우다). 과거형도 set
+W|The paper {{was on fire}}. The paper was ____.|burning|불타고 있다 = be burning
+W|The sun {{went down}}. The sun ____.|set|해가 지다 = set. 과거형도 set
+W|{{The name of our dog is}} Max. We ____ our dog Max.|call;named;name;called|~라고 부르다 = call
+W|The festival {{starts}} on Friday.|begins;opens|start = begin. 주어가 단수이므로 begins
+W|I like the red one {{more}}. I like the red one ____.|better|like ~ more = like ~ better (더 좋아하다)
+W|We {{had a good time at}} the festival. We ____ the festival.|enjoyed;loved;liked|좋은 시간을 보내다 = enjoy (즐기다). 과거이므로 enjoyed
+W|She told me {{how to cook the soup}}. She gave me the ____.|recipe|요리하는 방법 = recipe (조리법)
+W|{{People who came to see the park}} were happy. The ____ were happy.|visitors;tourists;guests|찾아온 사람들 = visitors (방문객)
+W|I {{haven't eaten anything today}}. I'm very ____.|hungry|아무것도 안 먹었다 = hungry (배고픈)
+W|{{Not at all.}} It is not heavy at ____.|all|전혀 ~ 아니다 = not ~ at all
+W|He is a singer {{known all over the world}}. He is ____ famous.|world;internationally|세계적으로 유명한 = world-famous
+W|We {{met them with a smile when they arrived}}. We ____ them.|welcomed;greeted|반갑게 맞이하다 = welcome (환영하다). 과거이므로 welcomed
+W|{{I didn't expect it at all!}} What a ____!|surprise|What a surprise! = 정말 놀랐어!
+W|This {{part of the country}} is famous for apples. This ____ is famous for apples.|area;region;place|나라의 한 부분 = area (지역)
+W|I can {{go over the snow on long boards}}. I can ____.|ski|눈 위를 타다 = ski (스키를 타다)
+W|He has a {{running contest}} tomorrow. He has a ____ tomorrow.|race;marathon|달리기 시합 = race (경주)
+W|It {{rained the whole night}}. It rained all night ____.|long|the whole night = all night long (밤새도록)
+W|{{Hundreds of}} people came. ____ people came.|many|hundreds of = many (아주 많은)
+W|The {{figure made of stone}} is beautiful. The ____ is beautiful.|statue;sculpture|돌로 만든 형상 = statue (조각상)
+W|{{Every year}}, they hold a festival. They hold a festival ____ a year.|once|every year = once a year (일 년에 한 번)
+W|People {{walked down the street with music for the festival}}. There was a ____.|parade|거리 행진 = parade
+W|I'm {{not hungry any more}}. I'm ____.|full|배고프지 않은 = full (배부른)
+W|I stayed there {{up to}} 9 p.m. I stayed there ____ 9 p.m.|until;till|up to = until (~까지)

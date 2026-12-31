@@ -1,0 +1,234 @@
+#title Lesson 5|Think like Sherlock Holmes!
+#not eyewitness visitor guard janitor owner suspect criminal
+#not catch throw touch
+V|throw|v|to send something through the air with your hand|던지다|to hold something in your hand and not let it go
+V|catch|v|to stop and hold a person or a thing that is moving|잡다|to let a person or a thing that is moving go away
+V|remember|v|to keep something in your mind|기억하다|to lose something from your mind
+V|understand|v|to know what something means|이해하다|to not know what something means
+V|touch|v|to put your hand on something|만지다|to look at something without using your hand
+V|feed|v|to give food to a person or an animal|먹이를 주다|to take food away from a person or an animal
+V|damage|v|to make something bad or broken|손상시키다|to make something broken good again
+V|bring|v|to take something with you to a place|가져오다|to leave something at home when you go to a place
+V|follow|v|to go behind someone|따라가다|to go in front of someone
+V|sell|v|to give something to someone for money|팔다|to get something from someone by paying money
+V|find|v|to see or get something that you were looking for|찾다|to lose something that you had
+V|stand|v|to be on your feet|서 있다|to be on a chair or on the floor with your legs bent
+V|steal|v|to take something that is not yours without asking|훔치다|to give something that is yours to someone who asks
+V|eyewitness|n|a person who saw a crime or an accident happen|목격자|a person who heard about a crime but did not see it
+V|criminal|n|a person who did something against the law|범인|a person who catches people who break the law
+V|suspect|n|a person who may be the one who did a crime|용의자|a person who surely has nothing to do with a crime
+V|visitor|n|a person who comes to see a place or a person|방문객|a person who lives and works in the same place every day
+V|janitor|n|a person whose job is to clean and take care of a building|건물 관리인|a person whose job is to design and draw a building
+V|guard|n|a person whose job is to keep a place or a person safe|경비원|a person whose job is to put a place or a person in danger
+V|owner|n|a person who has something, such as a shop or a dog|주인|a person who borrows something, such as a shop or a dog
+V|wheelchair|n|a chair with wheels for a person who cannot walk well|휠체어|a chair without wheels for a person who cannot walk well
+V|wig|n|hair that is not real and that you wear on your head|가발|hair that is real and grows on your head
+V|crime|n|something bad that a person does against the law|범죄|something good that a person does to follow the law
+V|scene|n|the place where something happened|현장|the time when something will happen
+V|piece|n|a part of something|조각|the whole of something, with no part missing
+V|bakery|n|a place where bread and cakes are made and sold|빵집|a place where meat and fish are cut and sold
+V|information|n|facts about someone or something|정보|a false story about someone or something
+V|painting|n|a picture that someone made with paint|그림|a picture that someone took with a camera
+V|rule|n|something that tells you what you must or must not do|규칙|something that you can do or not do as you like
+V|sign|n|a board with words or a picture that gives information or a warning|표지판|a board with no words or picture on it
+V|trash|n|things that you throw away because you do not need them|쓰레기|things that you keep because you need them
+V|gray|adj|having the color between black and white|회색의|having the color between red and yellow
+V|dark|adj|having little or no light|어두운|having a lot of light
+V|tall|adj|having a long distance from the feet to the head|키가 큰|having a short distance from the feet to the head
+V|different|adj|not the same|다른|just the same
+V|dangerous|adj|able to hurt you|위험한|not able to hurt you
+V|clearly|adv|in a way that is easy to see, hear, or remember|분명하게|in a way that is hard to see, hear, or remember
+V|suddenly|adv|quickly, when you do not expect it|갑자기|slowly, just when you expect it
+V|inside|adv|in a building or a room|안에|out of a building or a room
+V|terribly|adv|very much, often used when you say sorry|몹시, 대단히|only a little, often used when you say sorry
+V|only|adv|no more than|오직, 단지|a lot more than
+Y|throw threw thrown;catch caught caught;run ran run;fall fell fallen;speak spoke spoken;find found found;sell sold sold;stand stood stood;understand understood understood;bring brought brought;feed fed fed;steal stole stolen;think thought thought;tell told told;say said said;want wanted wanted;drop dropped dropped;look looked looked;use used used;touch touched touched;carry carried carried;hide hid hidden;keep kept kept;know knew known;leave left left;stop stopped stopped
+K|유의어|big - large;trash - garbage;sick - ill;quick - fast;shout - yell;present - gift;store - shop;hurt - injure
+K|반의어|remember - forget;tall - short;dark - bright;inside - outside;buy - sell;throw - catch;different - same;turn on - turn off;dangerous - safe;front - back
+K|형용사 - 부사|clear - clearly;sudden - suddenly;terrible - terribly;quick - quickly;loud - loudly;careful - carefully;quiet - quietly
+K|동사 - 사람|visit - visitor;own - owner;bake - baker;paint - painter;speak - speaker;sell - seller;sing - singer
+K|원급 - 비교급|tall - taller;fast - faster;old - older;big - bigger;dark - darker;easy - easier
+K|원형 - 과거형|throw - threw;catch - caught;run - ran;find - found;stand - stood;speak - spoke;bring - brought
+K|단수 - 복수|eyewitness - eyewitnesses;child - children;man - men;knife - knives;story - stories;foot - feet
+P|Someone ____ a cake at the painting last Saturday.|threw|thrown;throwed;throws;through|last Saturday → 과거. throw - threw - thrown에서 과거형은 threw
+P|I ran after him, but I couldn't ____ him.|catch|caught;catched;catching;catches|couldn't + 동사원형 → catch
+P|The wig ____ off his head when he was running away.|fell|fall;fallen;felt;falled|과거의 일 → fell. fall - fell - fallen. felt는 feel(느끼다)의 과거형이다.
+P|She ____ to him in Spanish, but he didn't understand her.|spoke|spoken;speaked;speaks;speak|뒤에 didn't가 있으므로 과거 → spoke
+P|We ____ only one cake that day.|sold|selled;sell;sale;solded|that day → 과거. sell - sold - sold
+P|The police have already ____ the criminal.|found|find;finded;founded;finding|have + p.p. → find - found - found
+P|The old man ____ in front of a wheelchair an hour ago.|stood|standed;stand;stands;stooded|an hour ago → 과거. stand - stood - stood
+P|My bike was ____ last night. I can't find it anywhere.|stolen|stole;steal;stealed;stealing|was + p.p. → steal - stole - stolen (도둑맞았다)
+G|I was ____ at the painting when someone threw a cake.|looking|look;looked;lookking;looks|was + v-ing → looking (보고 있었다)
+G|A man was ____ away from the museum.|running|runing;run;ran;runs|was + v-ing → running (n을 한 번 더)
+G|Stop ____ trash on the street.|throwing|throw;threw;throwwing;to throwing|stop + v-ing: ~하는 것을 멈추다
+G|He is ____ behind the door now.|hiding|hideing;hidding;hide;hid|is + v-ing → hide는 e를 빼고 hiding
+S|There were {{pieces}} of cake all over the painting.|bits|plates;boxes;prices;peaks|piece = bit (조각)
+S|I'm {{terribly}} sorry. I'll turn off my phone.|very|hardly;clearly;rarely;almost|terribly = very (매우, 몹시)
+S|You must not {{damage}} the paintings.|harm|move;sell;hang;copy|damage = harm (손상시키다)
+S|Do not throw {{trash}} at the animals.|garbage|stones;food;toys;water|trash = garbage (쓰레기)
+S|{{In fact}}, the old man was not old.|Actually|Suddenly;Finally;For example;Luckily|in fact = actually (사실은)
+S|The young man {{ran away}} from the guard.|escaped|came near;asked for help;learned;followed|run away = escape (도망치다)
+S|I {{ran after}} him, but he was faster than me.|chased|passed;met;called;waited for|run after = chase (뒤쫓다)
+S|Who is the {{owner}} of this wallet?|person who has|person who lost;person who made;person who stole;person who found|owner = 가지고 있는 사람 (주인)
+S|She {{turned around}} and saw an old man.|looked back|sat down;walked away;stood still;ran fast|turn around = look back (돌아보다)
+S|{{May}} I take a picture of it?|Can|Must;Will;Should;Do|May I ~? = Can I ~? (허락을 구하는 말)
+S|You {{must not}} eat snacks in class.|can't|don't have to;may;want to;don't need to|must not = can't (~하면 안 된다). don't have to는 '~할 필요가 없다'이다.
+S|I remember the man {{clearly}}.|very well|a little;in a hurry;by chance;for a long time|clearly = very well (분명하게, 아주 잘)
+S|{{Everybody}}, look over here, please.|Everyone|Someone;No one;Anyone;Somebody|everybody = everyone (모두)
+S|The guard {{found}} a cake box under the chair.|discovered|hid;dropped;opened;threw|find = discover (발견하다)
+S|The tour guide {{told}} us about the paintings.|talked to|heard;looked at;wrote to;asked|tell = talk to (말해 주다)
+S|{{Lastly}}, you must not touch the animals.|Finally|Firstly;Usually;Recently;Quickly|lastly = finally (마지막으로)
+S|I have a lot of {{information}} about the suspects.|facts|questions;friends;photos;feelings|information = facts (정보, 사실)
+S|There was a wheelchair {{near}} the painting.|close to|far from;in front of;under;behind|near = close to (가까이에)
+S|He is {{about}} 170 cm tall.|around|exactly;only;over;under|about + 숫자 = around (약, 대략)
+S|The {{big}} dog scared the little boy.|large|smart;loud;brave;thin|big = large (큰)
+S|Did you {{understand}} the story?|get|write;believe;enjoy;forget|여기서 get = understand (이해하다)
+S|The room was {{silent}} after the crime.|quiet|dark;dirty;crowded;cold|silent = quiet (조용한)
+S|The police {{looked for}} the wig in the park.|searched for|looked after;looked at;picked up;put on|look for = search for (찾다). look after는 '돌보다'
+S|My brother was {{sick}} yesterday.|ill|sad;busy;late;angry|sick = ill (아픈)
+S|We'll {{move on to}} the next painting.|go to|go back to;take away;stop at;stay at|move on to = go to (~로 넘어가다)
+S|He {{shouted}} at the man in the street.|yelled|smiled;pointed;whispered;waved|shout = yell (소리치다)
+S|What {{happened}} at the museum last night?|took place|was open;was missing;was stolen;came back|happen = take place (일어나다)
+S|The detective is very {{smart}}.|clever|famous;careless;honest;lazy|smart = clever (똑똑한)
+S|{{Maybe}} he is the criminal.|Perhaps|Surely;Never;Clearly;Always|maybe = perhaps (아마도)
+S|The guard {{shut}} the door quickly.|closed|locked;opened;pushed;knocked on|shut = close (닫다)
+A|Please {{turn off}} your phone here.|turn on|turn down;turn around;turn left;turn up|turn off(끄다) ↔ turn on(켜다). turn down은 '소리를 줄이다'
+A|It's a little {{dark}} in this room.|bright|cold;heavy;quiet;deep|dark(어두운) ↔ bright(밝은)
+A|The suspect was a {{tall}} man.|short|long;young;thin;weak|tall(키가 큰) ↔ short(키가 작은)
+A|You must not run {{inside}} the museum.|outside|beside;behind;near;in front of|inside(안에서) ↔ outside(밖에서)
+A|They {{sold}} ten cakes yesterday.|bought|baked;ate;served;showed|sell(팔다) ↔ buy(사다)
+A|It is {{dangerous}} to feed this animal.|safe|difficult;important;sick;useful|dangerous(위험한) ↔ safe(안전한)
+A|The two paintings are {{different}}.|the same|famous;beautiful;expensive;far|different(다른) ↔ the same(같은)
+A|I {{remember}} his face clearly.|forget|know;draw;miss;like|remember(기억하다) ↔ forget(잊다). miss는 '그리워하다, 놓치다'
+A|He {{lost}} his bag at the museum.|found|left;bought;opened;carried|lose(잃어버리다) ↔ find(찾다)
+A|He was the {{fastest}} runner in the class.|slowest|strongest;latest;tallest;youngest|fast(빠른) ↔ slow(느린)
+A|She has {{straight}} hair.|curly|short;blond;long;thick|straight(곧은) ↔ curly(곱슬곱슬한)
+A|He wanted the {{smallest}} cake.|biggest|sweetest;cheapest;freshest;newest|small(작은) ↔ big(큰)
+A|Please {{sit down}} here.|stand up|lie down;calm down;look up;slow down|sit down(앉다) ↔ stand up(일어서다)
+A|He told me the {{truth}} about the crime.|lie|story;fact;reason;secret|truth(진실) ↔ lie(거짓말)
+A|The museum is {{near}} my house.|far from|next to;behind;in front of;across from|near(가까운) ↔ far from(먼)
+A|The guard was very {{careful}}.|careless|kind;busy;quiet;brave|careful(조심스러운) ↔ careless(부주의한)
+A|The bag was too {{heavy}} for me.|light|thick;large;dark;expensive|heavy(무거운) ↔ light(가벼운)
+A|He {{pushed}} the wheelchair.|pulled|stopped;followed;carried;fixed|push(밀다) ↔ pull(당기다)
+A|The answer was {{wrong}}.|right|easy;long;strange;left|wrong(틀린) ↔ right(맞는)
+A|There was {{nothing}} in the box.|something|no one;anyone;somewhere;anywhere|nothing(아무것도 없음) ↔ something(무언가)
+T|Last Saturday, someone ____ a cake at the painting.|threw|caught;fed;followed;remembered|케이크를 '던졌다' → threw
+T|There were four ____. They saw everything.|eyewitnesses|criminals;owners;wigs;bakeries|모든 것을 본 사람들 → eyewitnesses(목격자)
+T|Read the following, and find the ____.|criminal|visitor;guard;janitor;owner|글을 읽고 '범인'을 찾아라 → criminal
+T|I turned ____ and saw an old man.|around|away from;on;off;into|turn around: 돌아보다
+T|He was ____ in front of a wheelchair.|standing|falling off;throwing;touching;feeding|휠체어 앞에 '서 있었다' → standing
+T|I'm about 170 cm tall, and he was a little ____ than me.|taller|tall;tallest;more tall;short|than이 있으므로 비교급 → taller
+T|An old man with gray hair was running ____.|away|for;into;at;down on|run away: 도망치다
+T|Something fell ____ his head. It was his wig.|off|on;up;into;for|fall off: ~에서 떨어지다
+T|It was not real hair. It was his ____.|wig|hat;scarf;mask;beard|진짜 머리가 아닌 것 → wig(가발)
+T|I ran ____ him, but I couldn't catch him.|after|away;off;out;over|run after: ~를 뒤쫓다
+T|In ____, the old man was not old. He was a young man.|fact|true;front;case;time|in fact: 사실은
+T|I went to the crime ____, and there were pieces of cake.|scene|sign;rule;trash;piece|crime scene: 범죄 현장
+T|There were ____ of cake all over the painting.|pieces|prices;pairs;cups;sheets|케이크 '조각들' → pieces
+T|I found a cake box ____ to the wheelchair.|next|beside;front;behind;under|next to: ~ 옆에. beside와 behind는 to 없이 쓴다.
+T|I spoke to him in Spanish, but he didn't ____ me.|understand|remember;follow;catch;touch|스페인어를 '이해하지' 못했다 → understand
+T|We had a lot of different cakes, but he just wanted the ____ one.|smallest|small;smaller than;most small;little of|the + 최상급 → smallest
+T|We sold only one cake that day, so I ____ him clearly.|remember|forget;damage;throw;sell|하나만 팔아서 그를 분명히 '기억한다' → remember
+T|Now, look at the information about the ____. One of them threw the cake.|suspects|janitors;guards;paintings;rules|범인일 수 있는 사람들 → suspects(용의자)
+T|Excuse me, but you ____ not talk on the phone here.|must|have;need;are;been|must not: ~하면 안 된다
+T|I'm ____ sorry. I'll turn off my phone.|terribly|terrible;clearly;usually;hardly|'정말' 죄송합니다 → terribly. terrible은 형용사이다.
+T|You don't ____ to. Texting is OK.|have|must;can;may;should|don't have to: ~할 필요가 없다
+T|May I touch this golden bear? – No, you ____ not.|may|do;are;will;have|May I ~? → No, you may not.
+T|Look at that ____. You must not run inside the museum.|sign|scene;song;size;sight|안내가 적힌 '표지판' → sign
+T|Only ____ water is OK in the museum.|bottled|broken;boring;boiling;bottom|'병에 든' 물 → bottled water
+T|You may take a picture, but you must not use the ____.|flash|rule;sign;sale;trash|사진 찍을 때 쓰면 안 되는 것 → flash
+T|Using the flash can ____ paintings.|damage|help;clean;feed;hang|플래시는 그림을 '손상시킬' 수 있다 → damage
+T|We'll move ____ to Monet's paintings next.|on|off;out;up;in|move on to: ~로 넘어가다
+T|First, do not ____ the animals. They have their own food.|feed|touch;follow;catch;draw|먹이를 '주지' 마세요 → feed
+T|Second, you must not throw ____ at the animals.|trash|trust;track;truth;trail|동물에게 '쓰레기'를 던지지 마라 → trash
+T|May I ____ my dog to the store? – No. Pets are not OK here.|bring|feed;buy;sell;remember|개를 '데려와도' 될까요? → bring
+B|The police asked the ____ many questions because she saw the accident.|eyewitness|criminal;baker;owner;driver's license|사고를 본 사람 → eyewitness(목격자)
+B|The man stole a car. He is a ____.|criminal|guard;visitor;janitor;detective|차를 훔친 사람 → criminal(범죄자)
+B|Two ____ stand at the gate of the bank to keep it safe.|guards|suspects;visitors;thieves;criminals|은행을 지키는 사람 → guards(경비원)
+B|The ____ cleans the school building every evening.|janitor|principal;student;visitor;guard dog|건물을 청소하는 사람 → janitor
+B|I found a cute dog and took it back to its ____.|owner|visitor;suspect;enemy;eyewitness|개를 '주인'에게 돌려주었다 → owner
+B|The actor has no hair, so he wears a ____ on stage.|wig|sign;ring;belt;glove|머리카락이 없어서 쓰는 것 → wig(가발)
+B|My grandfather broke his leg, so he uses a ____.|wheelchair|bicycle;ladder;shopping cart;car seat|다리를 다쳐서 쓰는 것 → wheelchair
+B|Mom bought fresh bread at the ____.|bakery|bookstore;library;museum;bank|빵을 사는 곳 → bakery
+B|Do you want another ____ of pizza?|piece|cup;glass;pair;bottle|a piece of pizza: 피자 한 조각
+B|The boy ____ a stone into the lake.|threw|caught;fed;wore;drank|돌을 호수로 '던졌다' → threw
+B|The dog jumped up and ____ the ball in its mouth.|caught|threw;sold;damaged;fed|공을 입으로 '잡았다' → caught
+B|Don't ____ the wall. The paint is still wet.|touch|remember;feed;bring;follow|페인트가 안 말랐으니 '만지지' 마라 → touch
+B|I ____ my cat twice a day. She likes fish.|feed|eat;teach;find;follow|고양이에게 '먹이를 준다' → feed
+B|The heavy rain ____ many houses in the town.|damaged|remembered;followed;sold;cleaned|폭우가 집을 '망가뜨렸다' → damaged
+B|I can't ____ her name. What was it?|remember|forget;understand;speak;bring|이름이 '기억나지' 않는다 → remember
+B|His English was too fast, so I couldn't ____ him.|understand|remember;catch up;sell;touch|너무 빨라서 '이해하지' 못했다 → understand
+B|Please ____ your umbrella tomorrow. It's going to rain.|bring|sell;throw;forget;break|우산을 '가져와라' → bring
+B|Please ____ me. I'll show you the way to the bus stop.|follow|catch;throw;forget;sell|길을 알려 줄 테니 '따라오세요' → follow
+B|Someone ____ my phone from my bag on the subway.|stole|sold;gave;lent;found|가방에서 전화기를 '훔쳐 갔다' → stole
+B|I need more ____ about the school trip. When does it start?|information|trash;crime;damage;painting|여행에 대한 '정보' → information
+B|One of our class ____ is "Don't be late."|rules|crimes;scenes;signs of rain;owners|우리 반 '규칙' → rules
+B|The ____ says "No Swimming." It's too deep here.|sign|scene;crime;wig;piece|'수영 금지'라고 적힌 것 → sign(표지판)
+B|Put your ____ in the trash can, not on the street.|garbage|clothes;homework;money;umbrella|쓰레기통에 넣는 것 → garbage(쓰레기)
+B|It's too ____ to read here. Turn on the light.|dark|bright;loud;clean;light|'어두워서' 읽을 수 없다 → dark
+B|Speak ____, please. I can't hear you well.|clearly|quietly;secretly;rarely;badly|'분명하게' 말해 주세요 → clearly
+B|I was watching TV, and ____ the lights went out.|suddenly|usually;clearly;always;slowly|'갑자기' 불이 나갔다 → suddenly
+B|It's raining. Let's go ____ the house.|inside|outside;under;over;behind|비가 오니 '안으로' → inside
+B|My hair is black, and my grandfather's hair is ____.|gray|gold;curly;short;tall|할아버지의 '흰머리가 섞인' 머리 → gray
+B|My two sisters look very ____. One is tall and the other is short.|different|same;similar;alike;equal|한 명은 크고 한 명은 작다 → different(다른)
+B|Mount Everest is the ____ mountain in the world.|highest|higher;high;most high;tallest than|the + 최상급 → highest
+B|A cheetah is ____ than a lion.|faster|fast;fastest;more fast;the fastest|than → 비교급 faster
+B|Don't swim here. It is ____.|dangerous|safe;helpful;careful;clear|수영하면 안 된다 → dangerous(위험한)
+B|Can you turn ____ the TV? I have to study.|off|out;after;around;into|turn off: 끄다
+B|This famous ____ by Van Gogh is worth a lot of money.|painting|song;movie;crime;book cover|반 고흐가 그린 '그림' → painting
+B|There are many ____ at the zoo on weekends.|visitors|suspects;crimes;criminals;signs of life|주말에 동물원에 오는 '방문객' → visitors
+B|The detective went to the crime ____ and looked for clues.|scene|screen;science;sense;season|crime scene: 범죄 현장
+B|My grandmother ____ vegetables at the market. People like to buy them.|sells|buys;steals;throws;damages|시장에서 채소를 '판다' → sells
+B|You must wash your hands ____ you eat.|before|after;during;until;while|먹기 '전에' 손을 씻는다 → before
+B|She ran to the bus stop, ____ she missed the bus.|but|so;because;or;if|달렸지만 놓쳤다 → but
+B|I have ____ one brother. I don't have any sisters.|only|also;even;almost;already|'오직' 한 명 → only
+W|He is a very {{smart}} detective.|clever;bright;intelligent;wise|smart = clever (똑똑한)
+W|Don't throw {{garbage}} on the street.|trash;rubbish;waste;litter|garbage = trash (쓰레기)
+W|The sun can {{harm}} old paintings.|damage;hurt;ruin;spoil|harm = damage (손상시키다)
+W|There is a {{bit}} of cake on the table.|piece;slice;part|bit = piece (조각)
+W|I'm {{very}} sorry for being late.|terribly;so;really;truly;extremely|very = terribly (몹시)
+W|The museum is {{close to}} the park.|near;by;beside|close to = near (가까이에)
+W|{{Everyone}}, look at this painting.|everybody;all|everyone = everybody (모두)
+W|{{Finally}}, don't feed the animals.|lastly;last|finally = lastly (마지막으로)
+W|{{The person who has}} this shop is kind. The shop ____ is kind.|owner;keeper|the person who has the shop = owner (주인)
+W|We need more {{facts}} about the man.|information;info;details;data|facts = information (정보)
+W|I {{have}} his name {{in my mind}}. I ____ his name.|remember;recall;know|have in mind = remember (기억하다)
+W|I don't {{know what this word means}}. I don't ____ this word.|understand;know;get|know what it means = understand (이해하다)
+W|Please don't {{put your hand on}} the glass.|touch;feel|put your hand on = touch (만지다)
+W|He {{gives food to}} the ducks every day.|feeds;feed|give food to = feed. 주어가 He이므로 feeds
+W|The two bags are {{not the same}}.|different;unlike|not the same = different (다른)
+W|This river is {{not safe}} for children.|dangerous;unsafe;risky|not safe = dangerous (위험한)
+W|There is {{little light}} in the room. The room is ____.|dark;dim|little light = dark (어두운)
+W|He is wearing {{hair that is not real}}. It is a ____.|wig;hairpiece|진짜가 아닌 머리 = wig (가발)
+W|We buy bread at the {{bread shop}}.|bakery;baker's|bread shop = bakery (빵집)
+W|A {{person who saw the crime}} called the police.|eyewitness;witness|범죄를 본 사람 = eyewitness (목격자)
+W|The police caught {{the man who did the crime}}. They caught the ____.|criminal;thief;robber;crook|범죄를 저지른 사람 = criminal (범인)
+W|The {{people who come to see the museum}} must follow the rules.|visitors;tourists;guests;visitor|보러 오는 사람들 = visitors (방문객)
+W|Look at the {{picture made with paint}}.|painting;picture;drawing;artwork|물감으로 그린 것 = painting (그림)
+W|The door is {{shut}}.|closed;close|shut = closed (닫힌)
+W|I saw him {{very well}}, so I remember him ____.|clearly;well|very well = clearly (분명하게)
+W|My father is {{not short}}. He is 185 cm.|tall;big|not short = tall (키가 큰)
+W|{{Take}} your lunch {{with you}} tomorrow. ____ your lunch tomorrow.|bring;take;pack|take with you = bring (가져오다)
+W|The cat {{went behind}} me all the way home. It ____ me home.|followed;follow|go behind = follow (따라가다). 과거이므로 followed
+W|The thief {{escaped}} from the police. He ran ____.|away;off|escape = run away (도망치다)
+W|The {{bad man took my bag without asking}}. He ____ my bag.|stole;took;steal|묻지 않고 가져가다 = steal (훔치다). 과거형 stole
+W|I {{discovered}} a box under the bed.|found;saw;noticed;find|discover = find (발견하다). 과거이므로 found
+W|She {{gives us flowers for money}}. She ____ flowers.|sells;sell|돈을 받고 주다 = sell. 주어가 She이므로 sells
+W|{{Perhaps}} he is telling a lie.|maybe;possibly;probably|perhaps = maybe (아마도)
+W|He is a {{fast}} runner.|quick;speedy;swift|fast = quick (빠른)
+W|Your new car is very {{large}}.|big;huge;giant;great|large = big (큰)
+W|She was {{ill}} last week.|sick;unwell|ill = sick (아픈)
+W|{{Is it OK if I}} use your pen? ____ I use your pen?|may;can;could|Is it OK if I ~? = May I ~? (허락)
+W|{{You can't}} run here. You ____ not run here.|must;may;can;should|can't = must not (~하면 안 된다)
+W|The man {{yelled}} at the dog.|shouted;screamed;cried;shout|yell = shout (소리치다). 과거이므로 shouted
+W|This is a new {{store}} in our town.|shop;market|store = shop (가게)
+W|Please {{speak}} more slowly.|talk|speak = talk (말하다)
+W|The accident {{took place}} at noon.|happened;occurred;happen|take place = happen (일어나다)
+W|He is {{around}} fifty years old.|about;almost;nearly;roughly|around = about (약, 대략)
+W|The library was very {{silent}}.|quiet;calm;still;peaceful|silent = quiet (조용한)
+W|He put the {{board with "No Parking" on it}} next to the gate. It is a ____.|sign;notice|안내가 적힌 판 = sign (표지판)
+W|The students must {{do what the teacher says}}. They must ____ the rules.|follow;keep;obey|규칙대로 하다 = follow the rules
+W|He {{was on his feet}} for an hour. He ____ for an hour.|stood;stand|be on one's feet = stand (서 있다). 과거형 stood
+W|{{All at once}}, it began to rain.|suddenly;abruptly|all at once = suddenly (갑자기)
+W|{{Actually}}, he is not old. In ____, he is not old.|fact;reality;truth|actually = in fact (사실은)
+W|The car is {{not outside the garage}}. It is ____ the garage.|inside;in;within|not outside = inside (안에)

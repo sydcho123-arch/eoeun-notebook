@@ -1,0 +1,238 @@
+#title Lesson 8|Time Travel
+#not whisper shout
+#not terrified scared shocked
+#not huge
+#not path
+#not instruction
+V|whisper|v|to speak in a very quiet voice|속삭이다|to speak in a very loud voice
+V|appear|v|to begin to be seen|나타나다|to stop being seen
+V|stare|v|to look at someone or something for a long time|빤히 바라보다|to look away from someone or something quickly
+V|breathe|v|to take air in and out of your body|숨 쉬다|to take food into your body
+V|panic|v|to suddenly be so afraid that you can't think clearly|겁에 질려 허둥대다|to stay so calm that you can think clearly
+V|follow|v|to do what someone tells you to do|(지시를) 따르다|to do the opposite of what someone tells you to do
+V|shout|v|to speak in a very loud voice|소리치다|to speak in a very quiet voice
+V|touch|v|to put your hand on something|만지다|to keep your hand away from something
+V|cause|v|to make something happen|일으키다, 야기하다|to stop something from happening
+V|return|v|to come back to a place|돌아오다|to leave a place for the first time
+V|explain|v|to tell someone about something clearly|설명하다|to hide something from someone
+V|name|v|to say what something is called|이름을 대다|to forget what something is called
+V|kill|v|to make something die|죽이다|to help something stay alive
+V|founder|n|a person who starts a company or a group|설립자|a person who buys things from a company or a group
+V|president|n|the leader of a country|대통령|the youngest person in a country
+V|instruction|n|words that tell you what to do or how to do it|지시, 설명|words that tell you a joke to make you laugh
+V|path|n|a narrow way that people walk on|길, 오솔길|a wide river that people swim in
+V|mud|n|soft, wet earth|진흙|hard, dry rock
+V|roar|n|a loud, deep sound made by a big wild animal|으르렁거리는 소리|a soft, high sound made by a small bird
+V|accident|n|something bad that happens without being planned|사고, 우연|something good that happens after a lot of planning
+V|jungle|n|a hot place with a lot of trees and plants growing close together|정글|a cold place with a lot of snow and no plants
+V|dinosaur|n|a kind of animal that lived millions of years ago|공룡|a kind of animal that people keep at home these days
+V|fog|n|thick cloud near the ground that is hard to see through|안개|clear air near the ground that is easy to see through
+V|silence|n|a time when there is no sound|침묵, 고요|a time when there is a lot of noise
+V|machine|n|a thing with moving parts that does a job|기계|a living thing that eats and grows
+V|guide|n|a person who shows travelers around a place|안내원|a person who drives travelers away from a place
+V|sign|n|a board with words or pictures that gives information|표지판, 간판|a box with toys or candies that you give to children
+V|moment|n|a very short time|순간|a very long time
+V|office|n|a room or a building where people work|사무실|a room or a building where people sleep on a trip
+V|fool|n|a person who is not wise|바보|a person who is very wise
+V|butterfly|n|an insect with four large, colorful wings|나비|an insect with eight legs and no wings
+V|foolish|adj|not wise|어리석은|very wise
+V|calm|adj|not angry, worried, or excited|침착한|very angry, worried, or excited
+V|terrified|adj|very afraid|몹시 무서워하는|not afraid at all
+V|confused|adj|not able to understand what is happening|혼란스러운|able to understand everything that is happening
+V|shocked|adj|very surprised by something bad|충격을 받은|not surprised at all by something bad
+V|unthinkable|adj|impossible to imagine|상상도 할 수 없는|very easy to imagine
+V|slowly|adv|not fast|천천히|very fast
+V|suddenly|adv|quickly, when no one expects it|갑자기|slowly, just as everyone expected
+V|safely|adv|without being hurt or in danger|안전하게|after being hurt or in danger
+V|quietly|adv|without making much noise|조용히|with a lot of noise
+Y|see saw seen;sit sat sat;feel felt felt;run ran run;hear heard heard;leave left left;find found found;put put put;begin began begun;take took taken;say said said;stop stopped stopped;shout shouted shouted;whisper whispered whispered;stare stared stared;appear appeared appeared;walk walked walked;touch touched touched;get got gotten;break broke broken;come came come;cover covered covered;breathe breathed breathed;hide hid hidden;hurry hurried hurried
+K|유의어|terrified - scared;huge - very big;shout - yell;appear - show up;foolish - silly;return - come back;start - begin;path - way
+K|반의어|whisper - shout;appear - disappear;foolish - wise;slowly - quickly;quiet - noisy;safe - dangerous;future - past;inside - outside
+K|형용사 - 부사|slow - slowly;angry - angrily;quiet - quietly;sudden - suddenly;safe - safely;final - finally;careful - carefully
+K|명사 - 형용사|fool - foolish;danger - dangerous;fog - foggy;mud - muddy;luck - lucky;hunger - hungry;anger - angry
+K|동사 - 명사|instruct - instruction;explain - explanation;appear - appearance;decide - decision;breathe - breath;move - movement
+K|동사 - 사람|travel - traveler;found - founder;lead - leader;win - winner;visit - visitor;drive - driver
+K|원형 - 과거형|sit - sat;feel - felt;leave - left;find - found;hear - heard;run - ran
+K|단수 - 복수|butterfly - butterflies;foot - feet;country - countries;leaf - leaves;story - stories;shoe - shoes
+P|Eckels ____ down and closed his eyes.|sat|sit;sitted;sitting;seat|closed와 같은 과거 → sit - sat - sat
+P|He ____ the machine moving under his feet a minute ago.|felt|feeled;feel;fell;feeling|과거 → feel - felt - felt. fell은 fall의 과거형
+P|I've never ____ such a huge thing.|seen|saw;see;seeing;seed|have + p.p. → see - saw - seen
+P|The T. rex ____ Travis and turned its head.|heard|heared;hear;hearing;hard|turned와 같은 과거 → hear - heard - heard
+P|You ____ the path, and it put us in danger yesterday.|left|leaved;leave;leaving;lived|yesterday → 과거. leave - left - left
+P|We've just ____ in the jungle.|arrived|arrive;arriving;arrives;arrivied|have + p.p. → arrived
+P|He ____ a small dead butterfly on his shoe last night.|found|finded;find;founded;finding|last night → 과거. find - found - found. founded는 '설립했다'
+P|He has ____ his arm, so he can't write.|broken|broke;breaked;break;breaking|has + p.p. → break - broke - broken
+G|He looked at me without ____ anything.|saying|sayying;say;said;says|without(전치사) + v-ing → saying
+G|Eckels started ____ back to the machine.|running|runing;run;ran;runs|start + v-ing → running (n을 한 번 더)
+G|What's ____ on here?|going|goeing;go;went;gone|What's going on?: 무슨 일이야?
+G|He is ____ at the mud on his shoes.|staring|stareing;starring;stare;stared|is + v-ing → staring (e를 빼고)
+S|Eckels was {{terrified}}.|very scared|very tired;very happy;very sorry;very hungry|terrified = very scared (몹시 무서워하는)
+S|The T. rex is {{huge}}.|very big|very old;very fast;very hungry;very angry|huge = very big (거대한)
+S|A T. rex slowly {{appeared}}.|came into sight|went away;fell down;sat down;ran away|appear = come into sight (나타나다)
+S|Travis {{whispered}} to us.|spoke very quietly|spoke very loudly;spoke very fast;said nothing;said sorry|whisper = speak very quietly (속삭이다)
+S|Just {{stay calm}}.|don't get excited|don't get up;don't go home;don't come back;don't be quiet|stay calm = 침착함을 유지하다
+S|He left the path {{by accident}}.|by mistake|by himself;by hand;by then;by bus|by accident = by mistake (실수로, 우연히)
+S|Don't do anything {{foolish}}.|silly|smart;kind;hard;new|foolish = silly (어리석은)
+S|You must follow his {{instructions}}.|words about what to do|words about the weather;words of thanks;words in a song;words about his family|instruction = 무엇을 할지 알려 주는 말 (지시)
+S|{{What's going on?}}|What's happening?|What's your name?;What's the time?;What's next?;What's for dinner?|What's going on? = What's happening? (무슨 일이야?)
+S|Travis {{stared at}} Eckels.|looked for a long time at|looked for a moment for;ran quickly to;smiled kindly at;walked slowly to|stare at = 오래 빤히 바라보다
+S|They all {{returned}} safely.|came back|went out;moved in;stood up;ran away|return = come back (돌아오다)
+S|{{After some time}}, a T. rex came.|A little later|A long time ago;At the same time;Before that;In the past|after some time = a little later (얼마 후)
+S|Eckels {{got more confused}}.|understood even less|became much happier;got much stronger;felt much better;knew much more|confused = 이해하지 못해 혼란스러운
+S|You {{put all of us in danger}}.|made us unsafe|made us laugh;made us proud;made us hungry;made us late|put ~ in danger = 위험에 빠뜨리다
+S|A little change can {{cause}} a big problem.|make|solve;stop;hide;forget|cause = make (일으키다)
+S|The machine leaves {{in 10 minutes}}.|after 10 minutes|10 minutes ago;for 10 minutes;every 10 minutes;before 10 minutes|in 10 minutes = 10분 뒤에
+S|You must not leave it {{at any time}}.|ever|soon;again;today;already|not ~ at any time = not ever (절대)
+S|"Great," he {{continued}}.|went on|went out;gave up;woke up;sat down|continue = go on (계속하다)
+S|Everything {{looked the same}}.|didn't look different|didn't look good;looked very old;looked better;looked strange|the same = not different (같은)
+S|He was {{shocked}}.|very surprised|very bored;very pleased;very sleepy;very proud|shocked = very surprised (충격을 받은)
+S|{{Suddenly}}, it started to run.|All of a sudden|Little by little;As usual;Of course;In the end|suddenly = all of a sudden (갑자기)
+S|{{Get me out of here!}}|Take me away from here!|Bring me something to eat!;Leave me alone here!;Let me stay here!;Show me around here!|get ~ out of here = 여기서 내보내 주다
+S|{{Finally}}, he said, "Let's go home."|At last|At first;At once;At least;At noon|finally = at last (마침내)
+S|She {{turned around}}.|faced the other way|lay down;stood still;went straight;fell asleep|turn around = 뒤돌아서다
+S|The jungle {{was covered in}} fog.|was full of|was free from;was far from;was famous for;was short of|be covered in = ~으로 덮여 있다
+S|Travis {{shouted}}, "Run!"|cried|thought;wrote;wished;whispered|shout = cry (소리치다)
+S|He is the {{founder}} of this company.|person who started|person who bought;person who left;person who cleans;person who hates|founder = 회사를 세운 사람 (설립자)
+S|There was {{a moment of silence}}.|a short time without any sound|a long time without food;a loud sound;a short talk;a big party|a moment of silence = 잠깐의 침묵
+S|It was {{very quiet}}.|There was no noise.|There was no light.;There was no food.;There was no time.;There was no water.|quiet = 소리가 없는 (조용한)
+S|You {{must not}} leave the path.|should never|don't have to;don't want to;didn't;are able to|must not = should never (절대 ~하면 안 된다)
+A|"Run!" he {{shouted}}.|whispered|thought;repeated;cried;added|shout(소리치다) ↔ whisper(속삭이다)
+A|A huge animal {{appeared}}.|disappeared|jumped;shouted;arrived;ate|appear(나타나다) ↔ disappear(사라지다)
+A|That was a {{foolish}} idea.|wise|silly;funny;strange;new|foolish(어리석은) ↔ wise(현명한)
+A|They walked {{slowly}}.|quickly|quietly;safely;closely;sadly|slowly(천천히) ↔ quickly(빠르게)
+A|Is it {{safe}} here?|dangerous|quiet;clean;warm;dark|safe(안전한) ↔ dangerous(위험한)
+A|He waited {{inside}} the machine.|outside|behind;under;next to;near|inside(안에) ↔ outside(밖에)
+A|He traveled to the {{past}}.|future|jungle;history;moment;present|past(과거) ↔ future(미래)
+A|The room was {{quiet}}.|noisy|silent;empty;dark;clean|quiet(조용한) ↔ noisy(시끄러운)
+A|He spoke in an {{angry}} voice.|friendly|excited;loud;low;sad|angry(화난) ↔ friendly(다정한)
+A|He {{opened}} his eyes.|closed|washed;moved;used;touched|open(뜨다) ↔ close(감다)
+A|The T. rex is {{alive}}.|dead|hungry;asleep;huge;quiet|alive(살아 있는) ↔ dead(죽은)
+A|The machine {{stopped}}.|started|broke;finished;shook;fell|stop(멈추다) ↔ start(출발하다, 시작하다)
+A|The {{same}} thing happened again.|different|bad;funny;similar;strange|same(같은) ↔ different(다른)
+A|My shoes are {{dirty}}.|clean|wet;old;muddy;heavy|dirty(더러운) ↔ clean(깨끗한)
+A|She was {{calm}} before the test.|nervous|quiet;ready;tired;hungry|calm(침착한) ↔ nervous(긴장한)
+A|He {{remembered}} the sign.|forgot|read;saw;wrote;made|remember(기억하다) ↔ forget(잊다)
+A|You are {{lucky}}.|unlucky|happy;unhappy;smart;unkind|lucky(운 좋은) ↔ unlucky(운 나쁜)
+A|He {{sat down}} on the chair.|stood up|lay down;looked up;put down;gave up|sit down(앉다) ↔ stand up(일어서다)
+A|That is {{possible}}.|impossible|important;unsafe;difficult;perfect|possible(가능한) ↔ impossible(불가능한)
+A|{{Nobody}} touched the plant.|Everybody|Somebody;Anybody;No one;Few people|nobody(아무도) ↔ everybody(모두)
+T|"How can we help you?" said Mr. Parker, the ____ of Time Travel.|founder|path;finder;butterfly;instruction|회사를 세운 사람 → founder(설립자)
+T|Mr. Keith, the new ____, was on the news.|president|path;roar;silence;present|뉴스에 나온 새 '대통령' → president
+T|"We can take you back to the ____ of 60 million years ago."|jungle|office;news;sign;president|6천만 년 전의 '정글' → jungle
+T|I've always wanted to see a ____. Can you take me back 60 million years?|dinosaur|president;founder;guide;machine|6천만 년 전의 동물 → dinosaur(공룡)
+T|There's a time ____ that leaves in 10 minutes.|machine|path;roar;mud;silence|시간 여행 '기계' → time machine
+T|"This is Travis, your travel ____," he continued.|guide|fog;founder's;sign;guided|여행 '안내원' → travel guide
+T|To stay safe, you must ____ his instructions.|follow|touch;kill;stare;appear|지시를 '따르다' → follow
+T|To stay safe, you must follow his ____.|instructions|instruct;butterflies;silence;roars|안내원의 '지시' → instructions
+T|Do you see the ____ over there? You must not leave it at any time.|path|fog;roar;moment;silence|벗어나면 안 되는 '길' → path
+T|Do not touch anything. You might kill something by ____.|accident|silence;instruction;moment;yourself|by accident: 우연히, 실수로
+T|A little change here can ____ something unthinkable in the future.|cause|breathe;stare;follow;whisper|작은 변화가 큰일을 '일으키다' → cause
+T|A little change here can cause something ____ in the future.|unthinkable|thought;think;calm;foggy|상상도 못 할 일 → unthinkable
+T|The jungle was covered in ____. It was very quiet.|fog|silence of;roar;path;sign|정글이 '안개'로 덮였다 → fog
+T|"I'm so ____," said Eckels. "Just stay calm," said Travis.|excited|exciting;excite;calm;bored|사람이 느끼는 감정 → excited(흥분한)
+T|I don't want you to do anything ____. – Don't worry. I'm not a fool.|foolish|wise;fool;clever;calm|나는 바보가 아니에요 → foolish(어리석은)
+T|"Sh! Be quiet," Travis ____. "Look over there. There is a T. rex."|whispered|shouted loudly;breathed;stared;panicked|T. rex에게 들키지 않게 '속삭였다' → whispered
+T|One hundred meters away, a T. rex slowly ____.|appeared|breathing;caused;explained;appearance|T. rex가 천천히 '나타났다' → appeared
+T|"I can't ____," said Eckels. "Get me out of here!"|breathe|breath;break;bread;breathing|can't 뒤에는 동사원형 → breathe. breath는 명사 '숨'
+T|"Don't ____, Eckels," said Travis. "Turn around, and walk quietly."|panic|breathe;follow;appear;explain|무서워하는 Eckels에게 '겁먹고 허둥대지' 마 → panic
+T|He was so ____ that he left the path by accident.|terrified|calm;wise;terrible;safe|너무 무서워서 길을 벗어났다 → terrified
+T|The T. rex turned its head toward them. There was a moment of ____.|silence|silent;shouting;loud;fog's|a moment of 뒤의 명사 → silence(침묵)
+T|Then, it suddenly started to run toward them with a loud ____.|roar|mud;path;fog;moment|T. rex가 내는 큰 소리 → roar
+T|Travis and the other travelers returned ____ to the machine.|safely|safety;saved;save;dangerous|동사 returned를 꾸미는 부사 → safely
+T|"You put all of us in ____," said Travis in an angry voice.|danger|dangerous;safety;dangerously;calm|put ~ in danger: 위험에 빠뜨리다. 전치사 뒤에는 명사
+T|"I didn't kill anything. There's only a little ____ on my shoes."|mud|roar;fog;path;silence|신발에 묻은 '진흙' → mud
+T|Travis ____ at Eckels for a long time without saying anything.|stared|breathed;shouted;whispered;appeared|말없이 오래 '빤히 봤다' → stared at
+T|Everything looked the same, ____ the big sign on the wall.|except|expect;accept;because;during|간판만 '빼고' 모두 같다 → except
+T|The words on the sign were all wrong. Eckels was ____.|confused|confusing;calm;confuse;foolish|사람이 느끼는 혼란 → confused
+T|The new president was not Mr. Keith. "What's going ____?"|on|in;up;down;off|What's going on?: 무슨 일이야?
+T|In the mud on his right shoe, he found a small dead ____.|butterfly|path;roar;machine;president|미래를 바꾼 것 → butterfly(나비)
+B|She ____ in my ear so that no one could hear.|whispered|shouted;stared;appeared;panicked|아무도 못 듣게 '속삭였다' → whispered
+B|A rainbow ____ in the sky after the rain.|appeared|whispered;stared;breathed;panicked|무지개가 '나타났다' → appeared
+B|It's not polite to ____ at people.|stare|appear;breathe;panic;cause|사람을 '빤히 쳐다보다' → stare at
+B|People can't ____ under water like fish.|breathe|breath;appear;stare;shout at|물속에서 '숨 쉬다' → 동사 breathe
+B|If there is a fire, don't ____. Stay calm and call 119.|panic|breathe;appear;stare;whisper|침착해라 → '겁먹고 허둥대지' 마 → panic
+B|Please don't ____ the paintings in the museum.|touch|appear;whisper;breathe;cause|그림을 '만지지' 마세요 → touch
+B|Bad weather can ____ car accidents.|cause|follow;breathe;stare;whisper|사고를 '일으키다' → cause
+B|I don't understand this game. Can you ____ the rules?|explain|breathe;appear;panic;cause|규칙을 '설명하다' → explain
+B|If you ____ my directions, you can find the house easily.|follow|appear;stare;panic;whisper|길 안내를 '따르다' → follow
+B|The ____ of the company started it in 1980.|founder|customer;visitor;butterfly;fool|회사를 시작한 사람 → founder
+B|The people chose a new ____ for their country.|president|present;path;founder of;fog|나라의 새 '대통령' → president. present는 '선물, 현재'
+B|Read the ____ before you use the machine.|instructions|silence;moments;roars;paths|기계를 쓰기 전에 읽는 '설명' → instructions
+B|We walked along a narrow ____ in the forest.|path|mud;fog;roar;moment|숲속의 좁은 '길' → path
+B|After the rain, the ground was covered with ____.|mud|silence;roars;moments;guides|비 온 뒤 땅의 '진흙' → mud
+B|We heard the ____ of a lion at the zoo.|roar|path;mud;silence;sign|사자의 '으르렁거리는 소리' → roar
+B|He was hurt in a car ____ and went to the hospital.|accident|instruction;moment;path;silence|차 '사고' → accident
+B|I couldn't see the road because of the thick ____.|fog|moment;silence;roar;path|길이 안 보이는 짙은 '안개' → fog
+B|There was no sound at all. There was only ____.|silence|roar;silent;noise;shouting|아무 소리도 없다 → silence(명사)
+B|Wait a ____, please. I'll be right back.|moment|path;century;sign;roar|잠깐만 기다려 → Wait a moment.
+B|The ____ showed us around the old palace.|guide|sign;machine;path;roar|궁을 안내해 준 '안내원' → guide
+B|The ____ says, "No Parking."|sign|path;roar;mud;fog|주차 금지 '표지판' → sign
+B|My mom works in an ____ on the fifth floor.|office|instruction;accident;airplane;ocean|5층에 있는 '사무실' → office
+B|I'm not a ____. I know you're lying.|fool|foolish;guide;path;wise|거짓말인 걸 안다 → 나는 '바보'가 아니다 → a fool
+B|A ____ landed on the flower and opened its colorful wings.|butterfly|dinosaur;machine;roar;founder|화려한 날개 → butterfly(나비)
+B|It was ____ to go swimming in the cold sea alone.|foolish|wise;foolishly;safe;calm|추운 바다에 혼자 → foolish(어리석은)
+B|The two brothers look so alike that I get ____.|confused|confusing;calm;foolish;safe|너무 닮아서 '헷갈리는' → confused
+B|She was ____ at the sad news and couldn't say a word.|shocked|shocking;calm;foolish;wise|사람이 느끼는 충격 → shocked
+B|I'm afraid of dogs. I was ____ when a big one ran to me.|terrified|terrible;calm;foolish;wise|개가 무서운 사람 → terrified(몹시 무서운). terrible은 '끔찍한'
+B|The sea was ____, so our boat didn't move much.|calm|confused;foolish;rough;terrified|배가 흔들리지 않았다 → calm(잔잔한)
+B|Life without water is ____. No one can imagine it.|unthinkable|foggy;calm;lucky;possible|상상할 수 없다 → unthinkable
+B|It was sunny, but ____ it began to rain.|suddenly|safely;quietly to;calmly;closely|맑다가 '갑자기' → suddenly
+B|Please walk ____. The baby is sleeping.|quietly|loudly;quiet;suddenly;quite|아기가 자니 '조용히' → quietly. quite는 '꽤'
+B|The plane landed ____, and everyone was happy.|safely|saved;dangerously;save;safety|동사 landed를 꾸미는 부사 → safely(안전하게)
+B|I broke the cup by ____. I'm really sorry.|accident|accidental;moment;path;silence|by accident: 실수로
+B|I've ____ been to Paris. I want to go there someday.|never|ever;already;once;just|가 본 적이 없다 → never
+B|Everyone came ____ Tom. He was sick.|except|expect;with;because;and|톰만 '빼고' → except. expect는 '예상하다'
+B|He was so tired ____ he fell asleep right away.|that|what;because;to;if|so ~ that ...: 너무 ~해서 …하다
+B|My mom wants me ____ home early.|to come|come;coming;came;comes|want + 목적어 + to부정사 → to come
+B|I have ____ finished my homework. Let's go out!|just|yet;ago;ever;tomorrow|'방금' 끝냈다 → have just finished
+B|The mountain was covered ____ snow.|with|at;to;for;from|be covered with: ~로 덮여 있다
+W|I was {{very scared}}. I was ____.|terrified;frightened;afraid|very scared = terrified (몹시 무서워하는)
+W|The dinosaur was {{very big}}. It was ____.|huge;enormous;giant;large|very big = huge (거대한)
+W|He {{said it very quietly}}. He ____ it.|whispered|아주 조용히 말하다 = whisper (속삭이다). 과거이므로 whispered
+W|She {{said it very loudly}}. She ____ it.|shouted;yelled;screamed|아주 크게 말하다 = shout (소리치다). 과거이므로 shouted
+W|He {{came back}} home. He ____ home.|returned;got|come back = return (돌아오다). 과거이므로 returned
+W|That was a {{silly}} idea. That was a ____ idea.|foolish;stupid|silly = foolish (어리석은)
+W|I broke it {{by mistake}}. I broke it by ____.|accident;chance|by mistake = by accident (실수로)
+W|{{All of a sudden}}, the light went out. ____, the light went out.|suddenly|all of a sudden = suddenly (갑자기)
+W|{{At last}}, we arrived. ____, we arrived.|finally;eventually|at last = finally (마침내)
+W|{{What's happening?}} What's going ____?|on|What's happening? = What's going on? (무슨 일이야?)
+W|A bird {{came into sight}}. A bird ____.|appeared|눈에 보이게 되다 = appear (나타나다). 과거이므로 appeared
+W|He {{looked at me for a long time}}. He ____ at me.|stared;gazed|오래 빤히 보다 = stare at. 과거이므로 stared
+W|Don't be so excited. {{Relax.}} Stay ____.|calm;cool;relaxed|흥분하지 마라 = stay calm (침착해라)
+W|{{Do what he tells you to do}}. ____ his instructions.|follow;obey|시키는 대로 하다 = follow (따르다)
+W|I was {{very surprised by the bad news}}. I was ____.|shocked|나쁜 소식에 아주 놀란 = shocked (충격을 받은)
+W|I {{couldn't understand what was happening}}. I was ____.|confused|이해하지 못해 혼란스러운 = confused
+W|He {{started this company}}. He is the ____ of this company.|founder;owner|회사를 세운 사람 = founder (설립자)
+W|The {{leader of the country}} was on TV. The ____ was on TV.|president;king;queen|나라의 지도자 = president (대통령)
+W|It was {{very quiet}}. There was ____ in the room.|silence|아주 조용함 = silence (침묵, 고요)
+W|{{Put your hand on}} the wall. ____ the wall.|touch|손을 대다 = touch (만지다)
+W|We walked on the {{small road}} in the forest. We walked on the ____.|path;trail;way|작은 길 = path (오솔길)
+W|There was {{soft, wet earth}} on my shoes. There was ____ on my shoes.|mud|젖은 흙 = mud (진흙)
+W|We got home {{without being hurt}}. We got home ____.|safely;safe|다치지 않고 = safely (안전하게)
+W|Please walk {{without making noise}}. Please walk ____.|quietly;silently;softly|소리 내지 않고 = quietly (조용히)
+W|They walked {{not fast}}. They walked ____.|slowly|빠르지 않게 = slowly (천천히)
+W|He is {{not wise}}. He is a ____.|fool|현명하지 않은 사람 = fool (바보)
+W|I {{have to}} go now. I ____ go now.|must;should|have to = must (~해야 한다)
+W|{{Smoking can make you sick}}. Smoking can ____ health problems.|cause;create|일으키다 = cause
+W|She {{showed us around}} the city. She was our ____.|guide|구경시켜 준 사람 = guide (안내원)
+W|I'll be back {{very soon}}. I'll be back in a ____.|moment;minute;second|아주 곧 = in a moment
+W|The {{board by the road}} says, "Stop." The ____ says, "Stop."|sign|길가의 판 = sign (표지판)
+W|It is {{hard to imagine}}. It is ____.|unthinkable;impossible;unbelievable;unimaginable|상상하기 힘든 = unthinkable
+W|{{Can we}} see a dinosaur? Is it ____ to see a dinosaur?|possible|할 수 있는 = possible (가능한)
+W|He {{went on}} talking. He ____ talking.|continued;kept|go on = continue (계속하다). 과거이므로 continued
+W|The baby {{takes air in and out}} slowly. The baby ____ slowly.|breathes|숨 쉬다 = breathe. 주어가 단수이므로 breathes
+W|The flower {{is dead}}. The flower has ____.|died|죽었다 = has died
+W|{{All the people}} ran away. ____ ran away.|everyone;everybody|all the people = everyone (모두)
+W|The two pictures {{don't look different}}. They look the ____.|same|다르지 않은 = the same (같은)
+W|{{Animals that lived millions of years ago}} were big. ____ were big.|dinosaurs|아주 오래전에 살던 동물 = dinosaurs (공룡)
+W|All my friends came, {{but Tom didn't}}. Everyone came ____ Tom.|except|~을 빼고 = except
+W|He told me {{how to use the machine}}. He gave me ____.|instructions;directions|사용 방법을 알려 주는 말 = instructions (설명)
+W|{{Thick cloud near the ground}} covered the town. The ____ covered the town.|fog;mist|땅 가까이의 구름 = fog (안개)
+W|I {{have not seen a whale even once}}. I have ____ seen a whale.|never|한 번도 ~ 않은 = never
+W|The lion made a {{loud, deep sound}}. The lion gave a loud ____.|roar|사자의 큰 소리 = roar
+W|He {{told me clearly about}} the rules. He ____ the rules to me.|explained|분명히 말해 주다 = explain (설명하다). 과거이므로 explained
+W|Don't be {{so afraid that you can't think}}. Don't ____!|panic|겁에 질려 허둥대다 = panic
+W|{{The time after now}} is unknown. The ____ is unknown.|future|앞으로 올 때 = future (미래)
+W|He {{found it unsafe}} there. It was ____ there.|dangerous;unsafe|안전하지 않은 = dangerous (위험한)
+W|I started to {{run fast}} to the bus stop. I ____ to the bus stop.|hurried;ran;rushed|빨리 가다 = hurry (서두르다). 과거이므로 hurried
+W|{{She works in a room with a desk and a computer}}. She works in an ____.|office|일하는 방 = office (사무실)

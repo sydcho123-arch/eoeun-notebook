@@ -28,7 +28,7 @@ else:
     R('index.html','$("tab-q").addEventListener','$("tab-v").addEventListener("click",()=>{setTab("v");if(window.__qzTabRender)window.__qzTabRender()});\n$("tab-q").addEventListener')
     CS=[x for x in re.findall(r'(?m)^[^{}\n]*#qtabbox[^{}\n]*\{[^}\n]*\}',F['index.html'])]+re.findall(r'#qtabbox [^{}"\']*\{[^}"\']*\}',F[S].replace(J,'') if not one else '')
     CS='\n'.join(dict.fromkeys(re.sub(r',#qz [^{]*','',x).replace('#qtabbox','#vobox') for x in CS))
-    CS+='\n#vobox .ztinfo{font-size:14px;color:var(--muted);line-height:1.7;margin:0 0 12px}#vobox .ztinfo b{color:var(--ink)}#qz .qq u.vou{min-width:0;padding:0 2px;font-weight:800}#qz .qo u.vou{text-decoration-thickness:2px;text-underline-offset:4px;text-decoration-color:var(--accent)}@media(max-width:400px){.tab{font-size:12px;letter-spacing:-.5px}}'
+    CS+='\n#vobox .ztinfo{font-size:14px;color:var(--muted);line-height:1.7;margin:0 0 12px}#vobox .ztinfo b{color:var(--ink)}#qz .qq u.vou{min-width:0;padding:0 2px;font-weight:800}#qz .qo u.vou{text-decoration-thickness:2px;text-underline-offset:4px;text-decoration-color:var(--accent)}#qz .qo button.vox{text-align:left}#qz .qo button.vox b{display:block;font-size:17px;line-height:1.35;color:var(--accent)}#qz .qo button.vox span{display:block;font-size:14.5px;font-weight:500;line-height:1.45;margin-top:1px}@media(max-width:400px){.tab{font-size:12px;letter-spacing:-.5px}}'
     R('index.html','<div id="pane-q" hidden>','<style id="vostyle">\n'+CS+'\n</style>\n<div id="pane-v" hidden><div id="vobox"></div></div>\n<div id="pane-q" hidden>')
 for k,v in F.items():
     if k!='index.html':open(d+'/'+k,'w',encoding='utf-8',newline='').write(v)

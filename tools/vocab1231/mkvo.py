@@ -15,7 +15,7 @@ R('kinds=["4","5","w"]','kinds=["5","5","5","5","w"]');R('kinds[ki%3]','kinds[ki
 R('if(ztKind(P[i])!==k&&pass<2)continue;if(P[i].m)continue;var r2=onMap()[onKey(P[i])]||id+":#"+i;','if((P[i].w?"w":"5")!==k&&pass<2)continue;var r2=P[i].__r;')
 # 비슷한 문제 = 같은 단어가 들어간 문제 먼저
 R('C=shuf(C);','C=shuf(C);var BW=onWord(onItem(from[f]));C=C.filter(function(x){return onWord(x[0])===BW}).concat(C.filter(function(x){return onWord(x[0])!==BW&&BW&&(" "+x[0].q+" "+x[0].o.join(" ")+" ").toLowerCase().indexOf(BW)>=0})).concat(C.filter(function(x){return onWord(x[0])!==BW&&!(BW&&(" "+x[0].q+" "+x[0].o.join(" ")+" ").toLowerCase().indexOf(BW)>=0)}));')
-R('function onSort(','function onWord(it){if(!it)return"";var m=String(it.x==="E"?it.q.split(" ")[1]:it.w?it.ans[0]:it.o[it.a]);return m.split(" - ")[0].toLowerCase()}\nfunction onSort(')
+R('function onSort(','function onWord(it){if(!it)return"";var m=String(it.x==="E"?it.q.split(" ")[1]:it.w?it.ans[0]:it.o[it.a]);return m.split(" : ")[0].split(" - ")[0].toLowerCase()}\nfunction onSort(')
 R('return{id:"zg-on"+x[0],zt:1,zg:1,on:x[0],title:"오답노트 문제 섹터 "','return{id:"zg-vo"+x[0],zt:1,zg:1,vn:x[0],title:"단어 오답노트 섹터 "')
 i=s.index('function onBtn(');j=s.index('function onRender(');s=s[:i]+'function onBtn(){}\n'+s[j:]
 i=s.index('(function(){var n=0;function go(){');s=s[:i]

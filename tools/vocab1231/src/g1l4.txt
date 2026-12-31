@@ -3,48 +3,48 @@
 #not travel explore visit ride
 #not souvenir fee
 # V: 단어|품사|영영풀이|뜻
-V|travel|v|to go from one place to another, often far away|여행하다
-V|visit|v|to go to see a person or a place|방문하다
-V|spend|v|to use time or money for something|(시간·돈을) 쓰다
-V|enjoy|v|to get pleasure from doing something|즐기다
-V|explore|v|to go around a new place to learn about it|탐험하다, 둘러보다
-V|explain|v|to make something easy to understand by talking about it|설명하다
-V|join|v|to do something together with other people or become a member|함께하다, 가입하다
-V|order|v|to ask for food or drink in a restaurant|주문하다
-V|wear|v|to have clothes, shoes, or glasses on your body|입다, 쓰다
-V|pay|v|to give money for something you buy or use|지불하다
-V|ride|v|to sit on a horse, a bike, or something like it and move along|타다
+V|travel|v|to go from one place to another, often far away|여행하다|to stay in one place for a long time
+V|visit|v|to go to see a person or a place|방문하다|to leave a person or a place
+V|spend|v|to use time or money for something|(시간·돈을) 쓰다|to save time or money for something
+V|enjoy|v|to get pleasure from doing something|즐기다|to get pain from doing something
+V|explore|v|to go around a new place to learn about it|탐험하다, 둘러보다|to leave a new place without looking at it
+V|explain|v|to make something easy to understand by talking about it|설명하다|to make something hard to understand by talking about it
+V|join|v|to do something together with other people or become a member|함께하다, 가입하다|to stop doing something with other people
+V|order|v|to ask for food or drink in a restaurant|주문하다|to cook food or drink in a restaurant
+V|wear|v|to have clothes, shoes, or glasses on your body|입다, 쓰다|to take clothes, shoes, or glasses off your body
+V|pay|v|to give money for something you buy or use|지불하다|to get money for something you buy or use
+V|ride|v|to sit on a horse, a bike, or something like it and move along|타다|to get off a horse, a bike, or something like it and walk
 V|surf|v|to stand on a board and move on the waves of the sea|서핑하다
-V|village|n|a very small town, often in the countryside|마을
-V|cliff|n|a high and steep side of rock, often next to the sea|절벽
+V|village|n|a very small town, often in the countryside|마을|a very large town, often in the countryside
+V|cliff|n|a high and steep side of rock, often next to the sea|절벽|a low and flat side of rock, often next to the sea
 V|view|n|the things you can see from a place, such as mountains or the sea|전망, 경치
-V|souvenir|n|a thing you buy to remember a place you visited|기념품
-V|sunrise|n|the time when the sun comes up in the morning|일출
-V|island|n|a piece of land with water all around it|섬
-V|bridge|n|something built over a river or a road so that people can cross it|다리
-V|entrance|n|a door or a gate that you use to go into a place|입구
-V|fee|n|the money you give to enter a place or use a service|요금
-V|vacation|n|a time when you do not have to go to school or work|방학, 휴가
-V|schedule|n|a plan that shows what will happen and at what time|일정, 시간표
-V|trail|n|a small path through a forest or on a mountain|오솔길, 산책로
-V|museum|n|a building where you can see old, important, or beautiful things|박물관, 미술관
-V|joy|n|a feeling of great happiness|기쁨
+V|souvenir|n|a thing you buy to remember a place you visited|기념품|a thing you sell to forget a place you visited
+V|sunrise|n|the time when the sun comes up in the morning|일출|the time when the sun goes down in the evening
+V|island|n|a piece of land with water all around it|섬|a piece of land with mountains all around it
+V|bridge|n|something built over a river or a road so that people can cross it|다리|something built under a river or a road so that people can swim in it
+V|entrance|n|a door or a gate that you use to go into a place|입구|a door or a gate that you use to leave a place
+V|fee|n|the money you give to enter a place or use a service|요금|the money you get when you leave a place or finish a service
+V|vacation|n|a time when you do not have to go to school or work|방학, 휴가|a time when you have to go to school or work every day
+V|schedule|n|a plan that shows what will happen and at what time|일정, 시간표|a plan that shows what happened a long time ago
+V|trail|n|a small path through a forest or on a mountain|오솔길, 산책로|a wide road through a forest for cars and buses
+V|museum|n|a building where you can see old, important, or beautiful things|박물관, 미술관|a building where you can buy old, important, or beautiful things
+V|joy|n|a feeling of great happiness|기쁨|a feeling of great sadness
 V|terrace|n|a flat place outside a house or a restaurant where people can sit|테라스
-V|local|n|a person who lives in the place you are talking about|현지인, 주민
-V|colorful|adj|having many bright colors|색이 다채로운
-V|narrow|adj|having only a short distance from one side to the other|좁은
-V|fantastic|adj|very, very good|환상적인
-V|famous|adj|known by a lot of people|유명한
-V|perfect|adj|having nothing wrong; as good as it can be|완벽한
-V|favorite|adj|liked more than all the others|가장 좋아하는
-V|excited|adj|very happy because something good is going to happen|신난, 들뜬
-V|full|adj|having no more space inside|가득 찬
-V|yummy|adj|tasting very good|맛있는
-V|early|adv|before the usual time|일찍
+V|local|n|a person who lives in the place you are talking about|현지인, 주민|a person who visits the place you are talking about for a short time
+V|colorful|adj|having many bright colors|색이 다채로운|having only one dark color
+V|narrow|adj|having only a short distance from one side to the other|좁은|having a long distance from one side to the other
+V|fantastic|adj|very, very good|환상적인|very, very bad
+V|famous|adj|known by a lot of people|유명한|known by only a few people
+V|perfect|adj|having nothing wrong; as good as it can be|완벽한|having many things wrong; not good at all
+V|favorite|adj|liked more than all the others|가장 좋아하는|liked less than all the others
+V|excited|adj|very happy because something good is going to happen|신난, 들뜬|very sad because something bad is going to happen
+V|full|adj|having no more space inside|가득 찬|having a lot of space inside
+V|yummy|adj|tasting very good|맛있는|tasting very bad
+V|early|adv|before the usual time|일찍|after the usual time
 V|especially|adv|more than other things or people|특히
-V|almost|adv|not completely, but very close to it|거의
-V|lastly|adv|used to say the final thing in a list|마지막으로
-V|yesterday|adv|on the day before today|어제
+V|almost|adv|not completely, but very close to it|거의|completely, with nothing left to do
+V|lastly|adv|used to say the final thing in a list|마지막으로|used to say the first thing in a list
+V|yesterday|adv|on the day before today|어제|on the day after today
 # 과거형 · p.p. (22)
 P|다음 중 동사의 변화가 잘못 짝지어진 것은?|go - went - went|come - came - come;take - took - taken;spend - spent - spent;buy - bought - bought|go의 p.p.는 gone이다. go - went - gone
 P|다음 중 동사의 변화가 바르게 짝지어진 것은?|ride - rode - ridden|ride - rided - rided;ride - rode - rode;ride - ridden - rode;ride - rid - ridden|ride - rode - ridden (타다)

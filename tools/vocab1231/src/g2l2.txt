@@ -1,0 +1,236 @@
+#title Lesson 2|How Teens Talk Now
+#not communicate explain
+#not expression meaning message
+#not apologize congratulate
+#not situation issue
+V|communicate|v|to share information or feelings with other people|의사소통하다|to hide information or feelings from other people
+V|spell|v|to say or write the letters of a word in the right order|철자를 말하다|to say or write the letters of a word in any order
+V|focus|v|to give all your attention to one thing|집중하다|to give a little attention to many things
+V|expect|v|to think that something will happen|예상하다, 기대하다|to know that something has already happened
+V|marry|v|to become someone's husband or wife|결혼하다|to become someone's son or daughter
+V|apologize|v|to say that you are sorry|사과하다|to say that you are not sorry at all
+V|explain|v|to give reasons or details so that someone understands|설명하다|to hide reasons or details so that no one understands
+V|text|v|to send a written message with a phone|문자를 보내다|to talk to someone with your voice on a phone
+V|stay|v|to live in a place for a short time|머무르다|to leave a place and never come back
+V|begin|v|to do the first part of something|시작하다|to do the last part of something
+V|happen|v|to take place|일어나다|to be planned but not take place
+V|respect|v|to think that someone is important and be polite to them|존중하다|to think that someone is not important and be rude to them
+V|expression|n|a word or a group of words with a special meaning|표현|a line or a circle with no special meaning
+V|meaning|n|what a word or a sign tells you|의미|how a word or a sign looks
+V|capital|n|the most important city of a country, where the government is|수도|the smallest village of a country, where few people live
+V|wedding|n|an event where two people get married|결혼식|an event where two people stop being married
+V|airport|n|a place where planes take off and land|공항|a place where ships leave and arrive
+V|tip|n|a small piece of useful advice|조언, 비결|a long story that is not useful at all
+V|dish|n|food that is cooked in a certain way|요리|food that is never cooked before you eat it
+V|list|n|names or things that are written one below another|목록|names or things that are kept only in your mind
+V|language|n|the words that people of a country use to speak and write|언어|the songs that people of a country sing and dance to
+V|gift|n|something that you give to someone on a special day|선물|something that you take from someone on a special day
+V|teenager|n|someone who is thirteen to nineteen years old|십 대|someone who is more than sixty years old
+V|misunderstanding|n|a situation in which someone does not understand something correctly|오해|a situation in which everyone understands something correctly
+V|situation|n|the things that are happening at a certain time and place|상황|the things that never happen at any time or place
+V|gate|n|a door at the airport where you get on a plane|탑승구|a shop at the airport where you buy a gift
+V|useful|adj|helping you do or get what you want|유용한|making it hard for you to do or get what you want
+V|careful|adj|trying not to make a mistake or have an accident|조심하는|not thinking about a mistake or an accident
+V|casual|adj|relaxed and not formal|격식을 차리지 않는|serious and very formal
+V|sensitive|adj|needing to be talked about carefully because it can hurt someone's feelings|민감한|easy to talk about because it can never hurt anyone's feelings
+V|facial|adj|about or on the face|얼굴의|about or on the foot
+V|simple|adj|easy to understand or do|간단한|hard to understand or do
+V|close|adj|near in distance|가까운|far in distance
+V|especially|adv|more than usual or more than others|특히|less than usual or less than others
+V|probably|adv|used to say that something is likely to be true|아마|used to say that something can never be true
+V|correctly|adv|in the right way, without mistakes|올바르게|in the wrong way, with many mistakes
+V|differently|adv|not in the same way|다르게|in the very same way
+V|easily|adv|without difficulty|쉽게|with a lot of difficulty
+V|later|adv|after some time|나중에|before this time
+V|anyway|adv|used to change the subject or go back to an earlier one|어쨌든|used to ask someone's name for the first time
+Y|say said said;spell spelled spelled;write wrote written;begin began begun;speak spoke spoken;send sent sent;give gave given;understand understood understood;mean meant meant;get got gotten;think thought thought;know knew known;text texted texted;stop stopped stopped;happen happened happened;visit visited visited;marry married married;apologize apologized apologized;tell told told;use used used;choose chose chosen;hear heard heard;sit sat sat;read read read;drive drove driven
+K|유의어|begin - start;gift - present;correctly - right;probably - maybe;happen - occur;useful - helpful;teenager - teen;simple - easy;whole - entire
+K|반의어|casual - formal;simple - difficult;careful - careless;same - different;big - small;useful - useless;ask - answer;close - far;early - late;sit - stand
+K|형용사 - 부사|correct - correctly;different - differently;easy - easily;probable - probably;special - specially;clear - clearly;careful - carefully
+K|명사 - 형용사|face - facial;use - useful;care - careful;nation - national;culture - cultural;help - helpful;danger - dangerous
+K|동사 - 명사|express - expression;mean - meaning;communicate - communication;explain - explanation;congratulate - congratulation;apologize - apology
+K|원급 - 비교급|close - closer;simple - simpler;easy - easier;good - better;loud - louder;big - bigger
+K|원형 - 과거형|say - said;give - gave;send - sent;speak - spoke;understand - understood;begin - began
+K|동사 - 사람|speak - speaker;write - writer;listen - listener;teach - teacher;read - reader;visit - visitor
+P|Henry just ____ a text message to his mother.|sent|send;sended;sending;sends to|과거의 일 → send - sent - sent
+P|Jisu ____ a birthday gift to her brother yesterday.|gave|given;gived;give;giving|yesterday → 과거. give - gave - given에서 과거형은 gave
+P|Do you think his mother correctly ____ BRT yesterday?|understood|understanded;understanding;understands;to understand|yesterday → 과거. understand - understood - understood
+P|I have never ____ a letter in Spanish.|written|wrote;writed;write;writing|have + p.p. → write - wrote - written
+P|She ____ goodbye to Uncle Ted a minute ago.|said|sayed;say;says;saying|a minute ago → 과거. say - said - said
+P|Have you ever ____ to a famous singer?|spoken|spoke;speaked;speak;speaking|Have + p.p. → speak - spoke - spoken
+P|What did he ____ by that word?|mean|meant;means;meaning;meaned|did + 동사원형 → mean
+P|The show had already ____ when we got there.|begun|began;begin;begins;begining|had + p.p. → begin - began - begun
+G|You need to know who you are ____ to.|talking|talk;talked;talkking;talks|are + v-ing → talking
+G|When you focus on ____, you can understand your friends better.|listening|listenning;listen;listened;listens|on(전치사) + v-ing → listening
+G|He is ____ married next month in Ottawa.|getting|geting;get;got;gets|get married의 진행형 → getting (t를 한 번 더)
+G|____ is the main way of communication for teenagers.|Texting|Textting;Texted;Texts to;Be text|주어 자리의 동명사 → Texting
+S|Texting is the {{main}} way of communication.|most important|most difficult;newest;cheapest;only|main = 가장 중요한 (주된)
+S|Here are some useful {{tips}}.|pieces of advice|pieces of paper;kinds of food;ways to go home;names of people|tip = 조언
+S|The bus station is {{close to}} the airport.|near|far from;under;across;behind|close to = near (가까운)
+S|I want you to {{apologize}} to me.|say sorry|say hello;say thank you;say goodbye;say yes|apologize = say sorry (사과하다)
+S|Texting is okay for {{casual}} situations.|not formal|not easy;not safe;not usual;not simple|casual = not formal (격식 없는)
+S|Misunderstandings can easily {{happen}}.|occur|stop;change;end;disappear|happen = occur (일어나다)
+S|{{Probably}} not. She didn't know the word.|Maybe|Never;Surely;Always;Already|probably = maybe (아마)
+S|Did you really {{talk behind my back}}?|say bad things about me when I wasn't there|walk behind me quietly;help me when I was sick;sit behind me in class;talk to me loudly|talk behind one's back = 뒤에서 험담하다
+S|Sometimes, you need to {{pick up the phone}}.|make a call|buy a new phone;turn off the phone;send a text;break the phone|pick up the phone = 전화하다
+S|You're {{all set}}. Just go to gate 13.|ready|late;tired;alone;wrong|all set = ready (준비가 다 된)
+S|{{Got it.}} Thank you very much.|I understand.|I bought it.;I lost it.;I'm sorry.;I forgot.|Got it. = I understand. (알겠습니다.)
+S|I'm looking for a place to {{stay}} near the airport.|sleep for the night|eat breakfast;buy a ticket;take a plane;meet a friend|stay = 머무르다, 묵다
+S|He {{apologized}}, but I was still angry.|said he was sorry|said he was angry;said he was right;said goodbye;said nothing|apologize = say sorry (사과하다)
+S|{{In addition}}, the same emojis can mean different things.|Also|However;Instead;For example;Finally|in addition = also (게다가)
+S|I {{guess}} he didn't like my gift.|think|hope;know;forget;hear|guess = think (~라고 생각하다)
+S|Did you {{sign up for}} the trip?|put your name on the list for|pay a lot of money for;get tired of;write a story about;forget about|sign up for = ~에 신청하다, 등록하다
+S|The {{whole}} class laughed at his joke.|entire|half;next;quiet;first|whole = entire (전체의)
+S|Try to listen more and {{talk}} less.|speak|think;sleep;hear;write|talk = speak (말하다)
+S|Let's {{begin}} the lesson.|start|finish;miss;change;skip|begin = start (시작하다)
+S|He used a {{simple}} word.|easy|long;new;rude;strange|simple = easy (쉬운, 간단한)
+S|This app is very {{useful}} for travelers.|helpful|popular;expensive;careful;hopeful|useful = helpful (유용한)
+S|I {{didn't expect to}} see you here.|didn't think I would|didn't want to;didn't have to;wasn't able to;wasn't happy to|didn't expect to = 예상하지 못했다
+S|We need to {{discuss}} this problem.|talk about|worry about;learn about;hear about;forget about|discuss = talk about (~에 대해 이야기하다)
+S|Emojis are used {{these days}}.|nowadays|long ago;on weekends;sometimes;one day|these days = nowadays (요즘)
+S|{{Be careful}} with such expressions.|Watch out|Have fun;Be happy;Be quick;Calm down|be careful = watch out (조심하다)
+S|He {{explained}} the situation to me in detail.|told about|asked about;laughed at;forgot;hid|explain = tell about (설명하다)
+S|Be {{polite}} when you text your teachers.|not rude|not kind;not careful;not quick;not nervous|polite = not rude (예의 바른)
+S|{{A lot of}} people use emojis.|Many|Few;Some;No;Most|a lot of + 복수 명사 = many (많은)
+S|The {{closest}} hotel is the Miraero.|nearest|cheapest;largest;oldest;best|closest = nearest (가장 가까운)
+S|Can you please say that {{again}}?|one more time|for the first time;in time;at a time;some other time|again = one more time (한 번 더)
+A|This is a {{casual}} party.|formal|small;boring;usual;friendly|casual(격식 없는) ↔ formal(격식 있는)
+A|People use emojis {{differently}}.|in the same way|in many ways;in a fun way;in some ways;in a new way|differently(다르게) ↔ in the same way(똑같이)
+A|The answer is very {{simple}}.|complicated|short;easy;correct;strange|simple(간단한) ↔ complicated(복잡한)
+A|She spelled my name {{correctly}}.|wrong|slowly;clearly;loudly;right|correctly(바르게) ↔ wrong(틀리게)
+A|He is always {{careful}} with his phone.|careless|busy;kind;happy;helpful|careful(조심하는) ↔ careless(부주의한)
+A|This tip is {{useful}}.|useless|used;careful;helpful;new|useful(유용한) ↔ useless(쓸모없는)
+A|My hotel is {{near}} the airport.|far from|next to;behind;in front of;close to|near(가까운) ↔ far from(먼)
+A|Say it {{louder}}, please.|more quietly|faster;again;more clearly;longer|loud(크게) ↔ quietly(조용히)
+A|I {{agree with}} you.|disagree with|talk with;worry about;listen to;learn from|agree(동의하다) ↔ disagree(동의하지 않다)
+A|He sent me a {{long}} message.|short|fast;funny;kind;strong|long(긴) ↔ short(짧은)
+A|{{Everybody}} uses emojis in the same way.|Nobody|Somebody;Anybody;Everyone;Each person|everybody(모든 사람) ↔ nobody(아무도 ~ 않다)
+A|She {{got on}} the plane.|got off|got up;got in;got out;got to|get on(타다) ↔ get off(내리다)
+A|The show {{begins}} at seven.|ends|opens;starts;moves;changes|begin(시작하다) ↔ end(끝나다)
+A|He {{asked}} a question.|answered|heard;wrote;repeated;thought of|ask(묻다) ↔ answer(답하다)
+A|I {{understood}} her message.|misunderstood|read;sent;received;forgot|understand(이해하다) ↔ misunderstand(오해하다)
+A|The movie made me {{smile}}.|frown|laugh;sleep;think;shout|smile(미소 짓다) ↔ frown(찡그리다)
+A|You may use this word when you {{speak}}.|listen|talk;text;sing;learn|speak(말하다) ↔ listen(듣다)
+A|It's {{possible}} to explain it by text.|impossible|easy;fun;important;better|possible(가능한) ↔ impossible(불가능한)
+A|He is a very {{polite}} teenager.|rude|smart;shy;quiet;kind|polite(예의 바른) ↔ rude(무례한)
+A|The plane {{took off}} at ten.|landed|flew;left;waited;stopped by|take off(이륙하다) ↔ land(착륙하다)
+T|Texting is the main way of ____ for many people these days.|communication|communicate;wedding;situation;airport|'의사소통'의 주된 방법 → communication(명사)
+T|Texting is the main way of communication, ____ for teenagers.|especially|easily;correctly;differently;anyway|'특히' 십 대에게 → especially
+T|Do you want to know how you can ____ better through texting?|communicate|communication;apologize;marry;spell out|더 잘 '소통하다' → communicate
+T|Here are some useful ____. They will help you text better.|tips|gates;dishes;gifts;capitals|유용한 '조언' → tips
+T|Do you think Henry's mother ____ understood BRT? – Probably not.|correctly|correct;differently;easy;late|'제대로' 이해했을까? → correctly(부사)
+T|You can use ____ like BRT or LOL when you text your friends.|expressions|weddings;airports;lists;issues|BRT 같은 '표현' → expressions
+T|Be ____ with such expressions when you text your teachers or parents.|careful|careless;facial;casual;close|부모님이나 선생님께 쓸 때 '조심해라' → careful
+T|Some of them may not know the ____ of such expressions.|meanings|means;gifts;faces;situations|표현의 '의미' → meanings
+T|You need to understand that people use emojis ____.|differently|different;difference;differ;same|동사 use를 꾸미는 부사 → differently
+T|When we talk with someone, we use not only words but also ____ expressions.|facial|face;casual;capital;close|'얼굴' 표정 → facial expressions
+T|We use facial expressions and body ____.|language|meaning;message;list;tip|body language: 몸짓 언어
+T|In texting, we use emojis ____ of body language.|instead|because;in place;out;front|instead of: ~ 대신에
+T|Sometimes, a little emoji can speak ____ than many words.|louder|loud;loudest;most loud;loudly|than → 비교급 louder
+T|The ____ is that not everybody uses emojis in the same way.|problem|gift;capital;dish;wedding|모두가 똑같이 쓰지 않는 것이 '문제' → problem
+T|In ____, the same emojis can mean different things to different people.|addition|add;fact of;front;instead|in addition: 게다가
+T|Did you really talk behind my ____?|back|front;head;face;side|talk behind one's back: 뒤에서 험담하다
+T|I want you to ____ to me because you said bad things about me.|apologize|congratulate;focus;marry;text back|나쁜 말을 했으니 '사과하다' → apologize
+T|Amy wanted to text Nari and explain the ____.|situation|wedding;airport;gift;dish|무슨 일인지 '상황'을 설명하다 → situation
+T|Texting is okay for ____ situations, but sometimes, you need to pick up the phone.|casual|sensitive;serious;dangerous;formal|문자로 충분한 '가벼운' 상황 → casual
+T|This is because ____ can easily happen when you text.|misunderstandings|weddings;capitals;airports;gates|문자로 하면 쉽게 생기는 것 → misunderstandings(오해)
+T|Do you need to talk about ____ issues with your friends? Then, call them.|sensitive|casual;funny;simple;easy|전화로 해야 하는 '민감한' 문제 → sensitive
+T|"Well, this is too much for a text," she said to ____ and called Nari.|herself|her;hers;she;himself|say to oneself: 혼잣말하다
+T|When you ____ on listening, you can understand your friends more easily.|focus|spell;expect;marry;apologize|듣기에 '집중하다' → focus on
+T|How do you ____ it? – It's O-l-i-v-i-a.|spell|expect;focus;stay;happen|'철자'를 말하다 → spell
+T|I can't find your name on the ____.|list|dish;gate;tip;capital|이름이 적힌 '명단' → list
+T|I'm looking for a place to ____ near the airport.|stay|spell;focus;text;marry|공항 근처에 '머물' 곳 → stay
+T|Your plane leaves at 10:30. Just go to ____ 13 by 10:00.|gate|dish;list;wedding;tip|비행기를 타는 '탑승구' → gate
+T|I didn't ____ to see you here at the airport. What a surprise!|expect|respect;explain;spell;focus|여기서 볼 줄 '예상하지' 못했다 → expect. respect는 '존중하다'
+T|Ottawa is the ____ of Canada.|capital|wedding;language;expression;dish|캐나다의 '수도' → capital
+T|He is getting ____ there next month. My parents will go to his wedding.|married|marry;marriage;marries;marrying|get married: 결혼하다
+B|I'm sorry, but how do you ____ your last name? – K-I-M.|spell|expect;marry;stay;happen|K-I-M이라고 '철자를 말하다' → spell
+B|Turn off the TV and ____ on your homework.|focus|respect;spell;expect;text|숙제에 '집중해' → focus on
+B|You broke her phone. You should ____ to her.|apologize|congratulate;marry;expect;focus|'사과해야' 한다 → apologize
+B|The teacher ____ the rules of the game again and again.|explained|expected;spelled;married;stayed|규칙을 '설명했다' → explained
+B|I ____ him to come early, but he was late.|expected|happened;respected;texted at;spelled|일찍 올 줄 '예상했다' → expected
+B|My cousin will ____ her boyfriend next spring.|marry|apologize;focus;spell;happen|남자 친구와 '결혼하다' → marry
+B|We ____ at a small hotel for three days.|stayed|spelled;happened;married;focused|호텔에 '머물렀다' → stayed
+B|What ____ to your leg? – I fell off my bike.|happened|expected;stayed;texted;married|무슨 일이 '일어났니' → happened
+B|We must ____ our parents and teachers.|respect|expect;spell;text;happen|부모님을 '존중하다' → respect. expect는 '예상하다'
+B|Don't ____ while you are driving. Look at the road.|text|respect;marry;apologize;focus|운전 중에 '문자하지' 마라 → text
+B|Seoul is the ____ of Korea.|capital|language;village;gate;expression|한국의 '수도' → capital
+B|How many ____ can you speak? – Two, Korean and English.|languages|dishes;gates;weddings;lists|한국어와 영어 → languages(언어)
+B|Bibimbap is a popular Korean ____.|dish|list;gift;tip;language|한국 '요리' → dish
+B|My aunt wore a white dress at her ____.|wedding|airport;gate;capital;list|하얀 드레스를 입은 '결혼식' → wedding
+B|Mom made a shopping ____: milk, eggs, and bread.|list|tip;dish;gate;gift|쇼핑 '목록' → list
+B|I know the word, but I don't know its ____.|meaning|gate;wedding;gift;capital|단어의 '의미' → meaning
+B|We arrived at the ____ two hours before our flight.|airport|capital;wedding;situation;bus stop|비행기를 타는 곳 → airport
+B|This book gives good ____ on how to study English.|tips|dishes;gates;lists of names;weddings|공부 '비결' → tips
+B|He opened his birthday ____ and smiled.|gift|gate;tip;language;capital|생일 '선물' → gift
+B|There was a small ____ between us, but now we are friends again.|misunderstanding|capital;airport;dish;wedding|다시 친해졌다 → misunderstanding(오해)
+B|In a dangerous ____, call 119.|situation|expression;dish;list;language|위험한 '상황' → situation
+B|"Break a leg" is an English ____. It means "Good luck."|expression|airport;capital;gate;situation|'행운을 빌어'라는 영어 '표현' → expression
+B|You can wear ____ clothes like jeans to the party.|casual|formal;facial;sensitive;careful|청바지 같은 '편한' 옷 → casual
+B|His age is a ____ subject. Don't ask him about it.|sensitive|useful;casual;facial;fun|묻지 말아야 할 '민감한' 주제 → sensitive
+B|The question was so ____ that everyone answered it.|simple|sensitive;difficult;capital;close|모두 답했다 → simple(간단한)
+B|A map is very ____ when you travel.|useful|useless;facial;casual;sensitive|여행할 때 '유용하다' → useful
+B|Be ____! The floor is wet.|careful|careless;useful;casual;simple|바닥이 젖었으니 '조심해' → careful
+B|The school is very ____ to my house. It takes only two minutes.|close|far;simple;late;casual|2분 거리 → close(가까운)
+B|It's cloudy. It will ____ rain this afternoon.|probably|correctly;easily;differently;anyway|흐리니 '아마' 비가 올 것이다 → probably
+B|All the answers were right. She did it ____.|correctly|differently;wrongly;probably;later|다 맞았다 → correctly(바르게)
+B|Twins often look the same, but they can think ____.|differently|correctly;same;likely;equally|생김새는 같지만 생각은 '다르게' → differently
+B|I'm busy now. Can I call you ____?|later|ago;already;before;anyway|지금은 바쁘니 '나중에' → later
+B|She solved the puzzle ____. It took only a minute.|easily|hardly;difficultly;rarely;badly|1분 만에 '쉽게' → easily
+B|I called you ____ your birthday.|on|in;at;for;to|날짜·요일 앞에는 on → on your birthday
+B|You can use a pencil instead ____ a pen.|of|to;for;with;from|instead of: ~ 대신에
+B|Can you ____ me your phone number, please?|tell|say;speak;talk;spell to|tell + 사람 + 내용. say, speak, talk는 이렇게 쓰지 않는다.
+B|She likes not only pizza ____ also pasta.|but|and;or;so;if|not only A but also B: A뿐만 아니라 B도
+B|I want you ____ the window. It's hot in here.|to open|open;opening;opens;opened|want + 사람 + to + 동사원형
+B|He can't come ____ he has a cold.|because|so;but;or;that|이유를 나타내는 because
+B|I don't know ____ his birthday is. Is it May 5 or June 5?|when|who;what for;how;why|날짜를 모른다 → when
+W|You should {{say sorry}} to her. You should ____ to her.|apologize;apologise|say sorry = apologize (사과하다)
+W|This is a birthday {{present}}.|gift|present = gift (선물)
+W|This book is {{helpful}} for students.|useful;good|helpful = useful (유용한)
+W|{{Maybe}} he is at home. He is ____ at home.|probably;perhaps;possibly;likely|maybe = probably (아마)
+W|The question was {{easy}}.|simple|easy = simple (쉬운, 간단한)
+W|My house is {{near}} the station. My house is ____ to the station.|close;next|near = close to (가까운)
+W|What {{took place}} last night?|happened;occurred|take place = happen. 과거이므로 happened
+W|The class will {{start}} soon.|begin|start = begin (시작하다)
+W|{{Give all your attention to}} your work. ____ on your work.|focus;concentrate|집중하다 = focus on
+W|I {{thought that he would}} win. I ____ him to win.|expected|~할 것이라 생각하다 = expect. 과거이므로 expected
+W|He {{told me the reasons}}. He ____ it to me.|explained|이유를 말해 주다 = explain. 과거이므로 explained
+W|They will {{become husband and wife}}. They will get ____.|married|부부가 되다 = get married (결혼하다)
+W|Tokyo is the {{most important city}} of Japan. It is the ____ of Japan.|capital|한 나라의 으뜸 도시 = capital (수도)
+W|I {{sent him a message with my phone}}. I ____ him.|texted;messaged|문자를 보내다 = text. 과거이므로 texted
+W|I have some {{good advice}} for you. I have some useful ____.|tips;tip|advice = tips (조언)
+W|{{Watch out}}! The dog is big. Be ____!|careful;cautious|watch out = be careful (조심하다)
+W|She wrote my name {{without any mistakes}}. She wrote it ____.|correctly;right;perfectly;well|실수 없이 = correctly (바르게)
+W|I'll do it {{after some time}}. I'll do it ____.|later;soon|after some time = later (나중에)
+W|We {{didn't do it in the same way}}. We did it ____.|differently|같지 않게 = differently (다르게)
+W|I found it {{without difficulty}}. I found it ____.|easily|어려움 없이 = easily (쉽게)
+W|These clothes are {{not formal}}. They are ____.|casual;comfortable;informal|not formal = casual (편한)
+W|We {{lived in a hotel for three days}}. We ____ there for three days.|stayed;stay|머무르다 = stay. 과거이므로 stayed
+W|{{Also}}, it is cheap. In ____, it is cheap.|addition|also = in addition (게다가)
+W|{{Got it.}} I ____.|understand;see;know;understood|Got it. = I understand. (알겠습니다.)
+W|I like fruit, {{and I like apples more than any other fruit}}. I like fruit, ____ apples.|especially;particularly|무엇보다도 = especially (특히)
+W|Emojis are popular {{nowadays}}. Emojis are popular these ____.|days|nowadays = these days (요즘)
+W|What do you {{want to say}} with this word? What do you ____?|mean|말하고자 하다 = mean (의미하다)
+W|French is {{what people in France speak}}. It is their ____.|language|사람들이 쓰는 말 = language (언어)
+W|I ate {{food}} from India. It was a famous Indian ____.|dish;meal|요리된 음식 = dish (요리)
+W|She is {{sixteen years old}}. She is a ____.|teenager;teen|열여섯 살 = teenager (십 대)
+W|We {{didn't understand each other correctly}}. There was a ____.|misunderstanding|서로 잘못 이해함 = misunderstanding (오해)
+W|You can take a plane {{here}}. This is an ____.|airport|비행기를 타는 곳 = airport (공항)
+W|Can you {{say it one more time}}? Can you say it ____?|again|one more time = again (다시)
+W|{{Many}} people use this app. A ____ of people use this app.|lot;number|many = a lot of (많은)
+W|I {{think}} he is sick. I ____ he is sick.|guess;believe;suppose|think = guess (~라고 생각하다)
+W|{{The letters of my name are}} L-E-E. I ____ my name L-E-E.|spell;write|철자를 말하다 = spell
+W|He {{spoke to himself}}. He ____ to himself, "I can do it."|said;thought|혼잣말하다 = say to oneself. 과거이므로 said
+W|{{Not everyone}} likes emojis. Not ____ likes emojis.|everybody|everyone = everybody (모든 사람)
+W|Please don't {{speak}} loudly.|talk;shout|speak = talk (말하다)
+W|This is a {{hard}} question. It's a ____ question.|difficult;tough|hard = difficult (어려운)
+W|You are {{all set}}. You are ____.|ready;prepared|all set = ready (준비된)
+W|{{Two people got married, and we went to the party}}. We went to the ____.|wedding|결혼하는 행사 = wedding (결혼식)
+W|I can't {{be there}}, but I'll call you. I can't ____ there.|go;come;get|be there = go there (가다)
+W|He {{phoned}} me last night. He ____ me last night.|called;rang|phone = call (전화하다). 과거이므로 called
+W|I don't know this word. What is the {{idea of this word}}? What is its ____?|meaning;definition|단어가 뜻하는 것 = meaning (의미)
+W|We {{share ideas and feelings by text}}. We ____ by text.|communicate;talk;chat|생각을 나누다 = communicate (소통하다)
+W|She {{is polite to old people because they are important}}. She ____ old people.|respects;respect|존중하다 = respect. 주어가 She이므로 respects
+W|The names are {{written one below another}}. It is a ____ of names.|list|차례로 적은 것 = list (목록)
+W|{{In place of}} texting, call her. ____ of texting, call her.|instead|in place of = instead of (~ 대신에)
+W|This is a {{subject that can hurt someone's feelings}}. It is a ____ subject.|sensitive;delicate|조심해야 하는 = sensitive (민감한)

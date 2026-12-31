@@ -1,0 +1,236 @@
+#title Lesson 8|Be Smart Online
+#not post share press shout
+#not salty spicy
+#not boring tired
+V|share|v|to let other people see or use something of yours|공유하다, 나누다|to hide something of yours so that other people cannot see it
+V|post|v|to put words or pictures on a website|게시하다|to take words or pictures off a website
+V|knock|v|to hit a door with your hand so that someone will open it|두드리다|to open a door with a key and go in quietly
+V|break|v|to make something fall into pieces or stop working|부수다, 깨뜨리다|to put the pieces of something together again
+V|shout|v|to say something in a very loud voice|외치다|to say something in a very soft voice
+V|forgive|v|to stop being angry with someone who did something wrong|용서하다|to start being angry with someone who did nothing wrong
+V|worry|v|to feel afraid that something bad may happen|걱정하다|to feel happy that something good may happen
+V|press|v|to push something with your finger|누르다|to pull something with your finger
+V|agree|v|to have the same opinion as someone|동의하다|to have a different opinion from someone
+V|jump|v|to push yourself up into the air with your legs|뛰다|to lie down on the floor with your legs straight
+V|clean|v|to make something free from dirt|청소하다|to make something covered with dirt
+V|delete|v|to remove a post, a word, or a file|삭제하다|to write a post, a word, or a file
+V|cottage|n|a small house in the country|작은 집, 오두막|a tall building in the city
+V|forest|n|a large area with many trees|숲|a large area with sand and no trees
+V|bowl|n|a deep round dish for soup or rice|그릇, 사발|a flat square board for cutting meat
+V|follower|n|a person who reads or watches your posts on social media|팔로워|a person who never sees your posts on social media
+V|permission|n|the act of saying that someone may do something|허락|the act of saying that someone may not do something
+V|surprise|n|the feeling you have when something happens that you did not expect|놀람|the feeling you have when everything happens just as you expected
+V|hour|n|sixty minutes|한 시간|sixty seconds
+V|actor|n|a person who plays a part in a movie or a play|배우|a person who watches a movie or a play
+V|model|n|one type of a thing, such as a phone or a car|모델, 기종|every type of phone or car in the world
+V|town|n|a place with houses and shops that is smaller than a city|소도시, 읍|a place with houses and shops that is larger than a city
+V|golden|adj|having the color of gold|금빛의|having the color of snow
+V|bored|adj|tired because something is not interesting|지루해하는|excited because something is very interesting
+V|shocking|adj|making people very surprised, often in a bad way|충격적인|making people feel calm and sleepy
+V|terrible|adj|very bad|끔찍한|very good
+V|sorry|adj|feeling bad because you did something wrong|미안한|feeling good because you did something right
+V|wrong|adj|not right or not good|잘못된, 틀린|right and good
+V|light|adj|not heavy|가벼운|very heavy
+V|thick|adj|having a long distance between two sides, like a big book|두꺼운|having a short distance between two sides, like a sheet of paper
+V|salty|adj|having too much salt|짠|having too much sugar
+V|spicy|adj|having a strong hot taste|매운|having a soft sweet taste
+V|helpful|adj|giving help; useful|도움이 되는|giving no help; useless
+V|unique|adj|different from all others|독특한|the same as all others
+V|cheap|adj|not costing much money|값이 싼|costing a lot of money
+V|funny|adj|making people laugh|웃기는|making people cry
+V|angrily|adv|in a way that shows that you are not happy with someone|화가 나서|in a way that shows that you are pleased with someone
+V|forever|adv|for all time in the future|영원히|for only a short time
+V|soon|adv|in a short time from now|곧|a long time from now
+V|upstairs|adv|to a higher floor of a building|위층으로|to a lower floor of a building
+V|already|adv|before now|이미, 벌써|not until now
+Y|give gave given;get got gotten;find found found;eat ate eaten;break broke broken;take took taken;feel felt felt;fall fell fallen;see saw seen;come came come;think thought thought;go went gone;know knew known;forgive forgave forgiven;understand understood understood;read read read;buy bought bought;put put put;knock knocked knocked;jump jumped jumped;press pressed pressed;delete deleted deleted;share shared shared;worry worried worried;cry cried cried;try tried tried;stop stopped stopped
+K|유의어|begin - start;shout - yell;delete - remove;angry - mad;forest - woods;funny - humorous;reply - answer;terrible - awful;shop - store
+K|반의어|cheap - expensive;light - heavy;thick - thin;agree - disagree;wrong - right;upstairs - downstairs;love - hate;top - bottom;boring - interesting;clean - dirty
+K|형용사 - 부사|angry - angrily;easy - easily;sad - sadly;real - really;happy - happily;soft - softly;terrible - terribly
+K|명사 - 형용사|salt - salty;spice - spicy;fame - famous;help - helpful;gold - golden;color - colorful;care - careful
+K|동사 - 사람|follow - follower;act - actor;report - reporter;read - reader;write - writer;visit - visitor
+K|원급 - 비교급|light - lighter;cheap - cheaper;heavy - heavier;smart - smarter;funny - funnier;thick - thicker
+K|원형 - 과거형|break - broke;fall - fell;feel - felt;take - took;eat - ate;give - gave
+K|동사 - 명사|permit - permission;decide - decision;invite - invitation;agree - agreement;move - movement;argue - argument
+P|She jumped on the chair, and it ____.|broke|broken;breaked;break;breaks|앞의 jumped와 같은 과거 → broke. break - broke - broken
+P|She felt tired and ____ asleep in the smallest bed.|fell|fall;fallen;felled;feel|felt와 같은 과거 → fell asleep (잠들었다)
+P|At first, people didn't ____ her many likes.|give|gave;given;gives;giving|didn't + 동사원형 → give
+P|Someone ____ my soup and went upstairs.|ate|eaten;eat;eated;eating|went와 같은 과거 → ate
+P|You have ____ into our house!|broken|broke;break;breaks;breaking|have + p.p. → broken. break into: 침입하다
+P|Mother Bear ____ a phone next to Goldilocks.|found|find;founded;finded;finding|주어가 Mother Bear인데 find에 -s가 없고 과거의 일 → found
+P|Please ____ me. I'm so sorry.|forgive|forgave;forgiven;forgives;forgiving|Please + 동사원형 → forgive
+P|She ____ many selfies in the cottage yesterday.|took|taken;taked;take;taking|yesterday → 과거. take - took - taken
+G|It was ____ dark, and it started to rain.|getting|geting;get;got;gotten|was + v-ing → getting (t를 한 번 더)
+G|She was ____ a walk in the forest.|taking|takeing;take;took;takes|was + v-ing → take a walk: taking
+G|Think twice before ____ photos of other people.|sharing|shareing;share;shared;shares|before + v-ing → sharing (e를 뺀다)
+G|My phone is not ____ now. I need a new one.|working|workking;work;worked;works|is + v-ing → working (작동하다)
+S|There was a little girl with golden hair in a {{small}} town.|little|big;old;busy;quiet|small = little (작은)
+S|{{At first}}, she posted everyday things.|In the beginning|In the end;In a minute;At last;At once|at first = in the beginning (처음에는). at last는 '마침내'
+S|Her followers {{soon}} got bored.|in a short time|a long time ago;every day;never;after a year|soon = 짧은 시간 안에 (곧)
+S|So, she {{decided}} to post more shocking pictures.|chose|refused;forgot;stopped;failed|decide = choose (~하기로 정하다)
+S|She was {{taking a walk}} in the forest.|walking|resting;sleeping;running fast;camping|take a walk = walk (산책하다)
+S|It {{started}} to rain.|began|stopped;forgot;continued;needed|start = begin (시작하다)
+S|She took selfies with a {{smile}}.|happy face|sad face;loud voice;new camera;tired look|smile = 행복한 얼굴 (미소)
+S|She jumped on the chair {{again and again}}.|many times|only once;at last;for a second;all alone|again and again = many times (여러 번)
+S|It broke, but she didn't {{care}}.|worry about it|laugh about it;look at it;pay for it;fix it|not care = 신경 쓰지 않다
+S|"It's so fun!" {{shouted}} Goldilocks.|yelled|whispered;laughed;thought;sang|shout = yell (소리치다)
+S|She {{fell asleep}} in the smallest bed.|started to sleep|woke up;stayed awake;sat down;got up early|fall asleep = 잠들다
+S|{{About}} an hour later, three bears came home.|Around|Exactly;Over;Within;Before|about + 시간 = around (약)
+S|This is {{terrible}}! Look at my chair!|very bad|very funny;very nice;very small;very cheap|terrible = very bad (끔찍한)
+S|You posted these pictures without our {{permission}}.|saying yes|saying sorry;saying hello;taking part;paying money|permission = '해도 된다'는 말 (허락)
+S|All summer long, Goldilocks worked {{hard}}.|with a lot of effort|for a short time;in a strange way;with no help;only at night|work hard = 열심히 일하다. hardly(거의 ~ 않다)와 다르다.
+S|I {{deleted}} all my posts of your cottage.|removed|wrote;shared;saved;read|delete = remove (지우다)
+S|Your posts will live on {{forever}}.|for all time|for a week;for a while;until tomorrow;from time to time|forever = for all time (영원히)
+S|{{From now on}}, I'll think twice.|After this|Before this;Long ago;Sometimes;Yesterday|from now on = after this (이제부터)
+S|I'll {{think twice}} before I press POST.|think carefully|think fast;stop thinking;think the same;forget quickly|think twice = 신중히 생각하다
+S|I think math is {{difficult}}.|hard|easy;boring;useful;fun|difficult = hard (어려운)
+S|{{I think so, too.}}|I agree.|I'm sorry.;I don't agree.;I have no idea.;I don't care.|I think so, too. = I agree. (나도 그렇게 생각해)
+S|I think this pasta is {{pretty}} good.|quite|beautifully;a little;not;never|여기서 pretty = quite (꽤). '예쁜'이 아니다.
+S|This movie looks a little {{boring}}.|not interesting|not long;not sad;not real;not new|boring = not interesting (지루한)
+S|Cleaning robots are very {{helpful}}.|useful|careful;expensive;heavy;cheap|helpful = useful (유용한)
+S|{{I'd love to}}, but the book is too thick.|I want to|I have to;I used to;I'm able to;I'm afraid to|I'd love to = I want to (그러고 싶다)
+S|The e-book is {{cheaper}} than the paper book.|less expensive|less heavy;more popular;more useful;less thick|cheaper = less expensive (더 싼)
+S|The color of this hat is very {{unique}}.|special|common;bright;simple;dark|unique = special (독특한, 특별한)
+S|Do you like it? – No, {{not at all}}.|not even a little|a little;of course;not yet;very much|not at all = 전혀 아니다
+S|{{What do you think of}} this phone?|How do you feel about|Where did you buy;Why do you need;When did you get;How often do you use|What do you think of ~? = 의견 묻기
+S|My phone is {{not working}}.|broken|new;cheap;light;popular|not working = broken (고장 난)
+A|This e-book reader is very {{light}}.|heavy|bright;thin;small;cheap|여기서 light(가벼운) ↔ heavy(무거운)
+A|The book is too {{thick}}.|thin|short;wide;light;big|thick(두꺼운) ↔ thin(얇은)
+A|These things are {{wrong}}.|right|left;bad;false;strange|wrong(잘못된) ↔ right(옳은)
+A|They went {{upstairs}}.|downstairs|outside;inside;upset;away|upstairs(위층으로) ↔ downstairs(아래층으로)
+A|I {{agree with}} you.|disagree with|listen to;argue about;look at;talk to|agree(동의하다) ↔ disagree(동의하지 않다)
+A|This hat is not {{cheap}}.|expensive|free;small;light;popular|cheap(싼) ↔ expensive(비싼)
+A|It was getting {{dark}}.|light|late;heavy;cold;deep|dark(어두운) ↔ light(밝은)
+A|She {{opened}} the door.|closed|knocked on;painted;broke;pushed|open(열다) ↔ close(닫다)
+A|This robot is {{useful}}.|useless|careful;used;cheap;helpful|useful(유용한) ↔ useless(쓸모없는)
+A|The story is very {{interesting}}.|boring|bored;exciting;shocking;surprising|interesting(재미있는) ↔ boring(지루한)
+A|He {{fell asleep}} at ten.|woke up|lay down;came home;got tired;went upstairs|fall asleep(잠들다) ↔ wake up(깨다)
+A|This bed is the {{softest}} one.|hardest|lightest;warmest;oldest;highest|soft(부드러운) ↔ hard(딱딱한)
+A|She is always {{polite}} to the bears.|rude|kind;honest;shy;afraid|polite(예의 바른) ↔ rude(무례한)
+A|I read the {{beginning}} of the story.|end|title;middle;page;first part|beginning(처음) ↔ end(끝)
+A|He {{laughed}} loudly.|cried|smiled;shouted;danced;slept|laugh(웃다) ↔ cry(울다)
+A|She told the {{truth}}.|lie|story;joke;secret;fact|truth(진실) ↔ lie(거짓말)
+A|The bears are {{angry}} now.|pleased|hungry;tired;afraid;mad|angry(화난) ↔ pleased(기쁜)
+A|The soup is too {{hot}}.|cold|spicy;salty;sweet;warm|hot(뜨거운) ↔ cold(차가운)
+A|She {{raised}} her hand.|lowered|washed;waved;shook;lifted|raise(들어 올리다) ↔ lower(내리다). lift는 유의어이다.
+A|The forest was {{noisy}}.|silent|dark;wide;green;loud|noisy(시끄러운) ↔ silent(조용한)
+T|There was a little girl with ____ hair in a small town.|golden|salty;light in weight;spicy;helpful|'금빛' 머리 → golden
+T|She liked to ____ photos on social media.|share|knock;break;forgive;agree|사진을 '공유하다' → share
+T|At first, she posted ____ things, but people didn't give her many likes.|everyday|every day;someday;today;day by day|명사 앞의 형용사: everyday(일상의). every day는 '매일'(부사)
+T|"What should I do to ____ more likes?" she thought.|get|give;lose;forget;press|'좋아요'를 더 '받다' → get
+T|I know! I should ____ funny pictures on social media.|post|knock;agree;worry;forgive|사진을 '올리다' → post
+T|Her followers, however, soon got ____ because the posts were all the same.|bored|boring;boredom;bores;to bore|지루해진 '사람' → bored. boring은 '지루하게 하는'
+T|So, she decided to post more ____ pictures. People were very surprised.|shocking|shocked;shock;boring;sleepy|놀라게 '하는' 사진 → shocking. shocked는 놀란 사람의 느낌
+T|One day, she was taking a walk in the forest and found a ____.|cottage|bowl;follower;permission;model|숲속에서 찾은 작은 집 → cottage
+T|She ____ on the door, but there was no answer.|knocked|deleted;agreed;posted;shared|문을 '두드렸다' → knocked
+T|There were three ____ of soup on a table.|bowls|pieces;slices;pairs;loaves|수프 세 '그릇' → bowls
+T|She ate the smallest one and took ____ with a smile.|selfies|followers;permissions;opinions;hours|웃으며 찍은 것 → selfies
+T|She jumped on the smallest chair again and ____.|again|never;ago;also;once more time|again and again: 자꾸, 여러 번
+T|She felt tired and fell ____ in the smallest bed.|asleep|sleep;sleepy;sleeping;slept|fall asleep: 잠들다
+T|About an hour ____, three bears came home.|later|late;lately;ago;last|한 시간 '뒤에' → later. ago는 '~ 전에'
+T|"Someone ate my soup and ____ my chair!" cried Baby Bear.|broke|forgave;knocked;agreed;pressed|의자를 '부쉈다' → broke
+T|"Look at all these posts of our home," shouted Mother Bear ____.|angrily|angry;happily;anger;angrier|동사 shouted를 꾸미는 부사 → angrily(화가 나서)
+T|Goldilocks jumped up in ____ when she saw the bears.|surprise|permission;cottage;forest;order|in surprise: 놀라서
+T|You broke ____ our house and posted these pictures.|into|on;up with;out of;off|break into: ~에 침입하다
+T|You posted these pictures without our ____.|permission|surprise;follower;forest;smile|'허락' 없이 → permission
+T|Please ____ me. I'm so sorry.|forgive|forget;press;delete;agree|미안하니 '용서해' 주세요 → forgive
+T|I'll clean your house every day until the ____ of the summer.|end|top;last;final;finish line|여름이 '끝날' 때까지 → end
+T|I ____ all my posts of your cottage, so please don't worry.|deleted|shared;posted;pressed;broke|다 '지웠으니' 걱정 마세요 → deleted
+T|Other people ____ shared them on social media. It's too late.|already|yet;soon;never;hardly|이미 늦었다 → already(이미)
+T|Your posts will live on ____. They will never go away.|forever|soon;already;yesterday;once|절대 사라지지 않는다 → forever
+T|From now ____, I'll think twice before I press POST.|on|off;in;up;at|from now on: 이제부터
+T|I'll think ____ before I press POST.|twice|second;double;two;again two|think twice: 두 번(신중히) 생각하다
+T|What do you think ____ this pasta? – I think it's pretty good.|about|for;on;to;with|What do you think about ~?: ~을 어떻게 생각해?
+T|I don't think so. I think it's too ____. I need some water.|salty|cheap;light;helpful;unique|파스타가 '짜다' → salty
+T|I'd love to buy the book, but it's too ____ and heavy.|thick|cheap;light;salty;funny|무겁고 '두껍다' → thick
+T|Why don't you buy the e-book then? It's ____ than the paper book.|cheaper|cheap;cheapest;more cheap;the cheapest|than → 비교급 cheaper
+B|Please ____ before you enter my room.|knock|shout;break;delete;jump|방에 들어오기 전에 '노크해' → knock
+B|If you ____ the red button, the machine will stop.|press|share;post;forgive;knock|버튼을 '누르다' → press
+B|I'm sorry I lied to you. Can you ____ me?|forgive|press;agree;share;delete|거짓말을 '용서하다' → forgive
+B|Don't ____. Everything will be fine.|worry|smile;agree;relax;sleep|다 괜찮을 거니 '걱정하지' 마 → worry
+B|I think soccer is the best sport. Do you ____?|agree|share;forgive;delete;worry|'동의하니?' → agree
+B|He dropped the cup, and it ____ into pieces.|broke|knocked;jumped;pressed;shared|컵이 산산조각 '났다' → broke
+B|You don't have to ____. I can hear you well.|shout|listen;press;agree;knock|잘 들리니 '소리칠' 필요 없다 → shout
+B|Rabbits can ____ very high.|jump|press;knock;delete;share|토끼는 높이 '뛴다' → jump
+B|My phone was full, so I ____ some old photos.|deleted|took;posted;shared with;bought|저장 공간이 꽉 차서 '지웠다' → deleted
+B|She ____ a video of her cat on her blog, and many people watched it.|posted|knocked;agreed;forgave;pressed|블로그에 영상을 '올렸다' → posted
+B|You can't take pictures here without ____.|permission|surprise;followers;smiles;opinion|'허락' 없이 찍을 수 없다 → permission
+B|The YouTuber has two million ____.|followers|cottages;bowls;permissions;hours|200만 '팔로워' → followers
+B|There are many trees and wild animals in the ____.|forest|desert;bowl;cottage;classroom|나무와 동물이 많은 곳 → forest
+B|My grandparents live in a small ____ by the lake.|cottage|bowl;model;forest;surprise|호숫가의 '작은 집' → cottage
+B|I ate a ____ of rice for breakfast.|bowl|slice;pair;sheet;loaf|a bowl of rice: 밥 한 그릇
+B|What a ____! I didn't expect to see you here.|surprise|permission;follower;forest;cottage|예상하지 못했다 → surprise(놀라운 일)
+B|There are sixty minutes in an ____.|hour|minute;day;evening;answer|60분 = hour(한 시간)
+B|He is a famous ____. He was in three movies last year.|actor|follower;reporter;pilot;teacher|영화에 나온 사람 → actor(배우)
+B|This is the newest ____ of our electric cars.|model|bowl;hour;surprise;permission|전기차 최신 '모델' → model
+B|I'm ____. There is nothing to do here.|bored|boring;excited;interesting;shocked|할 일이 없어서 '지루한' 느낌 → bored
+B|His speech was so ____ that many students fell asleep.|boring|bored;shocking;interested;funny|잠들게 할 만큼 '지루한' → boring
+B|Yuck! This milk tastes ____.|terrible|delicious;sweet;cheap;helpful|으! 맛이 '끔찍하다' → terrible
+B|I'm ____ that I broke your window.|sorry|glad;proud;excited;funny|창문을 깨서 '미안하다' → sorry
+B|Two plus two is five? That's ____.|wrong|right;light;helpful;unique|2+2=5는 '틀렸다' → wrong
+B|This bag is so ____ that a child can carry it.|light|heavy;thick;expensive;dark|아이도 들 수 있다 → light(가벼운)
+B|The dictionary is very ____. It has 2,000 pages.|thick|thin;light;salty;spicy|2,000쪽 → thick(두꺼운)
+B|I put too much salt in the soup, so it is ____.|salty|sweet;spicy;fresh;sour|소금을 많이 넣어 '짜다' → salty
+B|Kimchi is too ____ for my little brother. He needs some water.|spicy|sweet;light;thick;cheap|동생에게 김치는 '맵다' → spicy
+B|Thank you for your advice. It was very ____.|helpful|useless;helpless;terrible;boring|조언이 '도움이 되었다' → helpful. helpless는 '무력한'
+B|These shoes are ____. They are only five dollars.|cheap|expensive;heavy;unique;terrible|5달러밖에 안 한다 → cheap
+B|The comedian told us a ____ story, and we all laughed.|funny|sad;boring;scary;serious|모두 웃었다 → funny
+B|No one else has a hat like this. It's ____.|unique|common;same;usual;cheap|아무도 없는 '독특한' 모자 → unique
+B|"Who ate my cake?" Tom shouted ____.|angrily|happily;quietly;angry;sleepily|케이크를 먹어서 '화가 나서' → angrily
+B|My bedroom is ____, and the kitchen is on the first floor.|upstairs|outside;downtown;forever;inside out|부엌은 1층, 침실은 '위층에' → upstairs
+B|The bus will come ____. Let's wait a few more minutes.|soon|already;forever;ago;yesterday|몇 분만 기다리면 '곧' → soon
+B|I've ____ finished my homework, so I can play now.|already|yet;never;not;soon|'이미' 끝내서 놀 수 있다 → already
+B|They promised to love each other ____.|forever|already;upstairs;ago;late|'영원히' 사랑하기로 약속 → forever
+B|It was ____ dark outside, so we went back home.|getting|falling;making;taking;putting|get dark: 어두워지다
+B|I was so tired that I ____ asleep on the sofa.|fell|felt;did;made;went to|fall asleep: 잠들다 → fell
+B|My favorite singer is coming to Korea. I can't wait to ____ her!|see|saw;seeing;seen;sees|can't wait to + 동사원형 → see
+W|Don't {{yell}} at the children.|shout;scream;cry|yell = shout (소리치다)
+W|I {{removed}} the app from my phone.|deleted;erased;delete|remove = delete (지우다). 과거이므로 deleted
+W|I {{have the same opinion}}. I ____ with you.|agree|의견이 같다 = agree (동의하다)
+W|He {{put}} a new picture {{on his blog}}. He ____ a new picture.|posted;uploaded;post;shared|블로그에 올리다 = post. 과거이므로 posted
+W|Please {{push}} this button.|press;hit;click|push = press (누르다)
+W|She {{hit the door with her hand}}. She ____ on the door.|knocked;knock|문을 두드리다 = knock. 과거이므로 knocked
+W|Can I take this? I need you to {{say yes}}. I need your ____.|permission;okay|해도 된다는 말 = permission (허락)
+W|The movie was {{not interesting}}.|boring;dull|not interesting = boring (지루한)
+W|This box is {{not heavy}}.|light|not heavy = light (가벼운)
+W|This coat is {{not expensive}}.|cheap;inexpensive|not expensive = cheap (싼)
+W|The weather is {{very bad}} today.|terrible;awful;horrible|very bad = terrible (끔찍한)
+W|Your answer is {{not right}}.|wrong;incorrect|not right = wrong (틀린)
+W|The {{woods}} are full of birds.|forest;forests|woods = forest (숲)
+W|I will love you {{for all time}}.|forever;always|for all time = forever (영원히)
+W|I'll be back {{in a short time}}.|soon;shortly|in a short time = soon (곧)
+W|Your advice was very {{useful}}.|helpful|useful = helpful (도움이 되는)
+W|This soup has {{too much salt}}. It is ____.|salty|소금이 많은 = salty (짠)
+W|Red peppers are {{very hot in my mouth}}. They are ____.|spicy;hot|입이 매운 = spicy (매운)
+W|My little brother {{made me laugh}}. He is ____.|funny;humorous|웃게 하는 = funny (웃기는)
+W|The movie {{started}} at six.|began;begin|start = begin. 과거이므로 began
+W|{{In the beginning}}, I didn't like the food. At ____, I didn't like the food.|first|in the beginning = at first (처음에는)
+W|She was {{very tired and started to sleep}}. She fell ____.|asleep|잠들다 = fall asleep
+W|Let's {{walk}} in the park. Let's take a ____ in the park.|walk|walk = take a walk (산책하다)
+W|He lives in a {{small house in the country}}.|cottage;cabin|시골의 작은 집 = cottage
+W|The class was {{sixty minutes}} long. It was an ____ long.|hour|sixty minutes = an hour (한 시간)
+W|He {{plays a part in movies}}. He is an ____.|actor;artist|영화에 나오는 사람 = actor (배우)
+W|I {{feel bad about}} breaking your cup. I'm ____ about it.|sorry|feel bad about = be sorry about (미안해하다)
+W|Ten people {{read her posts every day}}. She has ten ____.|followers;fans;readers;follower|글을 보는 사람들 = followers
+W|The two brothers {{both used}} one room. They ____ one room.|shared;share|함께 쓰다 = share. 과거이므로 shared
+W|The bedroom is {{on the higher floor}}. It is ____.|upstairs;up|위층에 = upstairs
+W|{{Think carefully}} before you press the button. Think ____.|twice;again|think twice = 신중히 생각하다
+W|He looked at me {{with an angry face}}. He looked at me ____.|angrily|화가 나서 = angrily
+W|I {{stopped being angry with}} my friend. I ____ my friend.|forgave;forgive|더는 화내지 않다 = forgive. 과거형 forgave
+W|This book is {{not thin}}.|thick;fat|not thin = thick (두꺼운)
+W|Her ring is {{different from all others}}. It is ____.|unique;special;original|하나뿐인 = unique (독특한)
+W|I was {{tired of the long story}}. I was ____.|bored|지루해진 = bored
+W|The news was {{very surprising}}.|shocking;amazing|very surprising = shocking (충격적인)
+W|Someone {{went into my house without permission}}. Someone ____ into my house.|broke;break|침입하다 = break into. 과거이므로 broke
+W|He {{put his ideas into words in a loud voice}}. He spoke very ____.|loudly;loud|큰 소리로 = loudly
+W|My computer {{is not working}}. My computer is ____.|broken|작동하지 않는 = broken (고장 난)
+W|I'd like to {{buy}} a new phone. I'd like to ____ a new phone.|get;purchase|buy = get (사다)
+W|She has {{hair like gold}}. She has ____ hair.|golden;gold;blond;blonde|gold의 형용사 = golden (금빛의)
+W|The boy {{got a big surprise}}. He was ____.|surprised;shocked;amazed|놀란 = surprised
+W|They {{made the room clean}}. They ____ the room.|cleaned;clean;tidied|깨끗하게 하다 = clean. 과거이므로 cleaned
+W|He {{felt afraid that he would fail}}. He ____ about the test.|worried;worry|안 좋은 일을 두려워하다 = worry. 과거이므로 worried
+W|This book is {{quite}} good.|pretty;very;really;rather|여기서 pretty = quite (꽤)
+W|I'd {{love}} to go with you. I'd ____ to go with you.|like|would love to = would like to (~하고 싶다)
+W|{{After this}}, I'll be careful. From now ____, I'll be careful.|on|after this = from now on (이제부터)
+W|The cup fell and {{went into pieces}}. The cup ____.|broke;shattered;break|산산조각 나다 = break. 과거이므로 broke
+W|{{Around}} ten people came to the party.|about;almost;nearly|around = about (약)
