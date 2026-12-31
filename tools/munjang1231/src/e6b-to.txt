@@ -1,0 +1,155 @@
+#? to + v 를 쓸 것
+#! 문장 맨 앞 S 자리의 to + v 는 「~하는 것은」이에요. 단수라서 is · was 를 써요. (It is … to + v 로 써도 맞아요)
+e|게임을 하는 것은 재미있다.||play games =it= is {fun|interesting}
+e|방을 청소하는 것은 쉽다.||clean {the|a} room =it= is easy
+e|노래하는 것은 재미있었다.||sing =it= was {fun|interesting}
+e|물을 마시는 것은 중요하다.||drink water =it= is important
+e|친구를 사귀는 것은 어렵다.||make {a friend|friends} =it= is {hard|difficult}
+e|책을 읽는 것은 유용하다.||read {books|a book} =it= is useful
+e|강에서 수영하는 것은 위험하다.||swim in {the|a} river =it= is dangerous
+e|집을 사는 것은 어렵다.||buy {a house|houses} =it= is {hard|difficult}
+e|케이크를 만드는 것은 재미있었다.||make {a cake|cakes} =it= was {fun|interesting}
+e|일찍 일어나는 것은 좋다.||{get|wake} up early =it= is good
+e|영어를 배우는 것은 재미있다.||learn English =it= is {fun|interesting}
+e|돈을 버는 것은 어렵다.||{earn|make} money =it= is {hard|difficult}
+e|기타를 치는 것은 신났다.||play the guitar =it= was exciting
+e|산책하는 것은 건강에 좋다.|take a walk,good,health|{take a walk|walk} =it= is good for {your|the|} health
+n|매일 물을 마시는 것은 중요하다.||drink water {every day|each day} =it= is important
+n|새 친구들을 만나는 것은 신나는 일이다.||{meet|make} new friends =it= is {exciting|an exciting thing}
+n|혼자 여행하는 것은 쉽지 않다.||travel alone =it= is not easy
+n|오래된 자전거를 고치는 것은 어려웠다.||fix {an|the} old bike =it= was {difficult|hard}|to fix old bikes was {difficult|hard}
+n|토마토를 키우는 것은 재미있었다.||grow {tomatoes|a tomato} =it= was {interesting|fun}
+n|바다에서 수영하는 것은 위험했다.||swim in the {sea|ocean} =it= was dangerous
+n|긴 책을 읽는 것은 쉽지 않다.||read {a long book|long books} =it= is not easy
+n|개를 훈련시키는 것은 어렵지 않았다.||train {a|the} dog =it= was not {difficult|hard}|to train dogs was not {difficult|hard}
+n|밤에 라면을 먹는 것은 건강에 나쁘다.|eat ramen,at night,bad,health|eat ramen at night =it= is bad for {your|the|} health
+n|도서관에서 조용히 말하는 것은 중요하다.|speak,quietly,library,important|{speak|talk} quietly {in|at} {the|a} library =it= is important
+n|열쇠를 찾는 것은 매우 어려웠다.||find {the|a} key =it= was very/ {difficult|hard}|to find keys was very/ {difficult|hard}
+n|좋은 책을 고르는 것은 중요하다.||choose {a good book|good books} =it= is important
+n|추운 겨울에 뛰는 것은 힘들다.|run,cold winter,hard|run in {the|a|} cold winter =it= is {hard|difficult}
+n|시험 전에 자는 것은 필요하다.|sleep,before,test,necessary|sleep before {the|a} test =it= is necessary|to sleep before tests is necessary
+n|다른 사람들을 돕는 것은 나의 기쁨이다.|help,others,joy|help {others|other people} =it= is my joy
+h|채소를 먹는 것은 좋지만, 채소를 요리하는 것은 어렵다.|eat,vegetables,good,cook,hard|eat vegetables =it= is good ;but {to cook {vegetables|them} is|it is} {hard|difficult}
+h|그 나무에 오르는 것은 위험하니?|climb,tree,dangerous|is it dangerous to climb the tree?|is to climb the tree dangerous?
+h|아침을 먹는 것은 왜 중요하니?|why,eat breakfast,important|why is it important to {eat|have} breakfast?|why is to {eat|have} breakfast important?
+h|일기를 쓰는 것은 지루하지 않고, 재미있다.|keep a diary,boring,fun|{keep|write} a diary =it= is not boring ;but it is {fun|interesting}|to {keep|write} a diary is not boring but {fun|interesting}|to {keep|write} a diary is not boring ;and it is {fun|interesting}|it is not boring but {fun|interesting} to {keep|write} a diary|to {keep|write} a diary is {fun|interesting}, not boring
+h|큰 도시에서 사는 것은 편리하지만, 비싸다.|live,big city,convenient,expensive|live in {a|the} big city =it= is convenient ;but it is expensive|to live in {a|the} big city is convenient but expensive|to live in big cities is convenient but expensive|it is convenient but expensive to live in {a|the} big city
+h|눈 오는 날에 운전하는 것은 안전하지 않았다.|drive,on a snowy day,safe|drive on {a|the} snowy day =it= was not safe|to drive on snowy days was not safe|it was not safe to drive on snowy days
+#! want · hope · decide · plan · need 뒤 O 자리에는 to + v 를 써요. to 뒤는 항상 원형!
+e|나는 물을 마시고 싶다.||I {want|would like} to drink {|some} water
+e|그녀는 자고 싶어 한다.||she {wants|would like} to sleep
+e|우리는 너를 보기를 희망한다.||we hope to see you
+e|Tom은 피자를 먹고 싶어 한다.||Tom {wants|would like} to eat {|a|some} pizza
+e|그는 떠나기로 결정했다.||he decided to leave
+e|그들은 그 경기에서 이기기를 희망한다.||they hope to win the game
+e|나는 쉴 필요가 있다.||I need to {rest|take a rest}
+e|Mia는 집에 가기로 결정했다.||Mia decided to go home
+e|우리는 부산에 갈 계획이다.||we {plan|are planning} to go to Busan
+e|그녀는 춤추는 것을 배웠다.||she learned to dance
+e|나는 그 문을 여는 것을 잊었다.||I forgot to open the door
+e|Jack은 새 차를 사고 싶어 한다.||Jack {wants|would like} to buy {a|the} new car
+e|그 아기는 울기 시작했다.||the baby started to cry
+e|그는 우리를 돕기로 약속했다.||he promised to help us
+e|나는 수영하는 것을 좋아한다.||I like to swim
+e|그들은 하늘로 날기를 원한다.|want,fly,sky|they {want|would like} to fly {to|in|into} the sky
+e|Jane은 나와 이야기하고 싶어 한다.||Jane {wants|would like} to {talk|speak} {to|with} me
+e|우리는 일찍 일어날 필요가 있다.||we need to {get|wake} up early
+n|나는 그 영화를 다시 보고 싶다.||I {want|would like} to {see|watch} the movie again
+n|그녀는 오래 자기를 바란다.|wish,sleep,for a long time|she wishes to sleep for a long time
+n|나는 매운 음식을 먹고 싶지 않다.||I do not want to eat {|the|any} spicy food
+n|Syd는 내일 그 할머니를 돕기로 계획한다.|plan,help,old woman,tomorrow|Syd {plans|is planning} to help the {old woman|old lady|grandmother} #tomorrow
+n|그는 숙제를 끝내기로 결정했다.||he decided to finish {his|the} homework
+n|우리는 여름에 제주를 방문할 계획이다.||we {plan|are planning} to visit Jeju in {|the} summer|in {|the} summer{,|} we {plan|are planning} to visit Jeju
+n|그들은 더 큰 집에서 살기를 희망한다.|hope,live,bigger house|they hope to live in a bigger house
+n|너는 무엇을 마시고 싶니?|what,want,drink|what do you want to drink?|what would you like to drink?
+n|Mina는 진실을 말하지 않기로 약속했다.|promise,tell,truth|Mina promised {not to|to not} tell the {truth|fact}
+n|나의 아빠는 새로운 언어를 배우고 싶어 하신다.||my dad {wants|would like} to learn {a|the} new language
+n|그 소년은 그 큰 개를 만지기를 원했다.||the boy wanted to touch the big dog
+n|나는 주말에 내 방을 청소할 필요가 있다.||I need to clean my room {on|at} the weekend|I need to clean my room on weekends|I need to clean my room this weekend
+n|그 의사는 아픈 사람들을 돕기를 원한다.||the doctor {wants|would like} to help {|the} sick people
+n|그녀는 매일 피아노를 연습하기로 결정했다.||she decided to practice {the piano|piano} {every day|each day}|she decided to practice playing the piano {every day|each day}
+n|나는 너를 여기서 볼 것을 예상하지 않았다.|expect,see,here|I did not expect to see you here
+n|우리 팀은 결승에서 이기기를 원한다.|team,want,win,final|our team {wants|would like} to win {in|} the {final|finals}
+n|Ben은 우산을 가져오는 것을 잊었다.||Ben forgot to {bring|take} {an|his|the} umbrella
+n|그들은 함께 저녁을 먹기로 동의했다.||they agreed to {eat|have} dinner together
+n|나는 크리스마스에 눈을 보기를 희망한다.|hope,see,snow,Christmas|I hope to see {|the} snow {on|at} Christmas
+n|나의 언니는 가수가 되는 것을 원하지 않는다.||my {older|big|elder|} sister does not want to {be|become} a singer
+h|너는 유명한 사람을 만나고 싶니?|want,meet,famous person|do you want to meet a famous person?|would you like to meet a famous person?|do you want to meet famous people?
+h|그녀는 늦게 자는 것을 좋아하지만, 일찍 일어날 필요가 있다.|like,go to bed,late,need,get up,early|she likes to {go to bed|sleep} late &but(she) needs to {get|wake} up early
+h|그들은 왜 이사하기로 결정했니?|why,decide,move|why did they decide to move?
+h|나는 축구를 하고 싶었지만, 비가 오기 시작했다.|want,play soccer,start,rain|I wanted to play soccer ;but it {started|began} to rain
+h|네 형은 언제 운전하는 것을 배웠니?|when,learn,drive|when did your {older|big|elder|} brother learn {|how} to drive?
+h|그는 그 비밀을 지키기로 약속했지만, 나에게 말했다.|promise,keep the secret,tell|he promised to keep the secret &but(he) told {me|it to me}
+h|너는 내일 무엇을 할 계획이니?|what,plan,do,tomorrow|what do you plan to do tomorrow?|what are you planning to do tomorrow?
+#! be동사 뒤 C 자리의 to + v 는 「~하는 것이다」예요.
+e|내 꿈은 가수가 되는 것이다.||my dream =is= {be|become} a singer
+e|그의 취미는 요리하는 것이다.||his hobby =is= cook
+e|우리의 계획은 떠나는 것이다.||our plan =is= leave
+e|그녀의 꿈은 빨리 달리는 것이다.||her dream =is= run fast
+e|Tom의 취미는 물고기를 잡는 것이다.||Tom's hobby =is= catch {fish|a fish}
+e|내 직업은 영어를 가르치는 것이다.||my job =is= teach English
+e|그의 목표는 이기는 것이다.||his goal =is= win
+e|그들의 계획은 집을 사는 것이다.||their plan =is= buy {a|the} house
+e|내 소원은 너를 만나는 것이다.||my wish =is= {meet|see} you
+e|Mia의 생각은 그 창문을 여는 것이었다.||Mia's idea =was= open the window
+e|그녀의 직업은 빵을 만드는 것이다.||her job =is= {make|bake} {|the} bread
+e|우리의 꿈은 행복해지는 것이다.||our dream =is= be happy|our dream is to become happy
+e|내 계획은 공원에서 걷는 것이다.||my plan =is= walk in {the|a} park
+e|그의 꿈은 바다를 보는 것이었다.||his dream =was= see the {sea|ocean}
+n|Jack의 계획은 바다에서 수영하는 것이다.||Jack's plan =is= swim in the {sea|ocean}
+n|내 목표는 매일 단어 열 개를 외우는 것이다.|goal,memorize,ten words,every day|my goal =is= memorize ten words {every day|each day}|my goal is to memorize ten words a day
+n|그녀의 꿈은 세계를 여행하는 것이었다.||her dream =was= travel {around|all over|} the world
+n|나의 엄마의 취미는 꽃을 키우는 것이다.||my {mom's|mother's} hobby =is= grow {|the} flowers
+n|그의 직업은 자동차들을 고치는 것이다.||his job =is= fix {|the} cars
+n|우리의 계획은 그 동아리에 가입하는 것이다.||our plan =is= join the club
+n|내 습관은 일찍 자는 것이다.|habit,go to bed,early|my habit =is= {go to bed|sleep} early
+n|Mina의 계획은 새 집으로 이사하는 것이었다.||Mina's plan =was= move to {a|the} new house
+n|그들의 소원은 큰 학교를 짓는 것이다.||their wish =is= build {a|the} big school
+n|그 의사의 일은 사람들을 돕는 것이다.||the doctor's {job|work} =is= help {|the} people
+n|내 생각은 택시를 타는 것이었다.||my idea =was= take a/ taxi
+n|그녀의 목표는 그 시험에 합격하는 것이다.||her goal =is= pass the test
+n|그의 꿈은 유명한 요리사가 되는 것이 아니다.||his dream is {not to|to not} {be|become} a famous {cook|chef}
+n|나의 여름 계획은 수영을 배우는 것이다.||my summer plan =is= learn {to swim|how to swim|swimming}|my plan for {|the|this} summer =is= learn {to swim|how to swim|swimming}
+n|우리의 일은 그 아이들을 돌보는 것이다.||our {job|work} =is= {take care of|look after} the children
+n|Tom의 문제는 너무 늦게 일어나는 것이었다.||Tom's problem =was= {get|wake} up too late
+h|네 꿈은 무엇이 되는 것이니?|what,dream,be|what is your dream to be?|what is your dream to become?
+h|그녀의 계획은 여기서 사는 것이니?|plan,live,here|is her plan to live here?|is to live here her plan?
+h|내 꿈은 의사가 되는 것이지만, 내 형의 꿈은 배우가 되는 것이다.|dream,doctor,brother,actor|my dream is to {be|become} a doctor ;but my {older|big|elder|} brother's {dream|} is to {be|become} an actor
+h|그의 취미는 음악을 듣고 노래를 부르는 것이다.|hobby,listen to music,sing songs|his hobby =is= listen to music and {|to} sing {songs|a song}|his hobby is to listen to music and {|to} sing
+h|우리의 계획은 비가 올 때 집에 머무르는 것이었다.|plan,stay home,when,rain|our plan was to stay {at|} home when it rained|when it rained, our plan was to stay {at|} home
+#! It is … to + v: It 은 가짜 S, 「누가」는 for 로 써요. kind · foolish 처럼 사람 성격을 말할 때는 of 를 써요.
+e|수영하는 것은 쉽다.|it,easy,swim|swim =IT= is easy
+e|나에게 요리하는 것은 어렵다.|it,difficult,cook|cook =IT= is {difficult|hard} for me|for me{,|} it is {difficult|hard} to cook
+e|그에게 뛰는 것은 쉽다.|it,easy,run|run =IT= is easy for him|for him{,|} it is easy to run
+e|공부하는 것은 중요하다.|it,important,study|study =IT= is important
+n|내가 영어 책을 읽는 것은 어렵다.|it,hard,read,English books|read {English books|an English book} =IT= is {hard|difficult} for me
+n|그가 그 나무에 오르는 것은 위험하다.|it,dangerous,climb,tree|climb the tree =IT= is dangerous for him
+n|네가 나를 도와준 것은 친절했다.|it,kind,help|it was {kind|nice} of you to help me
+n|Jack이 그렇게 말한 것은 어리석었다.|it,foolish,say that|it was {foolish|stupid|silly} of Jack to say {that|so}
+n|우리가 일찍 도착하는 것은 중요하다.|it,important,arrive,early|arrive early =IT= is important for us
+n|그녀가 로봇을 만드는 것은 쉽지 않다.|it,easy,make,robot|make {a robot|robots} =IT= is not easy for her
+n|Tom이 저녁을 요리하는 것은 쉬웠다.|it,easy,cook dinner|cook dinner =IT= was easy for Tom
+n|그가 그 문을 열어 준 것은 예의 바른 일이었다.|it,polite,open,door|it was {polite|a polite thing} of him to open the door {|for me|for us}
+n|네가 매일 운동하는 것은 필요하다.|it,necessary,exercise,every day|exercise {every day|each day} =IT= is necessary for you
+n|아이들이 채소를 먹는 것은 중요하다.|it,important,children,vegetables|eat {|the} vegetables =IT= is important for {|the} children
+n|내가 일찍 일어나는 것은 쉽지 않았다.|it,easy,get up,early|{get|wake} up early =IT= was not easy for me
+n|그 문을 잠그지 않은 것은 부주의했다.|it,careless,lock,door|it was careless {not to|to not} lock the door|{not to|to not} lock the door was careless
+n|그녀가 그 소년을 도와준 것은 현명했다.|it,wise,help,boy|it was wise of her to help the boy
+n|여름에 물을 많이 마시는 것은 좋다.|it,good,drink,a lot of water,summer|drink {a lot of|lots of|much} water in {|the} summer =IT= is good|in {|the} summer{,|} it is good to drink {a lot of|lots of|much} water
+n|Mina가 그 노래를 부르는 것은 재미있었다.|it,fun,sing,song|sing the song =IT= was fun for Mina
+n|한국어를 배우는 것은 재미있지만 어렵다.|it,learn,Korean,fun,difficult|it is fun but {difficult|hard} to learn Korean|to learn Korean is fun but {difficult|hard}|it is fun to learn Korean ;but it is {difficult|hard}|to learn Korean is fun ;but it is {difficult|hard}
+n|그가 거짓말한 것은 나빴다.|it,bad,lie|it was bad of him to {lie|tell a lie}
+n|나의 할머니가 휴대전화를 쓰는 것은 어렵다.|it,difficult,use,phone|use {a|the|her} phone =IT= is {difficult|hard} for my grandmother|use phones =IT= is {difficult|hard} for my grandmother
+n|이 강에서 수영하는 것은 안전하지 않다.|it,safe,swim,this river|swim in this river =IT= is not safe
+h|네가 이 문제를 푸는 것은 어렵니?|it,difficult,solve,problem|is it {difficult|hard} for you to solve this {problem|question}?
+h|그들이 우리를 초대한 것은 친절했니?|it,kind,invite|was it {kind|nice} of them to invite us?
+h|나에게 이 책을 읽는 것은 쉽지만, 내 동생에게는 어렵다.|it,easy,read,difficult|read this book =IT= is easy for me ;but it is {difficult|hard} for my {younger|little|} {brother|sister}|it is easy for me to read this book but {difficult|hard} for my {younger|little|} {brother|sister}
+h|비가 올 때, 빨리 운전하는 것은 위험하다.|it,when,rain,dangerous,drive fast|it is dangerous to drive fast @when it {rains|is raining}|to drive fast is dangerous @when it {rains|is raining}
+h|네가 그녀에게 사과하지 않은 것은 어리석었다.|it,foolish,apologize|it was {foolish|stupid|silly} of you {not to|to not} apologize to her
+h|혼자 사는 것은 외롭니?|it,lonely,live,alone|is it lonely to live alone?|is to live alone lonely?
+h|아이들에게 밖에서 노는 것은 왜 중요하니?|why,it,important,children,play outside|why is it important for {|the} children to play outside?|why is to play outside important for {|the} children?
+h|그가 그 무거운 상자를 옮기는 것은 불가능했다.|it,impossible,carry,heavy box|{carry|move} the heavy box =IT= was impossible for him
+h|그 표를 사는 것은 쉽지 않았지만, 우리는 두 장을 샀다.|it,easy,buy,ticket|{buy|get} the {ticket|tickets} =IT= was not easy ;but we {bought|got} two {|of them|tickets}
+h|네가 그 개를 구해 준 것은 매우 용감했다.|it,very brave,save,dog|it was very/ brave of you to {save|rescue} the dog
+h|우리가 함께 일하는 것은 정말 신났다.|it,really exciting,work,together|work together =IT= was {really|very|so} exciting for us
+h|밤에 혼자 걷는 것은 안전하지 않으니, 나에게 전화해라.|it,safe,walk alone,at night,call|it is not safe to walk alone at night ;so call me|to walk alone at night is not safe ;so call me

@@ -1,0 +1,156 @@
+#? that절을 쓸 것 (that은 생략해도 됨)
+#! think · know · hope · say 뒤에 that + S + V 를 써요. that 은 생략해도 맞아요.
+e|나는 그가 친절하다고 생각한다.|think,kind|I think that/ he is kind
+e|그녀는 우리가 이길 것이라고 믿는다.|believe,win|she believes that/ we {will|are going to} win
+e|나는 네가 의사라는 것을 안다.|know,doctor|I know that/ you are a doctor
+e|우리는 네가 곧 돌아오기를 희망한다.|hope,come back,soon|we hope that/ you {will|} come back soon
+e|Tom은 그 영화가 지루하다고 말했다.|say,movie,boring|Tom said that/ the movie was boring
+e|나는 그 피자가 맛있다고 생각하지 않는다.|think,pizza,delicious|I do not think that/ the pizza is delicious|I think that/ the pizza is not delicious
+e|그들은 그 문이 열려 있다는 것을 알았다.|know,door,open|they knew that/ the door was open
+e|나는 플라스틱이 완전히 사라지지 않는다고 들었다.|hear,plastic,go away completely|I heard that/ plastic does not {go away completely|completely go away}|I heard that/ plastic never {goes away completely|completely goes away}
+e|나는 네가 옳다고 확신한다.|sure,right|I am sure that/ you are right
+e|그는 그 시험이 쉬웠다고 말했다.|say,test,easy|he said that/ the test {was|had been} easy
+n|Domingo는 재사용하는 것이 중요하다는 것을 배웠다.|learn,reuse,important|Domingo learned that/ {reusing|reusing things|to reuse} {is|was} important
+n|나는 청소 로봇들이 매우 도움이 된다고 생각한다.|cleaning robots,helpful|I think that/ {|the} cleaning robots are {very|really|so} helpful
+n|그 경비원은 그 남자가 늙지 않았다는 것을 발견했다.|guard,find,old|the guard {found|found out} that/ the man was not old
+n|너는 우리가 그 시험에 합격할 수 있다고 생각하니?|think,can,pass|do you think that/ we can pass the test?
+n|Father Bear는 그 글들이 영원히 살아 있을 것이라고 말했다.|post,live on forever|Father Bear said that/ the posts {would|will} live on forever
+n|나는 네가 블랙홀에 관심이 있는지 몰랐다.|know,interested in,black holes|I did not know that/ you were interested in {|the} black holes
+n|그 관리인은 무언가가 그의 머리에서 떨어졌다고 말했다.|janitor,something,fall off,head|the janitor said that/ something {fell|had fallen} off his head
+n|나의 엄마는 내가 매일 우유를 마셔야 한다고 생각하신다.|should,drink milk,every day|my mom thinks that/ I {should|must|have to} drink milk every day
+n|그들은 그 섬이 완벽하다고 느꼈다.|feel,island,perfect|they felt that/ the island was perfect
+n|나는 네가 그 비밀을 지킬 수 있기를 희망한다.|hope,can,keep the secret|I hope that/ you can keep the secret
+n|Syd는 그의 개가 배고프다는 것을 깨달았다.|realize,dog,hungry|Syd {realized|realised} that/ his dog was hungry
+n|너는 그 가게가 일요일에 문을 닫는다는 것을 아니?|know,store,closed|do you know that/ the store is closed on {Sundays|Sunday}?|do you know that/ the store closes on {Sundays|Sunday}?
+n|나는 그녀가 다시는 거짓말하지 않을 것이라고 믿는다.|believe,lie,again|I believe that/ she {will not|will never|is not going to} lie again|I do not believe that/ she will lie again
+n|그 편집자는 그 이야기가 더 재미있어야 한다고 말했다.|editor,story,should,more interesting|the editor said that/ the story should be {more interesting|funnier|more fun}
+n|우리는 많은 동물들이 위험에 처해 있다는 것을 알고 있다.|know,animals,in danger|we know that/ {many|a lot of|lots of} animals are in danger
+n|Mina는 그 상자가 비어 있었다고 나에게 말했다.|tell,box,empty|Mina told me that/ the box {was|had been} empty|Mina said to me that/ the box {was|had been} empty
+n|나는 네가 파티에 올 수 없어서 유감이다.|sorry,can,party|I am sorry that/ you can not come to {the|my|our} party
+n|그 의사는 내가 더 많이 운동해야 한다고 말했다.|doctor,should,exercise more|the doctor said that/ I {should|must|had to|have to} exercise more|the doctor told me that/ I {should|must|had to|have to} exercise more
+n|너는 이것들이 잘못되었다는 것을 모르니?|know,these things,wrong|do you not know that/ these things are wrong?|don't you know that/ these things are wrong?
+n|나는 오늘이 월요일이라고 생각했다.|think,today,Monday|I thought that/ today was Monday|I thought that/ it was Monday today
+n|그녀는 그녀의 지갑을 잃어버렸다고 말했다.|say,lose,wallet|she said that/ she {lost|had lost} her {wallet|purse}
+h|나는 그 책이 어려울 것이라고 생각했지만, 그것은 매우 재미있었다.|think,difficult,interesting|I thought that/ the book would be {difficult|hard} ;but it was {very|really|so} {interesting|fun}
+h|네가 요리사가 되고 싶어 한다는 것을 나는 알고 있고, 나는 네가 좋은 요리사가 될 것이라고 믿는다.|know,want,chef,believe|I know that/ you {want|would like} to {be|become} a chef ;and I believe that/ you will {be|become} a good {chef|one}
+h|그는 그가 그 창문을 깼다고 말하지 않았기 때문에, 그의 선생님은 화가 났다.|say,break,window,angry|his teacher {was|got} angry @because he did not say that/ he {broke|had broken} the window|he did not say that/ he {broke|had broken} the window ;so his teacher {was|got} angry
+h|내가 그 방에 들어갔을 때, 나는 누군가가 내 수프를 먹었다는 것을 알았다.|enter,room,know,someone,eat,soup|I knew that/ someone {ate|had eaten} my soup @when I {entered|went into} the room
+h|왜 너는 그 가방이 완벽해 보이지 않는다고 생각하니?|think,bag,look,perfect|why do you think that/ the bag does not look perfect?|why don't you think that/ the bag looks perfect?
+h|나의 선생님은 만약 우리가 매일 책을 읽으면 똑똑해질 것이라고 말씀하셨다.|if,read books,every day,become smart|my teacher said that/ we {would|will} {become|be|get} smart if we {read|} books every day|my teacher said that/ if we read books every day, we {would|will} {become|be|get} smart
+h|그녀는 그녀의 여동생이 시험에 떨어졌다는 것을 들었지만, 그것을 믿지 않았다.|hear,fail,test,believe|she heard that/ her {younger|little|} sister {failed|had failed} the test &but(she) did not believe {it|that}
+h|나는 그 오두막에 아무도 없다고 생각했기 때문에, 문을 열고 안으로 걸어 들어갔다.|think,nobody,cottage,walk inside|I opened the door and walked inside @because I thought that/ {nobody was|there was nobody|no one was|there was no one} in the cottage|I thought that/ {nobody was|there was nobody|no one was|there was no one} in the cottage ;so I opened the door and walked inside
+h|그 과학자들은 지구가 점점 더 아파지고 있다고 경고했다.|scientist,warn,Earth,get,sicker and sicker|the scientists warned that/ the {Earth|earth} {was|is} getting sicker and sicker
+h|너는 그 영화가 너무 길었다고 생각했니, 아니면 그것을 즐겼니?|think,movie,too long,enjoy|did you think that/ the movie was too long{,|} or did you enjoy it?
+h|나는 그가 거짓말하고 있다고 생각하지 않지만, 그의 이야기는 이상하게 들린다.|think,lie,story,sound strange|I do not think that/ he is lying ;but his story sounds strange|I think that/ he is not lying ;but his story sounds strange
+h|그 소녀는 그녀가 모든 사진들을 지웠다고 말했고, 그 곰들은 그녀를 용서했다.|say,delete,all the pictures,forgive|the girl said that/ she {deleted|had deleted} all {|of} the pictures ;and the bears forgave her
+h|우리가 그 섬에 도착했을 때, 나는 모든 것이 보라색이라는 것을 발견했다.|arrive,island,find,everything,purple|I {found|found out} that/ everything was purple @when we {arrived at|arrived on|got to|reached} the island
+h|우리는 그 표들이 비싸다는 것을 알고 있었지만, 그 뮤지컬을 보기를 원했다.|know,ticket,expensive,want,see the musical|we knew that/ the tickets were expensive &but(we) wanted to {see|watch} the musical
+#? and, but, or, so 중에서 알맞은 것을 쓸 것
+#! and · but · or · so: 뒤에 S + V 가 다 나오면 앞에 콤마를 써요. 같은 S 를 생략하면 콤마를 쓰지 않아요.
+e|Jane은 노래하고 춤춘다.|sing,dance|Jane sings and dances
+e|나는 배가 고팠지만, 음식이 없었다.|hungry,food|I was hungry ;but there was no food|I was hungry ;but I had no food|I was hungry but had no food|I was hungry ;but I did not have {|any} food|I was hungry but did not have {|any} food|I was hungry ;but there was not any food
+e|비가 와서, 우리는 집에 머물렀다.|rain,stay home|it {rained|was raining} ;so we stayed {|at} home
+e|그는 사과 하나와 바나나 하나를 샀다.|buy,apple,banana|he bought {an|one} apple and {a|one} banana
+e|너는 걸을 수도 있고 버스를 탈 수도 있다.|can,walk,take a bus|you can walk or take {a|the} bus|you can walk ;or you can take {a|the} bus
+e|Tom은 키가 작지만, 농구를 잘한다.|short,play basketball,well|Tom is short &but(he) plays basketball well
+e|그녀는 아파서 병원에 갔다.|sick,go to the hospital|she was sick ;so she went to {the|a} hospital
+e|나의 아빠는 요리를 하고, 나의 엄마는 책을 읽으신다.|cook,read books|my dad cooks ;and my mom reads {books|a book}
+e|너는 차를 원하니, 아니면 커피를 원하니?|want,tea,coffee|do you want tea or coffee?|do you want tea{,|} or do you want coffee?
+e|우리는 일찍 도착했지만, 그 가게는 닫혀 있었다.|arrive early,store,closed|we arrived early ;but the store was closed
+n|그 소녀는 가장 작은 수프를 먹고 셀카들을 찍었다.|eat,the smallest soup,take selfies|the girl ate the smallest soup &and(she) took {|some} selfies
+n|나는 그 남자를 쫓아갔지만, 그를 잡을 수 없었다.|run after,can,catch|I ran after the man &but(I) could not catch him
+n|그 가방은 비싸지 않아서, 나는 두 개를 샀다.|expensive,buy|the bag was not expensive ;so I bought two {|of them|bags}
+n|Max는 해변에서 뛰고 공을 가지고 노는 것을 좋아한다.|like,run,beach,play with a ball|Max likes {running|to run} {on|at} the beach and {playing|to play|play} with {a|the} ball|Max likes {running and playing|to run and play} with {a|the} ball {on|at} the beach
+n|내 휴대전화가 작동하지 않아서, 나는 너에게 전화할 수 없었다.|phone,work,call|my phone did not work ;so I could not call you|my phone was not working ;so I could not call you
+n|그녀는 스페인어를 말할 수 있지만, 그녀의 남편은 할 수 없다.|speak Spanish,husband|she can speak Spanish ;but her husband can not {|speak Spanish|speak it}
+n|서둘러라, 그렇지 않으면 너는 그 기차를 놓칠 것이다.|hurry up,miss,train|hurry up ;or you {will|are going to} miss the train|hurry ;or you {will|are going to} miss the train
+n|열심히 연습해라, 그러면 너는 이길 것이다.|practice hard,win|practice hard ;and you {will|are going to|can} win
+n|나의 할머니는 90살이지만, 매일 수영하러 가신다.|go swimming,every day|my grandmother is 90 {|years old} &but(she) goes swimming every day|my grandmother is 90 {|years old} ;but every day{,|} she goes swimming
+n|Olivia는 달걀 몇 개를 삶고 샌드위치를 만들었다.|boil,some eggs,make,sandwich|Olivia boiled some eggs &and(she) made {a sandwich|sandwiches}
+n|그 버스가 늦게 와서, 우리는 택시를 탔다.|come late,take a taxi|the bus came late ;so we took {a|the} taxi|the bus was late ;so we took {a|the} taxi
+n|나는 수학은 좋아하지만 과학은 좋아하지 않는다.|like,math,science|I like math ;but I do not like science|I like math but do not like science|I like math but not science|I like math, but not science
+n|우리는 이번 주말에 등산을 가거나 영화를 볼 것이다.|go hiking,see a movie,this weekend|we {will|are going to} go hiking or {see|watch} a movie #this weekend|we will go hiking or we will {see|watch} a movie #this weekend
+n|그 상자는 작았지만, 내 여동생은 그것을 옮길 수 없었다.|box,small,carry|the box was small ;but my {younger|little|} sister could not {carry|move} it
+n|그는 정직하고 친절해서, 모두가 그를 좋아한다.|honest,kind,everyone|he is honest and kind ;so {everyone|everybody} likes him|he is kind and honest ;so {everyone|everybody} likes him
+n|Peter는 카메라를 가져왔지만 배터리를 잊어버렸다.|bring,camera,forget,battery|Peter brought {a|the|his} camera &but(he) forgot {a|the|its|his} battery
+n|나는 문을 두드렸지만, 아무도 대답하지 않았다.|knock on,door,nobody,answer|I knocked on the door ;but {nobody|no one} answered
+n|그 강아지는 귀엽고 똑똑하지만 매우 시끄럽다.|puppy,cute,smart,noisy|the puppy is cute and smart &but(it) is very/ {noisy|loud}|the puppy is cute and smart but very/ {noisy|loud}|the puppy is cute and smart, but very/ {noisy|loud}
+n|그 방은 추웠고 어두워서, 그 아이는 울기 시작했다.|room,cold,dark,start,cry|the room was cold and dark ;so the child started {crying|to cry}
+n|Emma는 음식을 주문하지 않고, 그 식당까지 걸어갔다.|order,food,walk,restaurant|Emma did not order {|the|any} food &and(she) walked to the restaurant|Emma did not order {|the|any} food &but(she) walked to the restaurant
+n|그 케이크는 맛있어 보였지만, 맛은 끔찍했다.|look delicious,taste terrible|the cake looked delicious &but(it) tasted terrible
+n|너의 형은 여기에 살았니, 아니면 부산에 살았니?|live,here,Busan|did your {older|big|elder|} brother live here or in Busan?|did your {older|big|elder|} brother live here{,|} or did he live in Busan?
+n|나는 음악을 듣고, 내 언니는 그림을 그리고 있다.|listen to music,draw a picture|I am listening to music ;and my {older|big|elder|} sister is drawing {a picture|pictures}
+n|물이 너무 차가워서, 우리는 수영하지 않았다.|water,too cold,swim|the water was too cold ;so we did not swim
+h|어제 Mia는 공원에 가서 축구를 했지만, 그녀의 공을 잃어버렸다.|park,play soccer,lose,ball|Mia went to the park and played soccer #yesterday ;but she lost her ball|yesterday{,|} Mia went to the park and played soccer but lost her ball
+h|그 남자는 스페인어를 이해하지 못했고 영어만 말해서, 우리는 그와 이야기할 수 없었다.|understand Spanish,speak only English,talk|the man did not understand Spanish and {spoke only|only spoke} English ;so we could not talk {to|with} him|the man did not understand Spanish ;and he {spoke only|only spoke} English ;so we could not talk {to|with} him
+h|나는 그 모자가 좋지만 그것은 싸지 않아서, 그것을 사지 않을 것이다.|like,hat,cheap,buy|I like the hat ;but it is not cheap ;so I {will not|am not going to} buy it
+h|너는 네 방을 청소했니, 아니면 하루 종일 게임을 했니?|clean,room,play games,all day|did you clean your room{,|} or did you play {|computer} games all day {|long}?|did you clean your room or play {|computer} games all day {|long}?
+h|내 사촌들은 서울에 살고 우리는 대전에 살아서, 우리는 자주 만나지 못한다.|cousin,live,Seoul,Daejeon,meet often|my cousins live in Seoul ;and we live in Daejeon ;so we {do not meet often|do not often meet|can not meet often|can not often meet}|my cousins live in Seoul and we live in Daejeon ;so we {do not meet often|do not often meet|can not meet often|can not often meet}
+h|일찍 자라, 그렇지 않으면 너는 내일 피곤할 것이고 수업에 집중할 수 없을 것이다.|go to bed early,tired,tomorrow,focus on,class|go to bed early ;or you will be tired tomorrow and {will|} not be able to focus on {the|your|} {class|classes|lesson}|go to bed early ;or you will be tired tomorrow ;and you will not be able to focus on {the|your|} {class|classes|lesson}|go to bed early ;or you will be tired tomorrow &and(you) can not focus on {the|your|} {class|classes|lesson}
+h|그 여자는 지갑을 발견하고 그것을 경찰에게 가져갔지만, 그 주인은 나타나지 않았다.|find,wallet,take,the police,owner,appear|the woman found a wallet and took it to the police ;but the owner did not {appear|show up|come}
+h|나는 피아노도 바이올린도 연주할 수 없지만, 노래는 잘할 수 있다.|play,piano,violin,sing well|I can not play the piano or the violin &but(I) can sing well|I can not play the piano or violin &but(I) can sing well|I can play neither the piano nor the violin &but(I) can sing well
+h|Goldilocks는 피곤함을 느끼고 침대에서 잠들었지만, 세 마리의 곰이 집에 왔다.|feel tired,fall asleep,bed,come home|Goldilocks felt tired and fell asleep {in|on} {the|a} bed ;but {the|} three bears came home|Goldilocks felt tired and fell asleep in bed ;but {the|} three bears came home
+h|나의 형은 매일 아침 일찍 일어나서 공원에서 조깅하지만, 나는 항상 늦게 일어난다.|get up early,every morning,jog,always|my {older|big|elder|} brother {gets|wakes} up early every morning and jogs in the park ;but I always {get|wake} up late|every morning{,|} my {older|big|elder|} brother {gets|wakes} up early and jogs in the park ;but I always {get|wake} up late|my {older|big|elder|} brother {gets|wakes} up early and jogs in the park every morning ;but I always {get|wake} up late
+h|우리는 표를 사려고 노력했지만 그것들은 모두 팔려서, 우리는 집에서 그 경기를 봤다.|try,buy tickets,sold out,watch,game|we tried to {buy|get} {|the|some} tickets ;but they were {|all} sold out ;so we watched the game at home
+h|그는 직업이 두 개이고 매우 열심히 일하지만, 돈을 많이 모을 수 없다.|have,job,work hard,save,money|he has two jobs and works very/ hard &but(he) can not save {much|a lot of|lots of} money
+h|Anna는 완벽한 장소를 찾지 못했지만 포기하지 않았다.|find,perfect place,give up|Anna {did not|could not} find {a|the} perfect place &but(she) did not give up
+h|그것은 너무 두껍고 무거워서 나는 그 책을 사지 않았지만, 그 전자책은 더 쌌다.|thick,heavy,buy,e-book,cheaper|the book was too thick and {|too} heavy ;so I did not buy it ;but the {e-book|ebook} was cheaper|it was too thick and {|too} heavy ;so I did not buy the book ;but the {e-book|ebook} was cheaper
+h|저 버스를 타라, 그러면 너는 십 분 안에 그 미술관에 도착할 수 있다.|take,that bus,arrive at,art museum,in ten minutes|take that bus ;and you can {arrive at|get to|reach} the art museum in ten minutes|take that bus ;and in ten minutes{,|} you can {arrive at|get to|reach} the art museum
+h|나는 물 한 병을 마셨지만 여전히 목이 말라서, 하나를 더 샀다.|drink,a bottle of water,still thirsty,buy,one more|I drank a bottle of water ;but I was still thirsty ;so I bought {one more|another|another one} {|bottle}|I drank a bottle of water but was still thirsty ;so I bought {one more|another|another one} {|bottle}
+#? when, while, during 중에서 알맞은 것을 쓸 것
+#! when(~할 때) · while(~하는 동안) 뒤에는 S + V, during(~동안) 뒤에는 명사를 써요. 앞에 오면 콤마, 뒤에 오면 콤마 없음.
+e|내가 집에 왔을 때, 나의 엄마는 요리하고 있었다.|come home,cook|my mom was cooking @when I came home
+e|내가 자는 동안, 눈이 왔다.|sleep,snow|it snowed @while I {was sleeping|slept|was asleep}
+e|방학 동안, 나는 제주를 방문했다.|vacation,visit,Jeju|I visited Jeju %during {the|my} vacation
+e|그 아기가 깼을 때, 그 개가 짖었다.|baby,wake up,bark|the dog barked @when the baby woke up
+e|그가 어렸을 때, 그는 서울에 살았다.|young,live,Seoul|he lived in Seoul @when he was young
+e|우리는 점심시간 동안 이야기했다.|talk,lunch time|we talked %during {|the} lunch time|we talked %during {the|our|} lunch {break|hour}
+e|네가 피곤할 때, 너는 쉬어야 한다.|tired,should,rest|you should {rest|take a rest|get some rest} @when you are tired
+e|그녀가 샤워를 하는 동안, 전화가 울렸다.|take a shower,phone,ring|the phone rang @while she {was taking|was having|took|had} a shower
+e|그 영화 동안, 그는 잠들었다.|movie,fall asleep|he fell asleep %during the movie
+e|내가 그를 봤을 때, 그는 달리고 있었다.|see,run|he was running @when I saw him
+n|많은 사람들이 주변에 있을 때, Max는 너무 신이 난다.|a lot of people,around,get too excited|Max gets too excited @when {a lot of|lots of|many} people are around
+n|현장에서 녹음하는 것이 쉽지 않을 때, 나는 소리들을 만든다.|record,on location,easy,create sounds|I {create|make} {|the|some} sounds @when recording on location is not easy
+n|내가 그림을 보고 있는 동안, 누군가가 케이크를 던졌다.|look at,painting,someone,throw a cake|someone threw a cake @while I {was looking|looked} at {the|a} painting
+n|그 회의 동안, 아무도 질문을 하지 않았다.|meeting,nobody,ask a question|{nobody|no one} asked {a question|questions|any questions} %during the meeting
+n|네가 길을 건널 때, 휴대전화를 보지 마라.|cross the street,look at,phone|do not look at your phone @when you cross the {street|road}|do not look at your phone @when you are crossing the {street|road}
+n|우리가 그 역에 도착했을 때, 그 기차는 이미 떠났다.|arrive at,station,already,leave|the train {had already left|already left} @when we {arrived at|got to|reached} the station
+n|나의 아빠가 운전하는 동안, 우리는 노래를 불렀다.|drive,sing songs|we sang {songs|a song} @while my dad {was driving|drove}
+n|비가 올 때, 나는 버스를 타고 학교에 간다.|rain,go to school,by bus|I go to school by bus @when it {rains|is raining}|I take {a|the} bus to school @when it {rains|is raining}
+n|그 콘서트 동안, 모두가 일어서서 춤을 췄다.|concert,everyone,stand up,dance|{everyone|everybody} stood up and danced %during the concert
+n|그녀가 책을 읽는 동안, 그녀의 고양이는 그녀의 옆에 앉아 있었다.|read,book,sit,next to|her cat {was sitting|sat} {next to|beside|by} her @while she {was reading|read} {a|the|her} book
+n|네가 떠날 때, 문을 잠그는 것을 잊지 마라.|leave,forget,lock,door|do not forget to lock the door @when you leave
+n|너는 어렸을 때, 무엇이 되고 싶었니?|young,want,be|what did you want to {be|become} when you were young?|when you were young, what did you want to {be|become}?
+n|그 소녀가 산책을 하고 있었을 때, 그녀는 오두막을 발견했다.|take a walk,find,cottage|the girl found a cottage @when she was taking a walk|the girl was taking a walk when she found a cottage
+n|나의 엄마가 저녁을 요리하는 동안, 나는 상을 차렸다.|cook dinner,set the table|I set the table @while my mom {was cooking|cooked} dinner|I was setting the table @while my mom {was cooking|cooked} dinner
+n|우리는 밤 동안 큰 소리를 들었다.|hear,loud noise,night|we heard {a loud noise|loud noises|a loud sound} %during the night
+n|그가 웃을 때, 그는 그의 형처럼 보인다.|smile,look like,brother|he looks like his {older|big|elder|} brother @when he {smiles|laughs|is smiling}
+n|Jennifer가 손을 들 때, 그 개는 앉는다.|raise her hand,sit down|the dog sits {|down} @when Jennifer raises her {hand|hands}
+n|나는 시험 동안 배가 아팠다.|have a stomachache,test|I had a stomachache %during the test
+n|네가 나에게 전화했을 때, 나는 샤워를 하고 있지 않았다.|call,take a shower|I was not {taking|having} a shower @when you called me
+n|내 남동생이 만화책을 읽는 동안, 나는 그의 숙제를 했다.|read comic books,do,homework|I did his homework @while my {younger|little|} brother {was reading|read} {comic books|a comic book}|I was doing his homework @while my {younger|little|} brother {was reading|read} {comic books|a comic book}
+n|아침을 먹을 때, 나의 할아버지는 신문을 읽으신다.|have breakfast,read the newspaper|my grandfather reads {the|a} newspaper @when he {has|eats|is having|is eating} breakfast
+n|축제 동안, 그 마을은 관광객들로 가득 찼다.|festival,town,full of,tourists|the {town|village} was full of {|the} tourists %during the festival
+n|내가 그 상자를 열었을 때, 그 안에는 아무것도 없었다.|open,box,nothing,inside|there was nothing {inside|in it|inside it|in the box|inside the box} @when I opened the {box|box}|there was not anything {inside|in it|inside it} @when I opened the box
+n|그들이 싸우는 동안, 나는 조용히 방을 나갔다.|fight,leave,room,quietly|I {left the room quietly|quietly left the room} @while they {were fighting|fought}
+n|내가 스무 살이 될 때, 나는 세계를 여행할 것이다.|turn twenty,travel around the world|I will/am travel around the world @when I {turn|am|become} twenty {|years old}
+h|내가 Mona Lisa를 보고 있었을 때, 가발을 쓴 남자가 휠체어에서 일어났다.|look at,man with a wig,stand up from,wheelchair|a man with a wig stood up from {a|the|his} wheelchair @when I was looking at the {Mona Lisa|Monalisa}|{the|a} man with a wig stood up from {a|the|his} wheelchair @when I was looking at the {Mona Lisa|Monalisa}
+h|Mina가 숙제를 하는 동안, 그녀의 남동생은 TV를 봤고 그녀의 언니는 음악을 들었다.|do her homework,watch TV,listen to music|her {younger|little|} brother watched TV and her {older|big|elder|} sister listened to music @while Mina {was doing|did} her homework|her {younger|little|} brother watched TV ;and her {older|big|elder|} sister listened to music @while Mina {was doing|did} her homework|while Mina {was doing|did} her homework, her {younger|little|} brother watched TV, and her {older|big|elder|} sister listened to music|while Mina {was doing|did} her homework, her {younger|little|} brother was watching TV{,|} and her {older|big|elder|} sister was listening to music
+h|여름 방학 동안, 나는 수영하는 것을 배웠지만 내 여동생은 물을 무서워했다.|summer vacation,learn,swim,afraid of|I learned {to|how to} swim %during {the|my|} summer vacation ;but my {younger|little|} sister was {afraid|scared} of {|the} water
+h|내가 창문을 닫고 있었을 때, 나는 그녀가 울고 있는 것을 봤고, 그녀에게 휴지를 가져다주었다.|close,window,see,cry,bring,tissue|I saw her crying @when I was closing the window ;and I brought {her {a tissue|tissues|some tissues|some tissue}|{a tissue|tissues|some tissues|some tissue} to her}|when I was closing the window, I saw her crying and brought {her {a tissue|tissues|some tissues|some tissue}|{a tissue|tissues|some tissues|some tissue} to her}
+h|날씨가 나쁠 때, 그 배는 그 섬에 갈 수 없어서, 사람들은 항구에서 기다려야 한다.|weather,bad,ship,island,have to,wait,port|the ship can not go to the island @when the weather is bad ;so people {have to|must} wait {at|in} the port
+h|네가 그 회의 동안 잠들었을 때, 너의 상사는 무엇을 말했니?|meeting,fall asleep,boss,say|what did your boss say when you fell asleep during the meeting?|when you fell asleep during the meeting, what did your boss say?
+h|우리가 저녁을 먹고 있는 동안 불이 꺼졌지만, 아무도 놀라지 않았다.|have dinner,lights,go out,surprised|the {lights|light} went out @while we {were having|were eating|had|ate} dinner ;but {nobody|no one} was surprised
+h|내가 열 살이었을 때, 나의 가족은 부산으로 이사했고, 나는 거기서 내 가장 친한 친구를 만났다.|ten years old,move to,Busan,best friend|my family moved to Busan @when I was ten {|years old} ;and I met my best friend there|when I was ten {|years old}, my family moved to Busan ;and I met my best friend there
+h|선생님이 말씀하시는 동안, 그 학생들은 휴대전화를 사용하면 안 된다.|speak,student,must,use,phone|the students must not use {their|the|} {phones|phone} @while the teacher {is speaking|is talking|speaks|talks}|the students {should not|can not} use {their|the|} {phones|phone} @while the teacher {is speaking|is talking|speaks|talks}
+h|나는 비행 동안 자고 싶었지만, 한 아기가 계속 울었다.|flight,want,sleep,baby,keep,cry|I wanted to sleep during the flight ;but a baby kept {|on} crying|during the flight, I wanted to sleep ;but a baby kept {|on} crying
+h|내가 그에게 진실을 말했을 때, 그는 화가 나지 않았지만 매우 슬퍼 보였다.|tell,truth,angry,look sad|he was not angry but looked very/ sad @when I told him the truth|he was not angry ;but he looked very/ sad @when I told him the truth|when I told him the truth, he {was not|did not get} angry ;but he looked very/ sad|when I told him the truth, he {was not|did not get} angry but looked very/ sad
+h|그 도둑이 도망치고 있는 동안, 무언가가 그의 주머니에서 떨어졌다.|thief,run away,something,fall from,pocket|something fell {from|out of} his pocket @while the thief {was running|ran} away
+h|네가 해외에 있는 동안, 내가 네 고양이를 돌보고 매일 너에게 사진들을 보내겠다.|abroad,take care of,send,every day|I will {take care of|look after} your cat and send you {|some|the} pictures every day @while you are abroad|I will {take care of|look after} your cat and send {|some|the} pictures to you every day @while you are abroad|I will {take care of|look after} your cat ;and I will send you {|some|the} pictures every day @while you are abroad
+h|비가 오기 시작했을 때, 우리는 밖에서 놀고 있었고 우산이 없었다.|start,rain,play outside,umbrella|we were playing outside and {had no {umbrella|umbrellas}|did not have {umbrellas|an umbrella|any umbrellas}} @when it started {to rain|raining}|we were playing outside ;and we {had no {umbrella|umbrellas}|did not have {umbrellas|an umbrella|any umbrellas}} @when it started {to rain|raining}|when it started {to rain|raining}, we were playing outside ;and we {had no {umbrella|umbrellas}|did not have {umbrellas|an umbrella|any umbrellas}}
+h|그 경기 동안 내 형은 다리를 다쳤지만, 끝까지 뛰는 것을 멈추지 않았다.|game,hurt his leg,stop,run,until the end|my {older|big|elder|} brother hurt his leg %during the game ;but he did not stop running until the end|my {older|big|elder|} brother hurt his leg during the game but did not stop running until the end
+h|나의 엄마가 창문을 닦는 동안, 나의 아빠는 설거지를 하고 나는 쓰레기를 버렸다.|clean the windows,wash the dishes,take out the trash|while my mom was {cleaning|washing} the {windows|window}, my dad {washed|did} the dishes{,|} and I took {out the trash|the trash out}|while my mom {cleaned|washed} the {windows|window}, my dad {washed|did} the dishes{,|} and I took {out the trash|the trash out}|my dad {washed|did} the dishes{,|} and I took {out the trash|the trash out} while my mom was {cleaning|washing} the {windows|window}
+h|네가 그 버튼을 누를 때, 무슨 일이 일어나니?|press,button,what,happen|what happens when you {press|push} the button?|when you {press|push} the button, what happens?
+h|그 가수가 무대에 나타났을 때, 관객들은 소리를 질렀고 몇몇 사람들은 울었다.|singer,appear on the stage,audience,scream,some people|when the singer appeared on {the|} stage, the audience {screamed|shouted}{,|} and some people cried|the audience {screamed|shouted}{,|} and some people cried when the singer appeared on {the|} stage
+h|나는 수업 동안 졸렸기 때문에, 찬물로 세수를 했다.|class,sleepy,wash my face,with cold water|I washed my face with cold water @because I was sleepy during {the|} class|I was sleepy during {the|} class ;so I washed my face with cold water
+h|네가 다른 사람들과 다를 때, 너는 특별하다는 것을 기억해라.|different from,others,special,remember|remember that/ you are special when you are different from {others|other people|the others}|remember that/ when you are different from {others|other people|the others}, you are special|when you are different from {others|other people|the others}, remember that/ you are special

@@ -1,0 +1,159 @@
+#? one 또는 both 를 쓸 것
+#- one both ones
+#! one 은 「하나」, both 는 「둘 다」예요. one of + 여러 개(s) 는 단수, both 는 복수로 써요.
+e|둘 다 빨간색이다.|red|both are red|both of them are red|they are both red
+e|둘 다 내 친구들이다.|my friends|both are my friends|both of them are my friends|they are both my friends
+e|그들 중 하나는 의사이다.|doctor|one of them is a doctor
+e|나는 하나를 원한다.|want|I want one
+e|우리 둘 다 배고프다.|hungry|both of us are hungry|we are both hungry|we both are hungry
+e|그녀는 둘 다 좋아한다.|like|she likes both {of them|}
+e|내 친구들 중 한 명은 키가 크다.|my friends,tall|one of my friends is tall
+e|그 가방들 중 하나는 비어 있다.|bags,empty|one of the bags is empty
+e|나의 부모님은 두 분 다 바쁘시다.|my parents,busy|both {|of} my parents are busy|my parents are both busy|my parents both are busy
+e|그 책들 중 하나는 내 것이다.|books,mine|one of the books is mine
+e|우리 중 하나는 가야 한다.|must,go|one of us {must|has to|should} go
+e|두 개 모두 새것이다.|new|both are new|both of them are new|they are both new
+e|나는 펜이 없다. 너는 하나 가지고 있니?|have,pen|I do not have a pen. do you have one?|I do not have {any|} pens. do you have one?|I have no pen. do you have one?
+e|그 소년들은 둘 다 잘생겼다.|boys,handsome|both {|of} the boys are handsome|the boys are both handsome
+e|그녀의 아들들 중 하나는 여기에 산다.|sons,live,here|one of her sons lives here
+e|두 눈 모두 파란색이다.|eyes,blue|both eyes are blue|both of the eyes are blue|both the eyes are blue
+e|내 자전거는 낡았다. 나는 새것이 필요하다.|bike,old,need,new|my bike is old. I need a new one
+e|그들 중 둘 다 나를 안다.|know|both of them know me|they both know me|both know me
+n|내가 가장 좋아하는 가수들 중 한 명이 한국에 온다.|my favorite singers,come,Korea|one of my favorite singers {comes|is coming|will come} to Korea
+n|나는 고양이 두 마리가 있고, 둘 다 하얗다.|have,cats,white|I have two cats ;and both {of them|} are white|I have two cats ;and they are both white
+n|그녀는 책 두 권을 샀고, 둘 다 읽었다.|buy,books,read|she bought two books ;and she read both {of them|}|she bought two books and read both {of them|}
+n|그 쌍둥이는 둘 다 긴 머리를 가지고 있다.|twins,have,long hair|both {|of} the twins have {|the} long hair|the twins both have {|the} long hair
+n|내 사촌들 중 한 명은 서울에 산다.|my cousins,live,Seoul|one of my cousins lives in Seoul
+n|그 두 소녀는 둘 다 음악을 좋아한다.|girls,like,music|both {|of} the girls like music|the two girls both like music|both {|of} the two girls like music|the girls both like music
+n|나는 이 셔츠가 마음에 들지 않는다. 더 싼 것을 보여 주세요.|like,shirt,show,cheaper|I do not like this shirt. show me a cheaper one|I do not like this shirt. {please|please,} show me a cheaper one|I do not like this shirt. show me a cheaper one{,|} please
+n|그의 두 손은 모두 차가웠다.|hands,cold|both {|of} his hands were cold|his hands were both cold
+n|Syd와 Tom은 둘 다 선생님이다.|teachers|both Syd and Tom are teachers|Syd and Tom are both teachers|both Tom and Syd are teachers
+n|그 창문들 중 하나는 열려 있었다.|windows,open|one of the windows was open
+n|내 남동생들은 둘 다 축구를 한다.|my brothers,play soccer|both {|of} my {younger|little|} brothers play soccer|my {younger|little|} brothers both play soccer
+n|한국에서 가장 큰 도시들 중 하나는 부산이다.|the biggest cities,Korea,Busan|one of the biggest cities in Korea is Busan
+n|나는 우산이 두 개 있다. 그중 하나는 고장 났다.|have,umbrellas,broken|I have two umbrellas. one {of them|} is broken
+n|그 선생님들 중 한 분은 캐나다에서 오셨다.|teachers,from,Canada|one of the teachers {is|came|was} from Canada
+n|너는 왼손과 오른손을 둘 다 쓸 수 있다.|can,use,left hand,right hand|you can use both {your|the|} left hand and {your|the|} right hand|you can use both {your|the} left and right {hands|hand}
+n|그녀의 딸들은 둘 다 간호사이다.|daughters,nurses|both {|of} her daughters are nurses|her daughters are both nurses
+n|나는 큰 개는 없지만, 작은 개가 하나 있다.|have,big dog,small|I do not have a big dog ;but I have a small one|I do not have a big dog but have a small one
+n|그 두 식당 모두 일요일에 문을 닫는다.|restaurants,closed,Sundays|both {|of} the restaurants are closed on {Sundays|Sunday}|both {|of} the two restaurants are closed on {Sundays|Sunday}|both restaurants are closed on {Sundays|Sunday}|the {|two} restaurants are both closed on {Sundays|Sunday}
+n|우리 반 학생들 중 한 명은 매우 빨리 달린다.|students,class,run,very fast|one of the students in {my|our} class runs {very|so|really} fast
+n|나는 그들을 둘 다 초대했다.|invite|I invited both of them|I invited them both|I invited both
+n|그는 신발 두 켤레를 가지고 있고, 둘 다 검은색이다.|have,pairs of shoes,black|he has two pairs of shoes ;and both {of them|} are black|he has two pairs of shoes ;and they are both black
+h|네 부모님은 두 분 다 일하시니?|parents,work|do both {|of} your parents work?|do your parents both work?
+h|너희 둘 다 배고프니?|hungry|are both of you hungry?|are you both hungry?
+h|네 친구들 중 한 명이 저 집에 사니?|friends,live,that house|does one of your friends live in that house?
+h|나는 두 권을 다 읽었지만, 그것들 중 하나만 좋아한다.|read,both,but,only,like|I read both {|of them|books|of the books} ;but I like only one {of them|}|I read both {|of them|books|of the books} ;but I only like one {of them|}|I read both {|of them|books|of the books} but like only one {of them|}|I read both {|of them|books|of the books} but only like one {of them|}
+h|그는 낡은 전화기를 잃어버려서, 새것을 샀다.|lose,old phone,so,buy,new|he lost his old phone ;so he bought a new one
+h|왜 그 두 아이는 둘 다 울고 있니?|why,children,cry|why are both {|of} the children crying?|why are the {|two} children both crying?|why are both children crying?
+h|세계에서 가장 유명한 그림들 중 하나는 파리에 있다.|the most famous paintings,world,Paris|one of the most famous paintings in the world is in Paris
+h|네가 두 개 다 필요하면, 나는 너에게 둘 다 줄 수 있다.|if,need,can,give|I can give you both {of them|} @if you need both {of them|}|I can give both {of them|} to you @if you need both {of them|}|I can give them both to you @if you need both {of them|}
+h|그 답들 중 하나는 틀렸지만, 나는 어느 것인지 모른다.|answers,wrong,but,know,which one|one of the answers is wrong ;but I do not know which one {|it is|is wrong}
+n|우리 둘 다 그 영화를 봤다.|watch,movie|both of us {watched|saw} the movie|we both {watched|saw} the movie
+h|그 두 케이크 모두 맛있어서, 나는 둘 다 먹었다.|cakes,delicious,so,eat|both {|of} the {|two} cakes were delicious ;so I ate {both of them|both|them both}|both cakes were delicious ;so I ate {both of them|both|them both}|the {|two} cakes were both delicious ;so I ate {both of them|both|them both}|I ate {both of them|both|them both} @because both {|of} the {|two} cakes were delicious
+#? either 또는 neither 를 쓸 것
+#- either neither nor or
+#! either 는 「둘 중 하나 · (부정문에서) 역시」, neither 는 「둘 다 아닌」이에요. neither 문장에는 not 을 또 쓰지 않아요.
+e|둘 다 내 것이 아니다.|mine|neither is mine|neither of them is mine|neither of them are mine
+e|둘 중 하나는 괜찮다.|okay|either is {okay|ok|fine|all right}|either of them is {okay|ok|fine|all right}|either one is {okay|ok|fine|all right}
+e|나도 그것을 좋아하지 않는다.|like|I do not like it either|I do not like it, either
+e|그들 중 누구도 오지 않았다. (둘 중)|come|neither of them came|neither came
+e|그녀도 수영하지 못한다.|can,swim|she can not swim either|she can not swim, either
+e|둘 중 어느 펜이든 좋다.|pen,good|either pen is {good|fine|okay|ok}|either of the pens is {good|fine|okay|ok}
+e|우리 둘 다 피곤하지 않다.|tired|neither of us is tired|neither of us are tired
+e|두 책 모두 재미있지 않다.|book,interesting|neither book is {interesting|fun}|neither of the books {is|are} {interesting|fun}|neither of the two books {is|are} {interesting|fun}
+e|너는 둘 중 하나를 고를 수 있다.|can,choose|you can choose either|you can choose either of them|you can choose either one
+e|나도 배고프지 않다.|hungry|I am not hungry either|I am not hungry, either
+e|둘 다 비싸지 않다.|expensive|neither is expensive|neither of them {is|are} expensive
+e|두 문 모두 열려 있지 않다.|door,open|neither door is open|neither of the doors {is|are} open|neither of the two doors {is|are} open
+e|Tom도 여기에 없다.|here|Tom is not here either|Tom is not here, either
+e|나는 둘 다 원하지 않는다.|want|I want neither {of them|}|I do not want either {of them|}|I do not want either one
+n|Mina도 Jisu도 파티에 오지 않았다.|come,party|neither Mina nor Jisu came to the party|neither Jisu nor Mina came to the party
+n|너는 차 또는 커피 둘 중 하나를 마실 수 있다.|can,drink,tea,coffee|you can {drink|have} either tea or coffee|you can either {drink|have} tea or coffee|you can {drink|have} either coffee or tea
+n|나는 우유를 좋아하지 않는다. 내 남동생도 좋아하지 않는다.|like,milk,brother|I do not like milk. my {younger|little|} brother does not like {it|milk} {either|, either}|I do not like milk. my {younger|little|} brother does not {either|, either}|I do not like milk. neither does my {younger|little|} brother
+n|그의 부모님은 두 분 다 운전하지 못하신다.|parents,can,drive|neither of his parents can drive
+n|Tom 아니면 Ben이 그 창문을 깼다.|break,window|either Tom or Ben broke the window|either Ben or Tom broke the window
+n|그녀는 노래도 춤도 하지 못한다.|can,sing,dance|she can neither sing nor dance|she can not either sing or dance|she can neither dance nor sing
+n|두 답 모두 맞지 않다.|answer,right|neither answer is {right|correct}|neither of the answers {is|are} {right|correct}|neither of the two answers {is|are} {right|correct}
+n|우리는 토요일이나 일요일 중 하루에 만날 수 있다.|can,meet,Saturday,Sunday|we can meet on either Saturday or Sunday|we can meet either on Saturday or on Sunday|we can meet either on Saturday or Sunday|we can meet either Saturday or Sunday|we can meet on either Sunday or Saturday
+n|나는 피곤하지 않고, 내 친구들도 피곤하지 않다.|tired,my friends|I am not tired ;and my friends are not {|tired} {either|, either}|I am not tired ;and neither are my friends
+n|그 식당은 싸지도 않고 맛있지도 않다.|restaurant,cheap,good|the restaurant is neither cheap nor {good|delicious}|the restaurant is not either cheap or {good|delicious}
+n|너는 여기에 앉거나 저기에 앉을 수 있다.|can,sit,here,over there|you can sit either here or {over there|there}|you can either sit here or {over there|there}|you can either sit here or sit {over there|there}
+n|나는 그녀의 오빠들을 둘 다 만나지 않았다.|meet,her brothers|I met neither of her {older|big|elder|} brothers|I did not meet either of her {older|big|elder|} brothers
+n|Jack은 고기를 먹지 않고, 나도 먹지 않는다.|eat meat|Jack does not eat meat ;and I do not {|eat meat|eat it} {either|, either}|Jack does not eat meat ;and neither do I
+n|그 두 신발 모두 나에게 맞지 않는다.|shoes,fit|neither of the shoes {fits|fit} me|neither shoe fits me|neither of the two shoes {fits|fit} me
+n|두 팀 중 어느 팀도 이기지 못했다.|team,win|neither team won|neither of the teams won|neither of the two teams won
+n|나는 그 말을 믿지 않는다. 그녀도 믿지 않는다.|believe|I do not believe {it|that}. she does not {|believe it|believe that} {either|, either}|I do not believe {it|that}. neither does she
+n|너는 버스나 지하철 중 하나를 타야 한다.|must,take,bus,subway|you {must|have to} take either {the|a} bus or {the|a} subway|you {must|have to} either take {the|a} bus or {the|a} subway
+n|그 셔츠들은 너무 작다. 나는 둘 다 원하지 않는다.|shirts,too small,want|the shirts are too small. I do not want either {of them|}|the shirts are too small. I want neither {of them|}
+n|나의 엄마도 나의 아빠도 집에 안 계신다.|at home|neither my mom nor my dad is {at|} home|neither my dad nor my mom is {at|} home
+n|Jin은 늦지 않았고, 나도 늦지 않았다.|late|Jin was not late ;and I was not {|late} {either|, either}|Jin was not late ;and neither was I
+n|그 두 소년 중 어느 쪽이든 너를 도울 수 있다.|boys,can,help|either of the {|two} boys can help you|either boy can help you
+n|그는 부자도 아니고 유명하지도 않다.|rich,famous|he is neither rich nor famous|he is neither famous nor rich|he is not either rich or famous
+n|나는 어제 숙제를 하지 않았고, 오늘도 하지 않았다.|do my homework,yesterday,today|I did not do my homework yesterday ;and I did not do it today {either|, either}|I did not do my homework yesterday ;and I did not do my homework today {either|, either}
+h|둘 중 한 명이라도 그 답을 아니?|know,answer|does either of them know the answer?|do either of them know the answer?
+h|너희 둘 중 한 명은 나를 도와줄 수 있니?|can,help|can either of you help me?
+h|나는 개도 고양이도 없지만, 새가 하나 있다.|have,dog,cat,but,bird|I have neither a dog nor a cat ;but I have {a|one} bird|I have neither a cat nor a dog ;but I have {a|one} bird|I do not have either a dog or a cat ;but I have {a|one} bird|I have neither a dog nor a cat but have {a|one} bird
+h|우리 둘 다 돈이 없어서, 집에 걸어갔다.|have,money,so,walk home|neither of us had {|any} money ;so we walked home|we walked home @because neither of us had {|any} money
+h|그녀는 월요일이나 화요일에 올 것이니?|come,Monday,Tuesday|will she come {on either|either on} Monday or {on|} Tuesday?|is she going to come {on either|either on} Monday or {on|} Tuesday?|will she come either Monday or Tuesday?
+h|그 두 모자 중 어느 것도 싸지 않아서, 나는 사지 않았다.|hats,cheap,so,buy|neither of the {|two} hats {was|were} cheap ;so I did not buy {them|one|it|any|either|}|neither hat was cheap ;so I did not buy {them|one|it|any|either|}
+h|너는 지금 사과하거나, 아니면 집에 가야 한다.|must,apologize,now,go home|you {must|have to} either apologize now or go home|either you {must|have to} apologize now or {you must|you have to|} go home|you {must|have to} either apologize now or {must|have to} go home
+h|그들은 영어도 한국어도 말하지 못해서, 우리는 이야기할 수 없었다.|can,speak,English,Korean,so,talk|they could speak neither English nor Korean ;so we could not talk {|to them|with them}|they could not speak either English or Korean ;so we could not talk {|to them|with them}|they could speak neither Korean nor English ;so we could not talk {|to them|with them}
+h|비가 오지 않고, 눈도 오지 않는다.|rain,snow|it is not raining ;and it is not snowing {either|, either}|it is neither raining nor snowing|it does not rain ;and it does not snow {either|, either}
+h|나는 그 두 질문 모두에 답할 수 없었다.|can,answer,questions|I could answer neither of the {|two} questions|I could not answer either of the {|two} questions|I could answer neither question|I could not answer either question
+n|두 창문 모두 깨끗하지 않다.|window,clean|neither window is clean|neither of the {|two} windows {is|are} clean
+#? another, other, others 중에서 알맞은 것을 쓸 것
+#- another other others the
+#! another 는 「(정해지지 않은) 또 하나」, the other 는 「(둘 중) 나머지 하나」, the others 는 「나머지 전부」예요.
+e|나는 또 다른 사과를 원한다.|want,apple|I want another apple
+e|다른 사람들은 기다리고 있다.|people,wait|other people are waiting|others are waiting
+e|너는 또 다른 질문이 있니?|have,question|do you have another question?|do you have any other {questions|question}?
+e|나머지 하나는 검은색이다. (둘 중)|black|the other {one|} is black
+e|그는 또 하나의 케이크를 먹었다.|eat,cake|he ate another {|piece of} cake
+e|다른 학생들은 버스를 탄다.|students,take the bus|other students take {the|a} bus
+e|나에게 다른 것을 보여 줘.|show|show me another {one|}
+e|우리는 또 다른 의자가 필요하다.|need,chair|we need another chair
+e|나머지 모두는 파란색이다.|blue|the others are {|all} blue
+e|그녀는 또 다른 책을 샀다.|buy,book|she bought another book
+e|물 한 잔 더 주세요.|glass of water,please|another glass of water, please|another glass of water please|give me another glass of water, please|please give me another glass of water|please, give me another glass of water|give me another glass of water please
+e|다른 나라들은 더 크다.|countries,bigger|other countries are bigger
+e|나는 다른 손을 씻었다. (두 손 중)|wash,hand|I washed {the|my} other hand
+e|그것은 또 다른 이야기이다.|story|{it|that} is another story
+e|다른 사람들을 도와라.|help|help {others|other people}
+e|우리는 또 다른 날에 만날 것이다.|meet,day|we will/are meet {on|} another day
+e|나머지 신발 한 짝은 어디에 있니?|where,shoe|where is the other shoe?
+e|또 다른 버스가 온다.|bus,come|another bus {comes|is coming}
+n|나는 여동생이 두 명 있다. 한 명은 간호사이고, 나머지 한 명은 요리사이다.|have,sisters,one,nurse,cook|I have two {younger|little|} sisters. one is a nurse ;and the other {one|} is a {cook|chef}
+n|어떤 사람들은 걷고, 다른 사람들은 버스를 탄다.|some people,walk,take the bus|some people walk ;and {others|other people} take {the|a} bus|some people walk ;but {others|other people} take {the|a} bus
+n|이 펜은 너무 작다. 나에게 다른 것을 줘.|pen,too small,give|this pen is too small. give me another {one|}
+n|공이 다섯 개 있다. 하나는 빨간색이고, 나머지는 모두 하얗다.|there,balls,one,red,white|there are five balls. one is red ;and the others are {|all} white|there are five balls. one is red ;and the other {four|balls|four balls} are {|all} white
+n|너는 수업에 대한 다른 질문들이 있니?|have,any,questions,lesson|do you have any other questions about the {lesson|class}?|do you have other questions about the {lesson|class}?
+n|그는 한 손에 책을, 다른 한 손에 펜을 들고 있다.|hold,book,one hand,pen|he is holding a book in one hand and a pen in {the|his|} other {|hand}|he {holds|has} a book in one hand and a pen in {the|his|} other {|hand}
+n|나는 어제 공원에서 다른 두 소녀를 만났다.|meet,two,girls,park,yesterday|I met two other girls {at|in} the park #yesterday
+n|Mina는 케이크 한 조각을 더 원한다.|want,piece of cake|Mina {wants|would like} another piece of cake
+n|이 가게는 닫혀 있다. 다른 가게를 찾자.|store,closed,let's,find|this store is closed. let's find another {one||store}
+n|나는 고양이가 두 마리 있다. 하나는 크고, 나머지 하나는 작다.|have,cats,one,big,small|I have two cats. one is big ;and the other {one||cat} is small
+n|우리에게는 다른 표들이 없다.|have,any,tickets|we do not have {any|} other tickets|we have no other tickets
+n|Tom은 여기 있지만, 나머지 모두는 집에 있다.|here,but,at home|Tom is here ;but the others are {|all} {at|} home
+n|그녀는 한 신발을 찾았지만, 나머지 한 짝은 찾지 못했다.|find,one shoe,but|she found one shoe ;but she {did not|could not} find the other {one||shoe}|she found one shoe but {did not|could not} find the other {one||shoe}
+n|한 소년은 노래하고 있고, 다른 소년들은 춤추고 있다.|one boy,sing,boys,dance|one boy is singing ;and {the|} other boys are dancing|one boy is singing ;and the others are dancing
+n|나는 이 노래가 싫다. 다른 노래를 부르자.|hate,song,let's,sing|I {hate|do not like} this song. let's sing another {one||song}
+n|우리 엄마는 또 다른 언어를 배우고 계신다.|learn,language|{my|our} mom is learning another language
+n|Jack은 과학을 좋아하지만, 다른 과목들은 좋아하지 않는다.|like,science,but,subjects|Jack likes science ;but he does not like other subjects|Jack likes science but does not like other subjects|Jack likes science ;but he does not like the other subjects
+n|또 다른 한 주가 지나갔다.|week,pass|another week passed|another week has passed|another week {went|has gone} by
+n|꽃이 세 송이 있다. 하나는 빨갛고, 또 하나는 노랗고, 나머지 하나는 하얗다.|there,flowers,one,red,yellow,white|there are three flowers. one is red, another is yellow{,|} and the other {one|} is white|there are three flowers. one is red, another one is yellow{,|} and the other {one|} is white
+n|그 개는 한쪽 귀는 하얗고, 다른 쪽 귀는 검은색이다.|dog,have,one white ear,black|the dog has one white ear ;and the other {|ear|one} is black|the dog has one white ear{,|} and the other {|ear|one} is black
+n|나는 다른 사람들 앞에서 노래하고 싶지 않다.|want,sing,in front of,people|I do not want to sing in front of {others|other people}
+n|그 관광객들 중 몇 명은 떠났지만, 나머지 모두는 머물렀다.|some of the tourists,leave,but,stay|some of the tourists left ;but the others {|all} stayed
+n|내 휴대전화는 고장 났으니, 나는 다른 것을 사야 한다.|phone,broken,so,must,buy|my phone is broken ;so I {must|have to} {buy|get} another {one||phone}
+h|너는 이것 말고 다른 색깔이 있니?|have,any,colors|do you have {any|} other {colors|color}?|do you have another color?
+h|나는 친구가 세 명 있다. 한 명은 Tom이고, 나머지는 누구일까?|have,friends,one,who|I have three friends. one is Tom ;and who are the others?|I have three friends. one is Tom. who are the others?
+h|나머지 학생들은 모두 어디에 있니?|where,all,students|where are all {|of} the other students?|where are the other students?|where are the others?
+h|내가 쿠키를 하나 더 먹어도 되니?|can,eat,cookie|{can|may|could} I {eat|have} another cookie?
+h|어떤 아이들은 우유를 좋아하지만, 다른 아이들은 주스를 좋아한다.|some children,like,milk,but,juice|some children like milk ;but {others|other children} like juice|some children like milk ;and {others|other children} like juice
+h|왜 너는 다른 사람들과 이야기하지 않니?|why,talk to,people|why do you not talk {to|with} {others|other people|the others}?|why don't you talk {to|with} {others|other people|the others}?|why aren't you talking {to|with} {others|other people|the others}?
+h|이 문은 잠겨 있으니, 우리는 다른 문을 찾아야 한다.|door,locked,so,must,find|this door is locked ;so we {must|have to} find another {one||door}|this door is locked ;so we {must|have to} find the other {one||door}
+h|나는 책을 네 권 빌렸다. 한 권은 재미있었지만, 나머지는 모두 지루했다.|borrow,books,one,fun,but,boring|I borrowed four books. one was {fun|interesting} ;but the others were {|all} boring|I borrowed four books. one was {fun|interesting} ;but the other {three|books|three books} were {|all} boring
+h|네가 그 버스를 놓치면, 너는 또 다른 버스를 탈 수 있다.|if,miss,bus,can,take|you can take another {one||bus} @if you miss the bus
+n|그는 또 다른 실수를 했다.|make,mistake|he made another mistake
+h|한 손은 차가운데, 나머지 한 손은 왜 따뜻하니?|one hand,cold,but,why,warm|one hand is cold ;but why is the other {hand||one} warm?|one hand is cold ;and why is the other {hand||one} warm?

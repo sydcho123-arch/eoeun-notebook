@@ -1,0 +1,157 @@
+#? to부정사를 쓸 것
+#! be동사 뒤 C 자리에 to + v 를 쓰면 「~하는 것이다」예요.
+e|내 꿈은 비행기 조종사가 되는 것이다.|dream,become,pilot|my dream =is= {become|be} a pilot
+e|그녀의 직업은 동물들을 훈련시키는 것이다.|job,train,animals|her job =is= train {the|} animals
+e|내 취미는 새들의 사진을 찍는 것이다.|hobby,take pictures,birds|my hobby =is= take pictures of {the|} birds
+e|그의 목표는 매일 책 한 권을 읽는 것이다.|goal,read,every day|his goal =is= read {a|one} book {every day|each day}
+e|우리의 계획은 월요일에 떠나는 것이다.|plan,leave,Monday|our plan =is= leave on Monday
+e|내 소원은 런던을 방문하는 것이다.|wish,visit,London|my wish =is= visit London
+e|그들의 생각은 창문들을 닫는 것이었다.|idea,close,windows|their idea =was= close the/ windows
+e|그녀의 꿈은 유명한 가수가 되는 것이었다.|dream,become,famous singer|her dream =was= {become|be} a famous singer
+n|Anna의 일은 촬영하기에 완벽한 장소들을 찾는 것이다.|job,find,perfect places,shooting|Anna's job =is= find {the|} perfect places for shooting|Anna's job =is= find {the|} perfect places to shoot
+n|내 습관은 자기 전에 물을 마시는 것이다.|habit,drink,before bed|my habit =is= drink {some|} water before {bed|bedtime}
+n|우리의 비전은 가난한 아이들을 돕는 것이다.|vision,help,poor children|our vision =is= help {the|} poor children
+n|Emma의 계획은 플라스틱 컵들을 쓰지 않는 것이다.|plan,use,plastic cups|Emma's plan is {not to|to not} use {the|} plastic cups
+n|그 간호사의 일은 아픈 사람들을 돌보는 것이다.|nurse,take care of,sick people|the nurse's job =is= {take care of|look after} {the|} sick people
+n|그의 실수는 문을 잠그지 않은 것이었다.|mistake,lock,door|his mistake was {not to|to not} lock the door
+n|Peter의 아이디어는 그 해변에서 드론들을 사용하는 것이었다.|idea,use drones,beach|Peter's idea =was= use {the|} drones {on|at} the beach
+n|내 여름 계획은 부산에서 수영 강습을 받는 것이다.|summer plan,take swimming lessons|{my summer plan|my plan for {the|} summer} =is= take swimming lessons in Busan
+n|그녀의 새해 목표는 일찍 일어나는 것이다.|New Year's goal,get up,early|her New Year's goal =is= {get|wake} up early
+h|내 꿈은 의사가 되는 것이었지만, 지금 나는 요리사가 되고 싶다.|dream,become,chef|my dream =was= {become|be} a doctor ;but {now|now,} I {want|hope|would like} to {become|be} a chef|my dream =was= {become|be} a doctor ;but I {want|hope|would like} to {become|be} a chef now
+h|내 목표는 그 시험에 합격하는 것이고, 내 여동생의 목표는 그 경기에서 이기는 것이다.|goal,pass,win|my goal is to pass the test ;and my {younger|little|} sister's {goal|} is to win the game
+h|Tom의 계획은 돈을 모으고 새 자전거를 사는 것이었다.|plan,save money,new bike|Tom's plan =was= save {some|the|} money and {to|} buy {a|the} new bike
+h|가장 좋은 방법은 매일 영어로 일기를 쓰는 것이다.|best way,keep a diary,in English|the best way =is= {keep|write} a diary in English {every day|each day}
+h|비가 오고 있었기 때문에, 우리의 결정은 집에 머무르는 것이었다.|rain,decision,stay|our decision =was= stay {at|} home @because it was {raining|rainy}|it was {raining|rainy} ;so our decision =was= stay {at|} home
+#! want · hope · decide · plan 같은 동사 뒤 O 자리에는 to + v 를 써요.
+e|Mina는 그 다리를 보고 싶어 한다.|want,see,bridge|Mina {wants|would like} to see the bridge
+e|우리는 그 콘서트에 가기로 결정했다.|decide,concert|we decided to go to the concert
+e|나는 너를 곧 다시 보기를 희망한다.|hope,see,again soon|I hope to see you again soon|I hope to see you soon again
+e|그는 새 컴퓨터를 살 필요가 있다.|need,buy,new computer|he needs to buy a new computer
+e|그들은 스페인을 여행할 계획이다.|plan,travel,Spain|they {plan|are planning} to travel {to|in|around|through|} Spain
+e|나의 형은 내 숙제를 도와주기로 약속했다.|promise,help,homework|my {older|big|elder|} brother promised to help me with my homework|my {older|big|elder|} brother promised to help {with|} my homework
+e|Jane은 그 큰 문을 열기를 원했다.|want,open,big door|Jane wanted to open the big door
+e|나는 그 비밀을 말하고 싶지 않다.|want,tell,secret|I do not want to tell {|anyone|people} the secret
+e|그녀는 언젠가 책을 쓰기를 희망한다.|hope,write,someday|she hopes to write a book {someday|one day|some day}|{someday|one day}{,|} she hopes to write a book
+e|그 곰들은 그녀를 용서하기로 결정했다.|bear,decide,forgive|the {three|} bears decided to forgive her
+n|Domingo는 새 가방을 사고 싶었지만, 다시 생각했다.|want,new bag,think|Domingo wanted to buy a new bag &but(he) thought again
+n|너는 이번 여름에 무엇을 하고 싶니?|want,do,this summer|what do you want to do this summer?|what would you like to do this summer?|this summer{,|} what do you want to do?
+n|Amy는 자전거로 그 섬을 탐험하기를 원한다.|explore,island,by bike|Amy {wants|would like} to explore the island by bike|Amy {wants|would like} to explore the island on a bike
+n|우리는 다음 주 토요일에 만나기로 동의했다.|agree,meet,next Saturday|we agreed to meet {|on} next Saturday
+n|그 소녀는 충격적인 사진들을 올리지 않기로 결정했다.|decide,post,shocking pictures|the girl decided {not to|to not} post {the|any|} shocking pictures
+n|Minsu는 스포츠 기자가 되기를 원하니?|want,become,sports reporter|does Minsu want to {become|be} a sports reporter?
+n|그들은 내일 박물관을 방문할 계획이 아니다.|plan,visit,museum|they {do not plan|are not planning} to visit {the|a} museum #tomorrow
+n|그는 일요일마다 부모님을 위해 저녁을 요리하기로 약속했다.|promise,cook dinner,parents|he promised to cook dinner for his parents {on Sundays|every Sunday|on Sunday}
+n|내 남동생은 자전거 타는 것을 배우고 싶어 한다.|want,learn,ride a bike|my {younger|little|} brother {wants|would like} to learn {how|} to ride a bike
+n|Olivia는 남은 음식을 집에 가져가기로 결정했다.|decide,take,leftovers|Olivia decided to {take|bring} the/ leftovers home|Olivia decided to {take|bring} home the/ leftovers
+n|나는 그 표를 사는 것을 잊었다.|forget,buy,ticket|I forgot to {buy|get} the ticket
+n|그 경비원은 모든 방을 확인할 필요가 있었다.|guard,need,check,every room|the guard needed to check {every room|all {the|of the|} rooms|each room}
+n|누가 이 상자들을 옮기고 싶어 하니?|want,carry,these boxes|who {wants|would like} to {carry|move} these boxes?
+h|Yuna는 플로깅 동아리에 가입하고 싶었기 때문에, 토요일에 일찍 일어나기로 결정했다.|join,plogging club,get up early|Yuna decided to get up early on {Saturday|Saturdays} @because she wanted to join a/ plogging club|Yuna wanted to join a/ plogging club ;so she decided to get up early on {Saturday|Saturdays}
+h|나는 가수가 되고 싶지만, 내 부모님은 내가 의사가 되기를 원하신다.|want,become,singer,doctor|I {want|would like} to {become|be} a singer ;but my parents {want|would like} me to {become|be} a doctor
+h|그는 그 자전거를 고치기로 약속했지만, 그것을 하는 것을 잊었다.|promise,fix,forget|he promised to fix the {bike|bicycle} &but(he) forgot to do {it|so|that}
+h|지난 주말에 우리는 캠핑 여행을 가기로 계획했지만, 날씨가 나빴다.|plan,camping trip,weather|we planned to {go on|take} a camping trip #last weekend ;but the weather was bad
+h|너는 왜 그 오래된 의자를 버리기로 결정했니?|decide,throw away,old chair|why did you decide to throw away the old chair?|why did you decide to throw the old chair away?
+h|Lucy는 비행기를 만들고 싶어 하지만, 그것들을 조종하고 싶어 하지는 않는다.|want,make airplanes,fly|Lucy {wants|would like} to make airplanes ;but she does not want to fly {them|airplanes}|Lucy {wants|would like} to make airplanes but does not want to fly {them|airplanes}|Lucy {wants|would like} to make {an airplane|a plane} ;but she does not want to fly it
+h|비가 오기 시작했을 때, 그녀는 그 오두막에 들어가기로 결정했다.|start,rain,cottage|she decided to {enter|go into|go in} the cottage @when it started to rain
+#! 명사 뒤에서 to + v 가 「~할」로 꾸며요. 뒤에 필요한 전치사도 빠뜨리지 마세요.
+e|나는 해야 할 숙제가 많다.|have,homework,do|I have much/ homework to do
+e|그는 방문할 친구가 한 명 있다.|have,visit|he has {a|one} friend to visit
+e|우리는 먹을 음식이 필요하다.|need,food,eat|we need {some|the|} food to eat
+e|그녀는 읽을 책 두 권을 샀다.|buy,read|she bought two books to read
+e|지금은 떠날 시간이다.|time,leave|it is time to leave #now|it is time to leave|now is the time to leave|now is time to leave
+e|나는 너에게 말할 비밀이 하나 있다.|have,secret,tell|I have a secret to tell you|I have one secret to tell you
+n|런던에는 볼 장소들이 많이 있다.|there,place,see,London|{there are|there're} lots/ places to see #in London|London has lots/ places to see
+n|나는 특별히 할 말이 없다.|nothing,special,say|I have nothing special to say|I do not have anything special to say
+n|그녀는 입을 따뜻한 무언가가 필요했다.|need,something,warm,wear|she needed something warm to wear
+n|냉장고 안에 차가운 마실 것이 있니?|anything,cold,drink,refrigerator|is there {anything|something} cold to drink in the {refrigerator|fridge}?
+n|우리는 앉을 의자 세 개가 필요하다.|need,chair,sit|we need three chairs to sit {on|in}
+n|그 아이는 함께 놀 친구가 없다.|child,friend,play|the child has {no friends|no friend} to play with|the child does not have {any friends|friends|a friend|any friend} to play with
+n|나에게 쓸 펜을 하나 줘.|give,pen,write|give me {a|one} pen to write with|give {a|one} pen to me to write with
+n|그는 살 집을 찾고 있다.|look for,house,live|he is looking for a/ house to live in
+n|Max는 매일 가지고 놀 공이 하나 있다.|have,ball,play,every day|Max has {a|one} ball to play with #every day
+n|그 감독은 도와줄 사람이 필요했다.|director,need,someone,help|the director needed someone to help {him|her|}
+n|Jay는 나에게 보여 줄 사진들이 많이 있었다.|have,picture,show|Jay had lots/ pictures to show {me|to me}
+n|이것은 돈을 버는 좋은 방법이 아니다.|good way,make money|this is not a good way to {make|earn} money
+n|우리는 그 답을 확인할 기회가 있었다.|have,chance,check,answer|we had a/ chance to check the {answer|answers}
+n|Emma는 지구를 구할 좋은 생각이 있다.|good idea,save,Earth|Emma has a good idea to save the {Earth|earth}
+n|나는 오늘 써야 할 편지가 세 통 있다.|have,letter,write|I have three letters to write #today
+n|그녀는 이야기할 누군가를 원한다.|want,someone,talk|she {wants|would like} someone to talk {to|with}
+n|그 마을에는 사진 찍을 하얀 건물들이 많이 있다.|there,white building,take pictures|{there are|there're} lots/ white buildings to take pictures of #in the {village|town}
+h|나는 피곤했지만, 끝내야 할 일이 많이 있었다.|tired,work,finish|I was tired ;but I had much/ work to finish|I was tired but had much/ work to finish|I was tired ;but there was much/ work to finish
+h|그는 읽을 책이 없었기 때문에, 도서관에 가기로 결정했다.|book,read,decide|he decided to go to the library @because he {had no {book|books}|did not have {a book|any books|books|any book}} to read|he {had no {book|books}|did not have {a book|any books|books|any book}} to read ;so he decided to go to the library
+h|내가 배고팠을 때, 집에는 먹을 것이 아무것도 없었다.|nothing,hungry,eat|{there was nothing|there was not anything} to eat {at home|at my house|in the house|in my house} @when I was hungry|I had nothing to eat at home @when I was hungry
+h|너는 우리와 함께 할 재미있는 무언가가 있니?|anything,fun,do|do you have {anything|something} fun to do with us?
+h|세 마리의 곰은 앉을 의자도, 먹을 수프도 없었다.|bear,chair,sit,soup|the three bears had no {chair|chairs} to sit {on|in} and no soup to eat|the three bears had {neither a chair|no {chair|chairs}} to sit {on|in} nor soup to eat|{the|} three bears did not have {a chair|chairs|any chairs} to sit {on|in} or {any|} soup to eat
+h|Minsu는 재활용할 병들이 많았기 때문에, 그것들을 그 기계에 가져갔다.|bottle,recycle,take,machine|Minsu took them to the machine @because he had lots/ bottles to recycle|Minsu had lots/ bottles to recycle ;so he took them to the machine
+h|나는 함께 여행할 친구를 찾았고, 우리는 방문할 도시 두 곳을 골랐다.|find,travel,choose,city|I found a friend to travel with ;and we {chose|picked} two cities to visit
+h|그것이 네가 답해야 할 가장 어려운 질문이었니?|the most difficult question,answer|was {it|that} the most difficult question for you to answer?|was {it|that} the most difficult question to answer for you?
+h|Emma는 음식을 담을 용기를 가져갔고, 비닐봉지를 쓰지 않았다.|take,container,put food in,plastic bag|Emma took {a container|containers} to put {the|some|} food in &and(she) did not use {a plastic bag|plastic bags|any plastic bags|the plastic bag}
+#! 「~하기 위해서」: 뒤에 쓰면 콤마 없이, 문장 맨 앞에 쓰면 뒤에 콤마를 꼭 써요.
+e|우리는 과일을 사기 위해 시장에 갔다.|market,buy,fruit|we went to {the|a} market ~ buy {some|} {fruit|fruits}
+e|그녀는 기차를 타기 위해 빨리 달렸다.|run fast,catch,train|she ran fast ~ {catch|take|get} {the|a} train
+e|나는 요리사가 되기 위해 열심히 공부한다.|study hard,become,chef|I study hard ~ {become|be} a chef
+e|Tom은 그의 삼촌을 만나기 위해 여기에 왔다.|come,meet,uncle|Tom came here ~ {meet|see} his uncle
+n|Jennifer는 Max를 진정시키기 위해 손 신호들을 사용한다.|use,hand signals,calm|Jennifer uses {the|} hand signals ~ calm Max {down|}
+n|많은 사람들이 이 영화를 만들기 위해 열심히 일하고 있다.|work hard,create,movie|{a lot of|lots of|many} people are working hard ~ {create|make} this movie
+n|그들은 아름다운 일출을 보기 위해 일찍 일어났다.|get up early,see,beautiful sunrise|they got up early ~ {see|watch} {the|a} beautiful sunrise
+n|그는 돈을 아끼기 위해 매일 학교에 걸어간다.|walk,save money|he walks to school #every day ~ save {some|} money
+n|Amy는 섬을 탐험하기 위해 자전거를 빌렸다.|rent,bike,explore,island|Amy rented a/ bike ~ explore {the|an} island
+n|나는 어제 숙제를 끝내기 위해 늦게까지 깨어 있었다.|stay up late,finish,homework|I stayed up late #yesterday ~ finish {my|the} homework
+n|Chris는 파도 소리를 만들기 위해 쌀을 사용했다.|use rice,make,sound of waves|Chris used {the|some|} rice ~ make {the|a} sound of {the|} waves
+n|우리는 건강을 유지하기 위해 단 음식을 먹지 않는다.|stay healthy,eat,sweet food|we do not eat {the|any|} sweet {food|foods} ~ {stay|keep|be} healthy
+n|너는 영어를 배우기 위해 무엇을 하니?|do,learn English|what do you do {to|in order to|so as to} learn English?|{to|in order to|so as to} learn English, what do you do?
+n|그 관리인은 그 남자를 잡기 위해 빠르게 달렸다.|janitor,run fast,catch|the janitor ran {fast|quickly} ~ catch the man
+n|나의 엄마는 가족에게 줄 케이크를 굽기 위해 달걀 여섯 개를 샀다.|buy,egg,bake,family|my mom bought six eggs ~ {bake|make} {a cake|cakes} for {the|our|her|my} family
+n|Syd는 집을 짓기 위해 큰 나무들이 필요했다.|need,big trees,build|Syd needed {some|the|} big trees ~ build {a|the|his} house
+n|그녀는 표를 사기 위해 두 시간 동안 기다렸다.|wait,buy,ticket|she waited {for|} two hours ~ {buy|get} {a|the} ticket|she waited {for|} two hours ~ {buy|get} {the|} tickets
+h|나는 버스를 놓치지 않기 위해 일찍 집을 떠났다.|leave home,miss,bus|I left home early {in order not to|so as not to|not to} miss the bus|{in order not to|so as not to|not to} miss the bus, I left home early
+h|더 좋은 이야기를 만들기 위해, 그 편집자는 장면들의 순서를 바꿨다.|editor,change,order of scenes,better story|the editor changed the order of {the|} scenes ~ {create|make} {a better story|better stories}
+h|Tom은 여동생을 돕기 위해 집에 왔지만, 그녀는 거기에 없었다.|come home,help,there|Tom came home ~ help his {younger|little|} sister ;but she was not {there|at home|home}
+h|그는 그 문을 고치기 위해 도구들을 빌렸고, 어제 그것들을 돌려주었다.|borrow,tools,fix,return|he borrowed {some|the|} tools ~ fix the door ;and he returned them #yesterday|he borrowed {some|the|} tools to fix the door and returned them yesterday
+h|나는 우산이 없었기 때문에, 하나를 사기 위해 가게로 뛰어갔다.|umbrella,run,buy one|I ran to {the|a} store ~ buy one @because I {did not have an umbrella|had no umbrella|did not have any umbrella}|I {did not have an umbrella|had no umbrella} ;so I ran to {the|a} store ~ buy one
+h|우리는 돌고래들을 보기 위해 제주로 여행을 갈 것이고, 거기서 말도 탈 것이다.|take a trip,see dolphins,ride a horse|we will/are {take a trip|go on a trip} to Jeju ~ see {the|} dolphins ;and we will/are {also|} ride {a horse|horses} there{| too|, too| as well| also}|we will take a trip to Jeju to see {the|} dolphins and {also|} ride {a horse|horses} there{| too|, too| as well| also}
+h|사람들은 왜 그 붉은 다리를 보기 위해 여기에 오니?|people,come,see,red bridge|why do people come here {to|in order to|so as to} see the red bridge?|{to|in order to} see the red bridge, why do people come here?
+h|내 동생이 자고 있었을 때, 나는 그를 깨우지 않기 위해 조용히 걸었다.|sleep,quietly,wake him up|I walked quietly {not to|in order not to|so as not to} {wake him up|wake him} @when my {younger|little|} brother was sleeping
+h|그 과학자는 새 약을 만들기 위해 십 년 동안 일했고, 마침내 성공했다.|scientist,new medicine,finally,succeed|the scientist worked {for|} ten years ~ {make|create} {a|the} new medicine ;and {he|she} finally succeeded|the scientist worked {for|} ten years ~ {make|create} {a|the} new medicine ;and finally {he|she} succeeded|the scientist worked {for|} ten years ~ {make|create} {a|the} new medicine and {finally succeeded|succeeded finally|succeeded at last}
+h|좋은 사진을 찍기 위해, 너는 많은 빛이 필요하다.|take,good picture,light|you need much/ light ~ take {a good picture|good pictures}
+h|Camila는 특별한 케이크를 만들기 위해 매일 아침 신선한 우유를 산다.|special cake,fresh milk,every morning|Camila buys {some|the|} fresh milk #every morning ~ {make|bake} {a special cake|special cakes|the special cake}
+h|나는 그녀에게 사과하기 위해 전화했지만, 그녀는 전화를 받지 않았다.|call,apologize,answer the phone|I called {her|} ~ apologize to her ;but she did not answer the {phone|call}|I called her ~ apologize ;but she did not answer the {phone|call}
+h|네가 그 시험에 합격하기 위해 무엇이 필요하니?|what,need,pass|what do you need {to|in order to|so as to} pass the test?|{to|in order to|so as to} pass the test, what do you need?
+#! happy · sad · surprised 같은 감정 뒤의 to + v 는 「~해서」라는 이유예요. 콤마를 쓰지 않아요.
+e|나는 너를 만나서 기쁘다.|happy,meet|I am happy to {meet|see} you
+e|그녀는 그 소식을 들어서 슬펐다.|sad,hear,news|she was sad to hear the news
+n|우리는 그 경기에서 이겨서 신이 났다.|excited,win,game|we were excited to win the game
+n|그 소녀는 그녀의 개를 잃어버려서 매우 슬펐다.|very sad,lose,dog|the girl was very/ sad to lose her dog
+n|Goldilocks는 세 마리 곰을 봐서 놀랐다.|surprised,see,three bears|Goldilocks was surprised to see {the|} three bears
+n|나는 너의 파티에 갈 수 없어서 유감이다.|sorry,miss,party|I am sorry to miss your party|I am sorry {not to be able to|to be unable to|not to} {go|come} to your party
+n|그는 그의 오래된 편지들을 찾아서 기뻤다.|happy,find,old letters|he was happy to find his old letters
+n|그들은 그 시험에 떨어져서 실망했니?|disappointed,fail,test|were they disappointed to fail the test?
+n|Mia는 그 상을 받아서 자랑스러워했다.|proud,win,prize|Mia was proud to {win|get|receive} the prize
+n|그 손님들은 문이 닫힌 것을 발견해서 화가 났다.|guest,angry,find,closed|the guests were angry to find the door closed|the guests were angry to find {that|} the door was closed
+h|나는 그 선물을 받아서 행복했지만, 그것을 열 시간이 없었다.|receive,gift,time,open|I was happy to {receive|get} the gift ;but I {had no|did not have} time to open it|I was happy to {receive|get} the gift but {had no|did not have} time to open it
+h|그의 할머니는 그가 의사가 된 것을 알고 매우 기뻐하셨다.|grandmother,know,become|his grandmother was very/ happy to {know|learn} that/ he {became|had become} a doctor
+h|나는 네 개가 아프다는 것을 들어서 유감이다.|sorry,hear,sick|I am sorry to hear that/ your dog is sick
+h|내 동생은 혼자 집에 있어서 무서웠기 때문에, 나에게 전화했다.|scared,home alone,call|my {younger|little|} {brother|sister} called me @because {he|she} was scared to be {home alone|at home alone|alone at home}|my {younger|little|} {brother|sister} was scared to be {home alone|at home alone|alone at home} ;so {he|she} called me
+#! too ~ to + v 「너무 ~해서 …할 수 없다」, enough to + v 「…할 만큼 충분히」, live · grow up + to be 「…까지 살다 · 자라서 …가 되다」
+n|그 상자는 너무 무거워서 옮길 수 없다.|box,heavy,carry|the box is too heavy to {carry|move}|the box is too heavy for me to {carry|move}
+n|나는 너무 피곤해서 걸을 수 없었다.|tired,walk|I was too tired to walk
+n|그 수프는 너무 뜨거워서 먹을 수 없었다.|soup,hot,eat|the soup was too hot to {eat|have}
+n|Tom은 그 선반에 닿을 만큼 충분히 키가 크다.|tall,enough,reach,shelf|Tom is tall enough to reach the shelf
+n|그녀는 그 문제를 풀 만큼 충분히 똑똑하다.|smart,enough,solve,problem|she is smart enough to solve the {problem|question}
+n|나의 할아버지는 100살까지 사셨다.|live,100|my grandfather lived to be {100|one hundred|a hundred} {years old|}
+n|그 소년은 자라서 위대한 배우가 되었다.|grow up,great actor|the boy grew up to {be|become} a great actor
+n|내 여동생은 학교에 가기에는 너무 어리다.|young,go to school|my {younger|little|} sister is too young to go to school
+n|그 물은 마실 만큼 충분히 깨끗하지 않다.|water,clean,enough,drink|the water is not clean enough to drink
+n|그 고양이는 몇 살까지 살았니?|how old,live|how old did the cat live to be?
+h|그 책은 너무 두껍고 무거워서 들고 다닐 수 없다.|thick,heavy,carry|the book is too thick and {too|} heavy to carry {around|}
+h|그녀는 자라서 과학자가 되었고, 95살까지 살았다.|grow up,scientist,live|she grew up to {be|become} a scientist &and(she) lived to be 95 {years old|}
+h|커피가 너무 뜨거워서 마실 수 없었기 때문에, 나는 5분 동안 기다렸다.|coffee,hot,drink,wait|I waited {for|} five minutes @because the coffee was too hot to drink|the coffee was too hot to drink ;so I waited {for|} five minutes
+h|Goldilocks는 너무 피곤해서 자신의 집으로 걸어갈 수 없었고, 그 작은 침대에서 잠들었다.|tired,walk home,fall asleep,small bed|Goldilocks was too tired to walk {home|to her house|to her home} ;and she fell asleep {in|on} the {small|little} bed|Goldilocks was too tired to walk {home|to her house|to her home} and fell asleep {in|on} the {small|little} bed
+h|너는 그 차를 운전할 만큼 충분히 나이가 들었니?|old,enough,drive|are you old enough to drive the car?
+h|내 남동생은 그 롤러코스터를 타기에는 너무 작지만, 나는 그것을 탈 만큼 충분히 크다.|short,ride,roller coaster,tall|my {younger|little|} brother is too short to ride the roller coaster ;but I am tall enough to ride it
+h|Mina는 자라서 선생님이 되었지만, 그녀의 꿈은 세계를 여행하는 것이었다.|grow up,travel the world|Mina grew up to {be|become} a teacher ;but her dream =was= travel {around|all over|} the world
+h|그 방은 너무 어두워서 아무것도 볼 수 없었기 때문에, 우리는 불을 켰다.|dark,see anything,turn on|we turned on the {light|lights} @because the room was too dark to see anything|we turned the {light|lights} on @because the room was too dark to see anything|the room was too dark to see anything ;so we turned on the {light|lights}|the room was too dark to see anything ;so we turned the {light|lights} on
+h|그는 그 질문에 답할 만큼 충분히 용감하지 않았다.|brave,enough,answer,question|he was not brave enough to answer the question
+h|그녀의 개는 20살까지 살았고, 그녀는 그것을 떠나보내서 슬펐다.|live,sad,lose|her dog lived to be 20 {years old|} ;and she was sad to lose {it|him|her}
+h|나는 너무 바빠서 점심을 먹을 수 없었지만, 간식을 살 시간은 있었다.|busy,eat lunch,time,snack|I was too busy to {eat|have} lunch ;but I had {the|} time to buy {a snack|snacks|some snacks}|I was too busy to {eat|have} lunch but had {the|} time to buy {a snack|snacks|some snacks}
+h|그 가방은 내 모든 책을 넣을 만큼 충분히 크니?|bag,big,enough,put,all my books|is the bag big enough to put all {of|} my books in?|is the bag big enough to put in all {of|} my books?|is the bag big enough to {hold|carry} all {of|} my books?|is the bag big enough for me to put all {of|} my books in?

@@ -1,0 +1,155 @@
+#? 동명사(v-ing)를 쓸 것
+#! 문장 맨 앞 S 자리의 v-ing 는 「~하는 것은」이고 단수로 봐서 is · was 를 써요.
+e|영어를 배우는 것은 재미있다.|learn,English,fun|learning English is fun
+e|밤에 혼자 걷는 것은 위험하다.|walk,alone,at night|walking alone at night is dangerous|walking at night alone is dangerous
+e|수영하는 것은 좋은 운동이다.|swim,good exercise|swimming is {|a} good exercise
+e|새 친구들을 사귀는 것은 쉽지 않다.|make new friends,easy|making new friends is not easy
+e|빨리 먹는 것은 나쁜 습관이다.|eat,fast,bad habit|eating {fast|quickly} is a bad habit
+e|책을 읽는 것은 중요하다.|read books,important|reading books is important
+e|피아노를 치는 것은 어려웠다.|play the piano,difficult|playing the piano was {difficult|hard}
+e|그 강을 건너는 것은 위험했다.|cross,river,dangerous|crossing the river was dangerous
+n|플래시를 사용하는 것은 그림들을 손상시킬 수 있다.|use the flash,damage,paintings|using {the|a} flash can damage {|the} paintings
+n|재사용하는 것은 지구를 위해 중요하다.|reuse,important,Earth|reusing is important for the {Earth|earth}|reusing things is important for the {Earth|earth}
+n|매일 일찍 일어나는 것은 나에게 어렵다.|get up early,difficult|{getting|waking} up early every day is {difficult|hard} for me|for me{,|} {getting|waking} up early every day is {difficult|hard}
+n|좋은 사진을 찍는 것은 많은 연습이 필요하다.|take good pictures,need,practice|taking {good pictures|a good picture} needs {a lot of|lots of|much} practice
+n|외국어를 말하는 것은 쉬운 일이 아니다.|speak,foreign language,easy|speaking {a foreign language|foreign languages} is not {easy|an easy thing|an easy job|easy work}
+n|쓰레기를 줄이는 것은 우리의 숙제이다.|reduce waste,homework|reducing {|the} waste is our homework
+n|낡은 옷을 고치는 것은 새것을 사는 것보다 더 좋다.|fix,old clothes,buy new ones|fixing {|the} old clothes is better than buying new ones
+n|한밤중에 노래를 부르는 것은 예의가 없다.|sing,at midnight,rude|singing {|a song|songs} at midnight is {rude|impolite|not polite}
+n|개를 훈련시키는 것은 많은 시간이 걸린다.|train a dog,take,time|training {a dog|dogs} takes {a lot of|lots of|much} time
+n|영화를 만드는 것은 많은 돈이 필요했다.|make a movie,need,money|making {a movie|the movie|movies} needed {a lot of|lots of|much} money
+n|영어로 편지를 쓰는 것은 내게 새로운 경험이었다.|write letters,in English,new experience|writing {letters|a letter} in English was a new experience {for|to} me
+n|바다에서 서핑을 하는 것은 신난다.|surf,in the sea,exciting|surfing in the {sea|ocean} is exciting
+n|그의 충고를 듣는 것이 최고의 방법이었다.|listen to,advice,the best way|listening to his advice was the best way
+n|아침을 거르는 것은 네 건강에 나쁘니?|skip breakfast,bad,health|is skipping breakfast bad for your health?
+h|매일 채소를 먹는 것은 중요하지만, 내 남동생은 그것들을 싫어한다.|eat vegetables,important,hate|eating vegetables every day is important ;but my {younger|little|} brother hates them
+h|다른 사람들을 돕는 것은 나를 행복하게 만들기 때문에, 나는 토요일마다 그 병원에서 일한다.|help others,make me happy,hospital|I work at the hospital {on Saturdays|every Saturday} @because helping {others|other people} makes me happy|helping {others|other people} makes me happy ;so I work at the hospital {on Saturdays|every Saturday}|{on Saturdays|every Saturday}{,|} I work at the hospital @because helping {others|other people} makes me happy
+h|개와 고양이를 함께 키우는 것은 쉽지 않지만 재미있다.|raise,together,easy,fun|raising {a dog and a cat|dogs and cats} together is not easy ;but it is fun|raising {a dog and a cat|dogs and cats} together is not easy but fun|raising {a dog and a cat|dogs and cats} together is not easy but it is fun|raising {a dog and a cat|dogs and cats} together is fun but not easy
+h|인터넷에 다른 사람들의 사진을 올리는 것은 좋은 생각이 아니다.|post,other people's pictures,on the Internet|posting other people's pictures on the Internet is not a good idea|posting {|the} pictures of {other people|others} on the Internet is not a good idea
+h|혼자 여행하는 것은 무서웠지만, 나는 그 여행에서 많은 것들을 배웠다.|travel alone,scary,learn,trip|traveling alone was scary ;but I learned {many|a lot of|lots of} things {from|on|during} the trip
+h|작은 회사를 시작하는 것이 그녀의 꿈이었기 때문에, 그녀는 오랫동안 돈을 모았다.|start,small company,save money|she saved money for a long time @because starting a small company was her dream|starting a small company was her dream ;so she saved money for a long time|she saved money for a long time @because her dream was starting a small company
+n|왜 역사를 공부하는 것이 중요하니?|study history,important|why is studying history important?
+h|네가 어렸을 때, 자전거를 타는 것은 어려웠니?|ride a bike,difficult,young|was riding {a bike|bikes} {difficult|hard} for you when you were young?|when you were young, was riding {a bike|bikes} {difficult|hard} for you?|when you were young, was riding {a bike|bikes} {difficult|hard}?
+#! enjoy · finish · keep · practice · avoid · mind · give up 뒤 O 자리에는 v-ing 를 써요.
+e|Tom은 만화책 읽는 것을 즐긴다.|enjoy,read,comic books|Tom enjoys reading {|the} comic books
+e|나는 내 방 청소하는 것을 끝냈다.|finish,clean,room|I finished cleaning my room
+e|그녀는 매일 노래하는 것을 연습한다.|practice,sing,every day|she practices singing #every day
+e|그 아기는 계속해서 울었다.|baby,keep,cry|the baby kept {|on} crying
+e|그들은 바닷가에서 수영하는 것을 즐겼다.|enjoy,swim,beach|they enjoyed swimming at the beach
+e|Jin은 그 창문 닦는 것을 끝냈다.|finish,wash,window|Jin finished {washing|cleaning} the window
+e|우리는 함께 요리하는 것을 즐긴다.|enjoy,cook,together|we enjoy cooking together
+e|나의 아빠는 담배 피우는 것을 그만두셨다.|stop,smoke|my dad {stopped|quit|gave up} smoking
+e|그는 같은 질문을 계속 물어봤다.|keep,ask,same question|he kept {|on} asking the same question
+e|Amy는 그 그림 그리는 것을 끝냈다.|finish,draw,picture|Amy finished drawing the picture
+e|나는 늦게 일어나는 것을 싫어한다.|hate,get up,late|I hate {getting|waking} up late
+e|그 소녀는 춤추는 것을 포기했다.|give up,dance|the girl gave up dancing
+n|Jay 삼촌은 파란 거리들의 사진 찍는 것을 즐겼다.|Uncle Jay,enjoy,take pictures,blue streets|Uncle Jay enjoyed taking pictures of the blue streets
+n|나는 매일 30분 동안 영어 말하는 것을 연습한다.|practice,speak,thirty minutes|I practice speaking English for {thirty minutes|half an hour|a half hour} #every day
+n|그녀는 밤에 단 음식 먹는 것을 피한다.|avoid,eat,sweet food,at night|she avoids eating {|the} sweet {food|foods} at night|at night{,|} she avoids eating {|the} sweet {food|foods}
+n|창문을 열어도 괜찮겠습니까?|mind,open,window|do you mind opening the window?|would you mind opening the window?|do you mind {me|my} opening the window?|would you mind {me|my} opening the window?
+n|나는 그 이야기를 읽는 것을 멈출 수 없었다.|can,stop,read,story|I could not stop reading the story
+n|그 편집자는 그 장면들을 바꾸는 것을 끝냈니?|editor,finish,change,scenes|did the editor finish changing the scenes?
+n|Olivia는 남은 음식으로 요리하는 것을 즐긴다.|enjoy,cook,leftovers|Olivia enjoys cooking with {|the} leftovers
+n|내 친구들은 좁은 거리들을 걸어 다니는 것을 즐겼다.|enjoy,walk through,narrow streets|my friends enjoyed walking through {|the} narrow streets
+n|그 비는 이틀 동안 계속 내렸다.|rain,keep,fall,two days|the rain kept {|on} falling for two days
+n|우리는 그 산에서 캠핑하는 것을 고려했다.|consider,camp,mountain|we considered camping {on|in|at} the {mountain|mountains}
+n|Emma는 비닐봉지 쓰는 것을 그만두었다.|stop,use,plastic bags|Emma {stopped|quit|gave up} using {|the} plastic bags
+n|나는 매운 음식 먹는 것을 좋아하지 않는다.|like,eat,spicy food|I do not like eating {|the} spicy {food|foods}
+n|그 배우는 거울 앞에서 웃는 것을 연습했다.|actor,practice,smile,mirror|the actor practiced smiling in front of {the|a} mirror
+n|너는 언제 그 책 쓰는 것을 끝냈니?|when,finish,write|when did you finish writing the book?
+n|그들은 두 시간 동안 계속해서 뛰었다.|keep,run,two hours|they kept {|on} running for two hours
+n|Minsu는 그의 실수들에 대해 이야기하는 것을 피했다.|avoid,talk about,mistakes|Minsu avoided talking about his mistakes
+n|나의 할머니는 정원에서 꽃들을 심는 것을 즐기신다.|enjoy,plant flowers,garden|my grandmother enjoys planting {|the} flowers in {the|her|a} garden
+n|그는 게임하는 것을 포기하지 않았다.|give up,play games|he did not give up playing {|the|computer} games
+h|나는 설거지하는 것을 끝냈지만, 내 형은 계속 TV를 봤다.|finish,wash the dishes,keep|I finished {washing|doing} the dishes ;but my {older|big|elder|} brother kept {|on} watching TV
+h|Mina는 낯선 사람들을 만나는 것을 즐기기 때문에, 그녀는 자주 여행한다.|enjoy,meet,strangers,travel often|Mina {travels often|often travels} @because she enjoys meeting {|new} strangers|Mina enjoys meeting strangers ;so she {travels often|often travels}
+h|우리가 도착했을 때, 그 요리사는 저녁 준비하는 것을 끝냈다.|arrive,chef,finish,prepare dinner|the chef {finished|had finished} preparing {|the} dinner @when we arrived
+h|그는 돈을 많이 쓰는 것을 피했기 때문에, 새 차를 살 수 있었다.|avoid,spend,buy,new car|he {could|was able to} buy a new car @because he avoided spending {a lot of|lots of|much} money|he avoided spending {a lot of|lots of|much} money ;so he {could|was able to} buy a new car
+h|네 여동생은 아직도 혼자 자는 것을 무서워하니, 아니면 그것을 즐기니?|still,afraid of,sleep alone,enjoy|is your {younger|little|} sister still afraid of sleeping alone{,|} or does she enjoy it?
+h|내 친구들은 축구하는 것을 즐기지만, 나는 그들을 보는 것을 즐긴다.|enjoy,play soccer,watch|my friends enjoy playing soccer ;but I enjoy watching them
+h|어젯밤에 Jane은 책 읽는 것을 멈추고 음악을 듣기 시작했다.|stop,read,start,listen to music|Jane stopped reading {a book|the book|books|her book} and started {listening|to listen} to music #last night
+h|비가 계속 내렸기 때문에, 우리는 밖에서 노는 것을 포기했다.|rain,keep,fall,give up,play outside|we gave up playing outside @because {the rain kept {|on} falling|it kept {|on} raining}|the rain kept {|on} falling ;so we gave up playing outside
+h|왜 그 남자는 경찰에게 말하는 것을 피했니?|avoid,talk to,the police|why did the man avoid talking to the police?
+h|나는 그 노래를 듣는 것을 즐겼지만 그것을 부르는 것은 좋아하지 않았다.|enjoy,listen to,like,sing|I enjoyed listening to the song &but(I) did not like singing it
+#! be동사 뒤 C 자리의 v-ing 도 「~하는 것이다」예요.
+e|내 취미는 오래된 동전들을 모으는 것이다.|hobby,collect,old coins|my hobby is collecting {|the} old coins|collecting {|the} old coins is my hobby
+e|그녀의 직업은 아이들에게 영어를 가르치는 것이다.|job,teach,children|her job is teaching English to {|the} children|her job is teaching {|the} children English|teaching English to {|the} children is her job|teaching {|the} children English is her job
+e|그의 문제는 너무 많이 말하는 것이다.|problem,talk,too much|his problem is talking too much|talking too much is his problem
+e|내가 가장 좋아하는 활동은 스키를 타는 것이다.|favorite activity,ski|my favorite activity is skiing|skiing is my favorite activity
+n|Lucy의 관심사는 비행기를 조종하는 것이 아니라 만드는 것이다.|interest,make airplanes,fly|Lucy's interest is not flying {airplanes|an airplane} but making {them|airplanes|one|an airplane}|Lucy's interest is making {airplanes|an airplane}, not flying {|them|one}|Lucy's interest is not flying but making {airplanes|an airplane}
+n|플로깅은 조깅하면서 쓰레기를 줍는 것이다.|plogging,jog,pick up trash,at the same time|plogging is jogging and picking up {|the} trash at the same time|plogging is picking up {|the} trash and jogging at the same time
+n|그 경비원의 일은 밤에 그 박물관을 지키는 것이다.|guard,job,protect,museum|the guard's job is {protecting|guarding} the museum at night|{protecting|guarding} the museum at night is the guard's job
+n|나의 가장 큰 실수는 그 문을 열어 둔 것이었다.|the biggest mistake,leave,open|my biggest mistake was leaving the door open|leaving the door open was my biggest mistake
+h|그의 직업은 사진을 찍는 것이지만, 그의 진짜 꿈은 영화를 만드는 것이다.|job,take pictures,real dream,make movies|his job is taking pictures ;but his real dream is making {movies|a movie}
+h|그 영화에서 내가 가장 좋아하는 부분은 Max가 바다에서 수영하는 것이었다.|favorite part,movie,swim,sea|my favorite part {of|in} the movie was Max swimming in the {sea|ocean}|my favorite part {of|in} the movie was Max's swimming in the {sea|ocean}
+#! 전치사(P) 뒤에는 v-ing 를 써요. P + v-ing 가 문장 앞에 오면 콤마, 뒤에 오면 콤마 없음.
+e|그녀는 그림 그리는 것을 잘한다.|good at,draw|she is good at drawing {|pictures}
+e|나는 요리하는 것에 관심이 있다.|interested in,cook|I am interested in cooking
+e|나를 도와줘서 고마워.|thank,help|{thank you|thanks} for helping me
+e|그들은 기다리는 것에 지쳤다.|tired of,wait|they {are|were|got} tired of waiting
+e|Tom은 큰 개들을 만지는 것을 무서워한다.|afraid of,touch,big dogs|Tom is {afraid|scared} of touching {|the} big dogs
+e|우리는 너를 만나는 것을 고대하고 있다.|look forward to,meet|we are looking forward to {meeting|seeing} you|we look forward to {meeting|seeing} you
+n|Jacob은 패션 디자이너가 되는 것에 관심이 있니?|interested in,become,fashion designer|is Jacob interested in {becoming|being} a fashion designer?
+n|나는 바느질하는 것을 그다지 잘하지 못한다.|very good at,sew|I am not {very|so|really} good at sewing
+n|자기 전에, 그는 항상 그의 이를 닦는다.|before,go to bed,always,brush his teeth|he always brushes his teeth %before {going to bed|going to sleep|sleeping}
+n|그녀는 한마디도 하지 않고 그 방을 떠났다.|leave,without,say a word|she left the room %without saying {a|any|one} word
+n|공부하는 대신에, Tom은 컴퓨터 게임을 했다.|instead of,study,play computer games|Tom played {computer games|a computer game} %instead of studying
+n|점심을 먹은 후에, 우리는 그 올레길을 걸었다.|after,have lunch,walk,Olle trail|we walked {|on|along} the Olle {trail|trails} %after {having|eating} lunch
+n|나는 단어들을 큰 소리로 읽음으로써 영어를 공부한다.|study,by,read words aloud|I study English %by reading {|the} words {aloud|out loud}
+n|그 소년은 거짓말한 것에 대해 미안해했다.|sorry,for,lie|the boy {was|felt} sorry {for|about} lying
+n|Jennifer는 그 개를 훈련시킨 것을 자랑스러워한다.|proud of,train|Jennifer is proud of training the dog
+n|그들은 매일 같은 음식을 먹는 것에 지쳤다.|tired of,same food,every day|they {are|were|got} tired of eating the same food every day
+n|우리를 초대해 주셔서 감사합니다.|thank,invite|{thank you|thanks} for inviting us
+n|Amy는 특히 라벤더 정원을 방문하는 것을 고대하고 있다.|especially,look forward to,the Lavender Garden|Amy is especially looking forward to visiting the Lavender Garden|Amy is looking forward especially to visiting the Lavender Garden
+n|그는 표를 사지 않고 그 섬에 들어갔다.|enter,island,without,buy a ticket|he {entered|went into} the island %without {buying|getting} a ticket
+n|이 기계는 병들을 재활용하기 위해 사용된다.|machine,used for,recycle bottles|this machine is used for recycling {|the} bottles
+n|나는 노래를 쓰는 것에 정말 관심이 있다.|really,interested in,write songs|I am really interested in writing {songs|a song}
+n|손을 씻지 않고 음식을 만지지 마라.|touch,food,without,wash your hands|do not touch {|the|any} food %without washing your hands
+n|그 뉴스를 들은 후에, 그녀는 울기 시작했다.|hear the news,start,cry|she started {crying|to cry} %after hearing the news
+n|그는 많은 사람들 앞에서 말하는 것을 무서워하지 않는다.|afraid of,speak,in front of|he is not {afraid|scared} of speaking in front of {many|a lot of|lots of} people
+n|Domingo는 새 가방을 사는 것 대신에 그것을 고쳤다.|fix,instead of,new bag|Domingo fixed it %instead of buying a new bag|Domingo fixed it %instead of buying a new one
+n|집을 떠나기 전에, 불을 꺼라.|leave home,turn off,light|turn off the {light|lights} %before leaving {|your|the} {home|house}|turn the {light|lights} off %before leaving home
+n|그 관광객들은 그 도시를 걸어 다니는 것에 신이 났다.|tourist,excited about,walk around,city|the tourists {were|got} excited about walking around the city
+n|우리는 함께 일함으로써 그 문제를 해결했다.|solve,problem,by,work together|we solved the problem %by working together
+n|그녀는 유명한 작가가 되는 것을 꿈꾼다.|dream of,become,famous writer|she dreams {of|about} {becoming|being} a famous writer
+n|책을 사는 대신에, 그는 도서관에서 그것들을 빌린다.|instead of,buy books,borrow,library|he borrows them {from|at|in} {the|a} library %instead of buying books|he borrows books {from|at|in} {the|a} library %instead of buying {them|books}
+n|너는 새 친구들을 사귀는 것을 잘하니?|good at,make new friends|are you good at making new friends?
+n|물을 마시지 않고 너는 얼마나 오래 살 수 있니?|how long,live,without,drink|how long can you live without drinking {|any} water?|without drinking {|any} water, how long can you live?
+n|나는 그 표를 잃어버린 것에 대해 화가 났다.|angry about,lose,ticket|I {was|got} angry about losing the ticket
+n|그 의사는 아픈 아이들을 돕는 것으로 유명하다.|famous for,help,sick children|the doctor is famous for helping {|the} sick children
+n|Peter는 그 영화를 찍는 것을 담당했다.|in charge of,shoot,movie|Peter was in charge of shooting the movie
+n|그 시험을 본 후에, 우리는 피자를 먹으러 갔다.|after,take the test,go,eat pizza|we went {to eat pizza|out to eat pizza|to have pizza|out for pizza} %after taking the test
+n|그녀는 돈을 벌기 위해 주말에 일하는 것에 대해 이야기했다.|talk about,work,on weekends,make money|she talked about working {on weekends|on the weekend|on weekend} to {make|earn} {|some} money
+n|그들은 다른 사람들을 기다리게 한 것에 대해 사과했다.|apologize for,keep,others,waiting|they apologized for keeping {others|other people|the others} waiting
+h|나는 그림을 잘 그리지 못하지만, 그것들을 보는 것을 즐긴다.|good at,draw pictures,enjoy,look at|I am not good at drawing pictures ;but I enjoy looking at them|I am not good at drawing pictures but enjoy looking at them
+h|Tom은 거미들을 무서워하기 때문에, 숲에서 캠핑하는 것을 즐기지 않는다.|afraid of,spiders,enjoy,camp,forest|Tom does not enjoy camping in {the|a} {forest|woods} @because he is {afraid|scared} of {|the} spiders|Tom is {afraid|scared} of {|the} spiders ;so he does not enjoy camping in {the|a} {forest|woods}
+h|그녀는 나에게 전화하지 않고 우리 집에 왔고, 나는 그녀를 봐서 놀랐다.|come,without,call,surprised,see|she came to my house without calling me ;and I was surprised to see her
+h|숙제를 끝낸 후에, 너는 보통 무엇을 하니?|after,finish,homework,usually|what do you usually do after {finishing|doing} your homework?|after {finishing|doing} your homework, what do you usually do?
+h|그 남자는 돈을 내지 않고 떠났지만, 그 주인은 그를 기억했다.|leave,without,pay,owner,remember|the man left without paying {|the money|money|for it} ;but the owner remembered him
+h|나는 매일 연습함으로써 자전거 타는 것을 잘하게 되었다.|become good at,ride a bike,by,practice|I became good at riding {a bike|bikes} %by practicing every day
+h|우리를 도와주는 것에 지쳤기 때문에, 그는 일찍 집에 갔다.|tired of,help,go home early|he went home early @because he was tired of helping us|he was tired of helping us ;so he went home early
+h|플라스틱을 버리기 전에, 그것을 재사용하는 것에 대해 생각해라.|before,throw away,plastic,think about,reuse|think about reusing {it|plastic|the plastic} %before throwing away {|the} plastic|think about reusing {it|plastic|the plastic} %before throwing {|the} plastic away
+h|내 여동생은 노래하는 것은 잘하지만 춤추는 것은 못한다.|good at,sing,dance|my {younger|little|} sister is good at singing but not {|good at} dancing|my {younger|little|} sister is good at singing ;but she is not good at dancing|my {younger|little|} sister is good at singing but {bad|poor} at dancing|my {younger|little|} sister is good at singing ;but she is {bad|poor} at dancing
+h|너는 왜 다른 사람들과 함께 일하는 것에 관심이 없니?|interested in,work,others|why are you not interested in working with {others|other people}?|why aren't you interested in working with {others|other people}?
+h|그 소녀는 그 오두막에 들어가기 전에 문을 두드렸지만, 대답이 없었다.|knock on,before,enter,answer|the girl knocked on the door %before entering the cottage ;but there was no answer|the girl knocked on the door %before entering the cottage ;but no one answered
+h|Minsu는 스포츠에 관심이 있지만 기자가 되는 것은 꿈꾸지 않는다.|interested in,sports,dream of,reporter|Minsu is interested in sports &but(he) does not dream {of|about} {becoming|being} a reporter
+h|좋은 사진 한 장을 찍기 위해, 그는 추위 속에서 기다리는 것을 마다하지 않았다.|take,a good picture,mind,wait,in the cold|he did not mind waiting in the cold ~ take {a|one} good picture
+h|그 책을 읽은 후에, 나는 우주 여행을 하는 것에 관심을 갖게 되었다.|after,become interested in,travel in space|I became interested in {traveling|travelling} in space %after reading the book
+h|Goldilocks는 허락 없이 사진들을 올린 것에 대해 사과했고, 그것들을 지웠다.|apologize for,post,without permission,delete|Goldilocks apologized for posting {|the} pictures without permission &and(she) deleted them
+h|나의 부모님은 내가 늦게 집에 오는 것에 대해 걱정하신다.|worried about,come home late|my parents are worried about {me|my} coming home late|my parents worry about {me|my} coming home late
+h|그들은 그 경기에서 진 것에 실망했지만, 연습하는 것을 멈추지 않았다.|disappointed at,lose,stop,practice|they were disappointed {at|about|with|by} losing the game &but(they) did not {stop|quit|give up} practicing
+h|아무것도 먹지 않고 운동하는 것은 네 몸에 좋지 않다.|exercise,without,eat anything,good for,body|exercising without eating anything is not good for your body
+h|그는 그 답을 알지 못한 채 계속 고개를 끄덕였다.|keep,nod,without,know,answer|he kept {|on} nodding {|his head} %without knowing the answer
+h|네 남동생은 언제 손가락 깨무는 것을 멈췄니?|when,stop,bite his fingers|when did your {younger|little|} brother {stop|quit|give up} biting his {fingers|finger}?
+h|물을 아끼는 것은 쉽지만, 사람들은 자주 물을 끄는 것을 잊는다.|save water,easy,often,forget,turn off|saving water is easy ;but people often forget to turn off the water|saving water is easy ;but people often forget to turn the water off
+h|나는 그 콘서트에 가는 것을 고대했지만, 그 가수가 갑자기 아팠다.|look forward to,concert,singer,suddenly,sick|I {looked|was looking} forward to going to the concert ;but the singer {was suddenly sick|suddenly got sick|got sick suddenly|suddenly became sick|was sick suddenly|became sick suddenly}
+h|Chris는 쌀과 플라스틱 통을 사용함으로써 파도 소리를 만들었다.|by,use,rice,plastic container,sound of waves|Chris made {the|a} sound of {|the} waves %by using {|some|the} rice and a plastic container
+h|그 오래된 시계를 고친 후에, 그녀는 그것을 주인에게 돌려주었지만, 돈을 받는 것을 꺼리지 않았다.|after,fix,old clock,return,owner,mind,take money|she returned it to {the|its} owner %after fixing the old {clock|watch} ;but she did not mind taking {|the|some} money|she returned the old {clock|watch} to {the|its} owner %after fixing it ;but she did not mind taking {|the|some} money
+h|한국 음식을 요리하는 것은 재미있지만 시간이 많이 걸린다.|cook,Korean food,fun,take|cooking Korean food is fun &but(it) takes {a lot of|lots of|much} time
+h|그 아이들은 숲에서 길을 잃는 것을 무서워했기 때문에, 함께 머물렀다.|afraid of,get lost,forest,stay together|the children stayed together @because they were {afraid|scared} of getting lost in the {forest|woods}|the children were {afraid|scared} of getting lost in the {forest|woods} ;so they stayed together
+h|너는 내일 그 박물관에 가는 것에 신이 나니?|excited about,museum,tomorrow|are you excited about going to the museum tomorrow?|are you excited about visiting the museum tomorrow?
+h|새로운 언어를 배우는 가장 좋은 방법은 실수하는 것을 무서워하지 않는 것이다.|the best way,learn,new language,afraid of,make mistakes|the best way {to learn|of learning} a new language is not being {afraid|scared} of making {mistakes|a mistake}|not being {afraid|scared} of making {mistakes|a mistake} is the best way {to learn|of learning} a new language
+h|우리가 그 역에 도착하기 전에, 그 기차는 떠나기 시작했다.|before,arrive at,station,start,leave|the train started leaving @before we arrived at the station
+h|Yuna는 매주 토요일 아침에 쓰레기를 주움으로써 그녀의 마을을 돕는다.|help,town,by,pick up trash,every Saturday morning|Yuna helps her {town|village} %by picking up {|the} trash #every Saturday morning
+h|그는 피곤하다고 느꼈지만, 그 상자들을 옮기는 것을 끝낼 때까지 쉬지 않았다.|feel tired,rest,until,finish,carry|he felt tired ;but he did not {rest|take a rest} until he finished {carrying|moving} the boxes|he felt tired but did not {rest|take a rest} until he finished {carrying|moving} the boxes
+n|나의 형은 어두운 방에서 혼자 자는 것을 무서워했다.|afraid of,sleep alone,dark room|my {older|big|elder|} brother was {afraid|scared} of sleeping alone in {a|the} dark room

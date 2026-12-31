@@ -1,0 +1,154 @@
+#? 의문사 + to + v 를 쓸 것
+#! when to + v 는 「언제 ~할지」, what to + v 는 「무엇을 ~할지」예요. 문장 맨 앞(S 자리)이면 단수라서 is · was 를 써요.
+#- when where what how
+e|언제 시작할지는 중요하다.||when to start is important
+e|무엇을 할지는 비밀이다.||what to do is a secret
+e|어디로 갈지는 문제이다.||where to go is {a|the} problem
+e|무엇을 살지는 어렵다.||what to buy is {difficult|hard}
+e|언제 떠날지는 중요하다.||when to leave is important
+e|무엇을 먹을지는 문제였다.||what to eat was {a|the} problem
+e|어디서 잘지는 중요하다.||where to sleep is important
+e|자전거를 타는 방법은 쉽다.||how to ride {a bike|bikes} is easy
+e|수영하는 방법은 재미있다.||how to swim is {fun|interesting}
+e|무엇을 말할지는 어려웠다.||what to say was {difficult|hard}
+e|어디서 만날지는 비밀이었다.||where to meet was a secret
+e|영어를 말하는 방법은 재미있다.||how to speak English is {interesting|fun}
+e|언제 멈출지는 중요했다.||when to stop was important
+e|친구들을 사귀는 방법은 어렵다.||how to make friends is {difficult|hard}
+n|언제 그 문을 닫을지는 중요하다.||when to close the door is important
+n|그녀에게 언제 전화할지는 문제이다.||when to call her is {a|the} problem
+n|오늘 밤 무엇을 요리할지는 문제이다.||what to cook {tonight|this evening} is {a|the} problem|tonight{,|} what to cook is {a|the} problem
+n|그 책을 어디에 둘지는 중요하지 않다.||where to put the book is not important
+n|그 낡은 차를 고치는 방법은 어려웠다.||how to fix the old car was {difficult|hard}
+n|파스타를 만드는 방법은 쉽지 않다.||how to make pasta is not easy
+n|어디서 그 버스를 탈지는 중요하다.||where to take the bus is important
+n|언제 약을 먹을지는 매우 중요하다.|take the medicine,very,important|when to take {the|} medicine is very/ important|when to take {the|your|my} medicine is very/ important
+n|피아노를 치는 방법은 재미있었다.||how to play the piano was {fun|interesting}
+n|파티에서 무엇을 입을지는 큰 문제였다.||what to wear at {the|a} party was {a|the} big problem
+n|수학을 공부하는 방법은 중요하다.||how to study math is important
+n|점심으로 무엇을 먹을지는 항상 어렵다.||what to eat for lunch is always {difficult|hard}|what to have for lunch is always {difficult|hard}
+n|그 상자를 여는 방법은 비밀이다.||how to open the box is a secret
+n|언제 그에게 말할지는 어려운 문제이다.||when to tell him is a {difficult|hard} {problem|question}|when to {talk|speak} to him is a {difficult|hard} {problem|question}
+n|어디서 축구를 할지는 문제였다.||where to play soccer was {a|the} problem
+n|눈사람을 만드는 방법은 어렵지 않다.||how to make {a|the} snowman is not {difficult|hard}|how to make {|the} snowmen is not {difficult|hard}
+h|언제 떠날지가 중요하니?||is when to leave important?
+h|그 개를 훈련시키는 방법은 쉬웠니?||was how to train the dog easy?
+h|무엇을 살지는 쉬웠지만, 어디서 살지는 쉽지 않았다.||what to buy was easy ;but where to buy was not {|easy}|what to buy was easy ;but where to buy it was not {|easy}
+h|언제 만날지와 어디서 만날지는 중요하다.||when to meet and where to meet {are|is} important|when and where to meet is important|when and where to meet are important
+#! want to know · know · wonder 뒤 O 자리에도 의문사 + to + v 를 써요. to 뒤는 항상 원형!
+e|나는 무엇을 할지 안다.||I know what to do
+e|그녀는 어디로 갈지 안다.||she knows where to go
+e|우리는 언제 시작할지 안다.||we know when to start
+e|그는 수영하는 방법을 안다.||he knows how to swim
+e|나는 무엇을 살지 궁금했다.||I wondered what to buy
+e|Tom은 그것을 사용하는 방법을 안다.||Tom knows how to use it
+e|그들은 어디서 만날지 안다.||they know where to meet
+e|나는 자전거를 타는 방법을 배웠다.||I learned how to ride {a bike|bikes}
+e|Jack은 언제 떠날지 알고 싶어 한다.||Jack wants to know when to leave
+e|그녀는 어디에 앉을지 궁금했다.||she wondered where to sit
+e|Syd는 케이크를 만드는 방법을 안다.||Syd knows how to {make|bake} {a cake|cakes}
+e|우리는 무엇을 먹을지 안다.||we know what to eat
+e|나는 그 문을 여는 방법을 안다.||I know how to open the door
+e|그는 어디서 자야 할지 물었다.||he asked where to sleep
+e|Mina는 무엇을 입을지 안다.||Mina knows what to wear
+e|나는 언제 멈출지 배웠다.||I learned when to stop
+e|그들은 노래하는 방법을 배운다.||they learn how to sing
+e|그 소년은 어디서 뛸지 안다.||the boy knows where to run
+e|나는 그녀에게 언제 전화할지 안다.||I know when to call her
+e|우리는 피자를 만드는 방법을 배웠다.||we learned how to make {|a} pizza
+e|Jane은 무엇을 그릴지 궁금했다.||Jane wondered what to draw
+e|그는 우유를 어디에 둘지 안다.||he knows where to put {the milk|milk}
+e|나는 언제 웃을지 안다.||I know when to {laugh|smile}
+e|그녀는 운전하는 방법을 배웠다.||she learned how to drive
+e|그들은 무엇을 가져올지 물었다.||they asked what to bring
+e|Tom은 어디서 공부할지 안다.||Tom knows where to study
+e|나는 그 게임을 하는 방법을 안다.||I know how to play the game
+e|우리는 언제 도착할지 안다.||we know when to arrive
+e|그 아이는 무엇을 말할지 안다.||the child knows what to say
+e|그녀는 물고기를 잡는 방법을 안다.||she knows how to catch {a fish|fish|the fish}
+e|나는 어디에 주차할지 궁금했다.||I wondered where to park
+e|Ben은 창문을 닦는 방법을 배웠다.||Ben learned how to {clean|wash} {the|a} window|Ben learned how to {clean|wash} {|the} windows
+e|그는 무엇을 읽을지 물었다.||he asked what to read
+e|우리는 버스를 언제 탈지 안다.||we know when to take {the|a} bus
+e|나는 어디서 내릴지 안다.|know,get off|I know where to get off
+e|Mina는 쿠키를 굽는 방법을 안다.||Mina knows how to {bake|make} {|the|some} cookies
+n|나는 무엇을 할지 모른다.||I do not know what to do
+n|그녀는 어디서 표를 살지 모른다.|buy,ticket|she does not know where to buy {a ticket|the ticket|tickets|the tickets}
+n|그들은 파스타를 요리하는 방법을 모른다.||they do not know how to cook {|the} pasta
+n|너는 이 기계를 사용하는 방법을 아니?|use,machine|do you know how to use this machine?
+n|그는 언제 약을 먹을지 잊었다.|forget,take the medicine|he forgot when to take {the|his|} medicine
+n|나는 생일에 무엇을 받을지 궁금했다.|wonder,get,birthday|I wondered what to get {on|for} my birthday
+n|우리는 여름에 어디로 여행할지 결정했다.|decide,travel,summer|we decided where to travel in {|the} summer|in {|the} summer{,|} we decided where to travel
+n|나의 엄마는 나에게 요리하는 방법을 가르쳐 주셨다.|teach,cook|my mom taught me how to cook
+n|그는 우리에게 어디에 앉을지 말해 주었다.|tell,sit|he told us where to sit
+n|Syd는 어디로 여행할지 알고 싶어 한다.|want,know,travel|Syd {wants|would like} to know where to travel
+n|나는 그 편지를 언제 보낼지 모른다.|send,letter|I do not know when to send the letter
+n|그녀는 그 문제를 푸는 방법을 몰랐다.|solve,problem|she did not know how to solve the {problem|question}
+n|너는 어디서 내릴지 아니?|get off|do you know where to get off?
+n|그 선생님은 우리에게 무엇을 읽을지 말씀해 주셨다.|teacher,tell,read|the teacher told us what to read
+n|나는 그 컴퓨터를 고치는 방법을 배우고 싶다.|want,learn,fix,computer|I {want|would like} to learn how to fix the computer
+n|그들은 다음에 무엇을 할지 물었다.|ask,do,next|they asked what to do next
+n|Jack은 그 무거운 상자를 어디에 둘지 궁금했다.|wonder,put,heavy box|Jack wondered where to put the heavy box
+n|나는 언제 그 문을 잠글지 안다.|know,lock,door|I know when to lock the door
+n|그 요리사는 맛있는 빵을 만드는 방법을 안다.|cook,know,make,delicious bread|the {cook|chef} knows how to {make|bake} {|the} delicious bread
+n|우리는 그 회의를 언제 시작할지 결정했다.|decide,start,meeting|we decided when to start the meeting
+n|그녀는 나에게 그 카메라를 사용하는 방법을 보여 주었다.|show,use,camera|she showed me how to use the camera
+n|나는 파티에 무엇을 가져갈지 모른다.|know,bring,party|I do not know what to {bring|take} to {the|a} party
+n|그는 그 역으로 가는 방법을 물었다.|ask,get to,station|he asked how to {get|go} to the station
+n|Mia는 도서관에서 어디에 앉을지 안다.|know,sit,library|Mia knows where to sit {in|at} the library
+n|너는 언제 시작할지 아니?|know,start|do you know when to start?
+n|나는 학교에 무엇을 입고 갈지 몰랐다.|know,wear,school|I did not know what to wear to school
+n|그 노인은 우리에게 물고기를 잡는 방법을 가르쳐 주었다.|old man,teach,catch fish|the old man taught us how to catch {fish|a fish}
+n|그녀는 어디서 그 열쇠를 찾을지 모른다.|know,find,key|she does not know where to find the key
+n|Tom은 그 선물을 언제 열지 물었다.|ask,open,gift|Tom asked when to open the gift
+n|나는 내 방을 어떻게 청소할지 안다.|know,clean,room|I know how to clean my room
+n|그들은 겨울에 무엇을 입을지 안다.|know,wear,winter|they know what to wear in {|the} winter
+n|나의 형은 나에게 자전거를 타는 방법을 보여 주었다.|show,ride a bike|my {older|big|elder|} brother showed me how to ride {a bike|bikes}
+n|우리는 그 책들을 어디로 보낼지 모른다.|know,send,book|we do not know where to send the books
+n|Jin은 어디서 그의 친구를 만날지 안다.|know,meet,friend|Jin knows where to meet his friend
+n|그녀는 그 이야기를 어떻게 끝낼지 궁금했다.|wonder,finish,story|she wondered how to {finish|end} the story
+n|나는 점심으로 무엇을 만들지 결정했다.|decide,make,lunch|I decided what to make for lunch
+n|너는 젓가락을 사용하는 방법을 배웠니?|learn,use chopsticks|did you learn how to use chopsticks?
+n|그 간호사는 그에게 언제 약을 먹을지 말해 주었다.|nurse,tell,take the medicine|the nurse told him when to take {the|his|} medicine
+n|우리는 비가 올 때 어디로 갈지 안다.|know,go,when,rain|we know where to go @when it {rains|is raining}
+n|Anna는 그녀의 개를 씻기는 방법을 안다.|know,wash,dog|Anna knows how to wash her dog
+n|나는 내 여동생에게 무엇을 줄지 모른다.|know,give,sister|I do not know what to give {|to} my {younger|little|} sister
+n|그 관광객은 사진을 어디서 찍을지 물었다.|tourist,ask,take a picture|the tourist asked where to take {a picture|pictures|the picture}
+n|그는 영어로 편지를 쓰는 방법을 배웠다.|learn,write a letter,in English|he learned how to write {a letter|letters} in English
+n|우리는 저녁에 어디서 먹을지 궁금했다.|wonder,eat,in the evening|we wondered where to eat in the evening|in the evening{,|} we wondered where to eat
+n|그녀는 돈을 어떻게 모을지 안다.|know,save money|she knows how to save {|the} money
+n|나는 그 표들을 언제 살지 잊었다.|forget,buy,ticket|I forgot when to {buy|get} the tickets
+n|그 소녀는 어디에 그 그림을 걸지 안다.|know,hang,picture|the girl knows where to hang the picture
+n|Ben은 영화관에서 무엇을 볼지 몰랐다.|know,watch,movie theater|Ben did not know what to {watch|see} at the movie theater
+n|나는 이 단어를 읽는 방법을 모른다.|know,read,word|I do not know how to read this word
+n|그들은 그 나무를 어디에 심을지 결정했다.|decide,plant,tree|they decided where to plant the tree
+n|네 엄마는 김치를 만드는 방법을 아시니?|know,make kimchi|does your mom know how to make {|the} kimchi?
+n|그는 나에게 무엇을 공부할지 말해 주지 않았다.|tell,study|he did not tell me what to study
+n|나는 언제 그녀에게 그 선물을 줄지 안다.|know,give,gift|I know when to give {her the gift|the gift to her}
+n|우리는 그 큰 케이크를 어떻게 나를지 궁금했다.|wonder,carry,big cake|we wondered how to {carry|move} the big cake
+h|너는 좋은 우산을 어디서 살지 아니?|know,buy,good umbrella|do you know where to buy a good umbrella?|do you know where to buy good umbrellas?
+h|그녀는 어디로 갈지 알지만, 언제 떠날지는 모른다.|know,go,leave|she knows where to go ;but she does not know when to leave|she knows where to go but does not know when to leave
+h|왜 너는 나에게 무엇을 할지 말해 주지 않았니?|why,tell,do|why didn't you tell me what to do?|why did you not tell me what to do?
+h|나는 수영하는 방법을 알지만, 내 남동생은 모른다.|know,swim,brother|I know how to swim ;but my {younger|little|} brother does not {|know|know how to swim|know how to}
+h|그는 그 문을 여는 방법을 몰라서, 나에게 전화했다.|know,open,door,call|he did not know how to open the door ;so he called me|he called me @because he did not know how to open the door
+h|너는 저녁으로 무엇을 요리할지 결정했니?|decide,cook,dinner|did you decide what to cook for dinner?
+h|네 여동생은 피아노를 치는 방법을 배우고 싶어 하니?|sister,want,learn,play the piano|does your {younger|little|} sister want to learn how to play the piano?
+h|나는 어디에 앉을지 몰라서, 문 옆에 서 있었다.|know,sit,stand,next to the door|I did not know where to sit ;so I {stood|was standing} {next to|by|beside} the door|I {stood|was standing} {next to|by|beside} the door @because I did not know where to sit
+h|누가 이 로봇을 만드는 방법을 아니?|who,know,make,robot|who knows how to make this robot?
+h|그 선생님은 우리에게 언제 시작하고 언제 멈출지 말씀해 주셨다.|teacher,tell,start,stop|the teacher told us when to start and when to stop|the teacher told us when to start and stop
+h|나는 무엇을 말할지 몰랐기 때문에, 조용히 있었다.|know,say,quiet|I was quiet @because I did not know what to say|I did not know what to say ;so I was quiet
+h|그들은 그 산에 오르는 방법을 알았지만, 어디서 잘지는 몰랐다.|know,climb,mountain,sleep|they knew how to climb the mountain ;but they did not know where to sleep|they knew how to climb the mountain but did not know where to sleep
+h|네가 길을 잃었을 때, 너는 무엇을 할지 아니?|get lost,know,do|do you know what to do when you {get|are} lost?|when you {get|are} lost, do you know what to do?
+h|그 아이들은 그들의 이름을 쓰는 방법을 배우고 있니?|children,learn,write,name|are the children learning how to write their {names|name}?
+h|우리는 어디서 그 버스를 기다릴지 몰랐다.|know,wait for,bus|we did not know where to wait for the bus
+h|너는 이번 주말에 어디로 갈지 알고 싶니?|want,know,go,this weekend|do you want to know where to go this weekend?|would you like to know where to go this weekend?
+h|그녀는 나에게 그 자전거를 고치는 방법을 보여 주었지만, 그것은 어려웠다.|show,fix,bike,difficult|she showed me how to fix the bike ;but it was {difficult|hard}
+h|나는 내일 언제 일어날지 결정하지 않았다.|decide,get up,tomorrow|I did not decide when to {get|wake} up tomorrow|I have not decided when to {get|wake} up tomorrow
+h|그 요리사는 너에게 무엇을 먼저 넣을지 말해 주었니?|cook,tell,put in,first|did the {cook|chef} tell you what to put in first?|did the {cook|chef} tell you what to put first?
+h|Mia는 어디서 쇼핑할지 알고 있지만, 무엇을 살지는 모른다.|know,shop,buy|Mia knows where to shop ;but she does not know what to buy|Mia knows where to shop but does not know what to buy|Mia knows where to go shopping ;but she does not know what to buy
+h|너는 왜 그에게 어디로 갈지 물었니?|why,ask,go|why did you ask him where to go?
+h|비가 와서, 그들은 어디로 갈지 몰랐다.|rain,know,go|it {rained|was raining} ;so they did not know where to go|they did not know where to go @because it {rained|was raining}
+h|나의 아빠는 언제 나에게 운전하는 방법을 가르쳐 주실까?|when,teach,drive|when will my dad teach me how to drive?|when is my dad going to teach me how to drive?
+h|나는 그 카메라를 샀지만, 그것을 사용하는 방법을 모른다.|buy,camera,know,use|I bought the camera ;but I do not know how to use it|I bought the camera but do not know how to use it
+h|그 여자는 나에게 어디서 신선한 과일을 살지 말해 주었다.|woman,tell,buy,fresh fruit|the woman told me where to buy {|the|some} fresh {fruit|fruits}
+h|네가 어렸을 때, 너는 수영하는 방법을 알았니?|young,know,swim|did you know how to swim when you were young?|when you were young, did you know how to swim?

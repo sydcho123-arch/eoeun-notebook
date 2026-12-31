@@ -1,0 +1,30 @@
+/* ===== 2026-12-31 14:28 선생님: ✍️ 문장 만들기 — 우리말과 단어를 보고 문장 전체를 타자로 쓰기 · 문법별 종합테스트 문법마다 150문제 · 한 번에 15문제
+   등급 11 통과 · 13 BETTER · 15 만점 PERFECT · 보상은 문법별 종합테스트와 같음(id zg-mk-) · 14:51 콤마는 정확히 써야 정답, 띄어쓰기·마침표·대소문자·줄임말은 같은 것으로 봄 */
+var MK_BANK=null;
+function mkBank(k){if(!MK_BANK)try{var x=new XMLHttpRequest();x.open("GET",MKSRC,false);x.send();MK_BANK=JSON.parse(x.responseText)}catch(e){MK_BANK=null;return[]}return MK_BANK[k]||[]}
+function mkSetOf(c){return{id:c.id,zt:1,zg:1,sm:1,mk:c.k,title:c.t+" 문장 만들기",sub:"서술형 15문제 · 새 문제 150개",items:[]}}
+function mkDraw(S){var B=mkBank(S.mk),key="mks:"+S.id,seen=[];try{seen=JSON.parse(localStorage.getItem(key)||"[]")}catch(e){}var out=[];
+ ["e","n","h"].forEach(function(l){var all=[];B.forEach(function(it,i){if(it.l===l)all.push(i)});var un=shuf(all.filter(function(i){return seen.indexOf(i)<0})),n=MKN15[l],p=un.slice(0,n);if(p.length<n){seen=seen.filter(function(i){return all.indexOf(i)<0});p=p.concat(shuf(all.filter(function(i){return p.indexOf(i)<0})).slice(0,n-p.length))}seen=seen.concat(p);out=out.concat(p)});
+ try{localStorage.setItem(key,JSON.stringify(seen))}catch(e){}
+ var D={};for(var p in S)D[p]=S[p];D.items=out.map(function(i){var it=B[i],w=it.z.split(" ").length;return{mk:1,w:1,q:it.k,o:[],ans:[it.z],a:it.a,l:it.l,h:it.h,c:it.c,y:it.y,e:it.e,TL:MKTL[w<=6?0:w<=9?1:2]}});D.__src=S;return D}
+function mkShow(it,h,r,nx){var B=$q("qzbody"),TL=it.TL;h.textContent="";function sp(c,t){var s=document.createElement("span");s.className=c;s.textContent=t;h.appendChild(s)}
+ sp("qlv",it.l==="e"?"★ 쉬움":it.l==="n"?"★★ 보통":"★★★ 어려움");sp("qatt",(hrec(cur.id).c+1)+"번째 도전");sp("","영어 문장으로 쓰세요");
+ var q=document.createElement("div");q.className="qq sm mkq";q.textContent=it.q;
+ var box=document.createElement("div");box.className="mkh";it.h.forEach(function(x){var s=document.createElement("span");s.textContent=x;box.appendChild(s)});
+ var cd=document.createElement("div");cd.className="mkc";cd.textContent="조건: "+it.c+" · 콤마( , )도 정확히!";
+ var ta=document.createElement("textarea");ta.className="qwta";ta.rows=3;ta.spellcheck=false;ta.placeholder="여기에 문장을 쓰세요";["autocomplete","autocapitalize","autocorrect"].forEach(function(k){ta.setAttribute(k,"off")});ta.setAttribute("enterkeyhint","done");
+ var sb=document.createElement("button");sb.type="button";sb.className="qsub";sb.textContent="제출하기";sb.style.display="block";
+ var tm=document.createElement("div");tm.className="qtm";var trk=document.createElement("span");trk.className="trk";trk.appendChild(document.createElement("i"));tm.append(trk,document.createElement("b"));
+ function row(l,t,c){var d=document.createElement("div");d.className="mkr "+c;var b=document.createElement("b");b.textContent=l;var s=document.createElement("span");s.textContent=t;d.append(b,s);r.appendChild(d)}
+ function fin(to){if(locked)return;locked=true;tmStop();var v=ta.value.trim(),g=v?mkOk(it,v):0,ok=g===1;ta.disabled=true;sb.style.display="none";if(ok)score++;else wrong.push(items[idx]);beep(ok);ta.classList.add(ok?"good":"bad");
+  r.className="qr "+(ok?"ok":"bad");r.textContent="";var t=document.createElement("b");t.textContent=ok?"정답입니다! 🎉":g===2?"콤마( , )만 틀렸어요! 아까워요 😢":to?"⏰ 시간 초과! 틀린 것으로 처리돼요":"오답입니다 😢";r.appendChild(t);
+  if(!ok)row("내 답",v||"(쓰지 않았어요)","my");if(!ok||mkNz(v)[0]!==mkNz(it.ans[0])[0])row(ok?"대표 정답":"정답",it.ans[0],"an");if(!ok&&it.y)row("이것도 정답",it.y,"an");
+  var s=document.createElement("span");s.textContent="💡 "+(g===2?"콤마가 필요한 자리와 필요 없는 자리를 비교해 보세요. ":"")+it.e;r.appendChild(s);nx.style.display="block";try{nx.scrollIntoView({block:"nearest"})}catch(e){}if(ok||(to&&!v))startCd(nx)}
+ sb.addEventListener("click",function(){if(locked||sb.__w)return;if(!ta.value.trim()){ta.focus();return}sb.__w=1;try{ta.blur()}catch(e){}setTimeout(function(){sb.__w=0;fin(false)},150)});
+ ta.addEventListener("keydown",function(e){if(e.key==="Enter"){e.preventDefault();sb.click()}});
+ nx.addEventListener("click",function(){if(idx+1<items.length){idx++;show()}else finish()});
+ B.append(tm,h,q,box,cd,ta,sb,r,nx);tmStart(TL,tm,function(){fin(true)})}
+function mkRender(box){var h=document.createElement("div");h.className="kh";h.textContent="✍️ 문장 만들기";box.appendChild(h);var info=document.createElement("div");info.className="ztinfo";info.innerHTML="우리말을 보고 영어 문장을 직접 써요 · 한 번에 <b>15문제</b> · <b>11개 이상</b> 통과 · 13개 BETTER · <b>15개 만점이면 PERFECT</b><br>띄어쓰기나 마침표 실수는 괜찮지만 <b>콤마( , )는 정확히</b> 써야 해요. 자리를 옮겨도 맞는 문장은 모두 정답이에요.";box.appendChild(info);
+ MKCFG.forEach(function(c){var t=mkSetOf(c),r=rec(t.id),bt=document.createElement("button");bt.type="button";bt.className="qtrow zt"+(r?" done":"");var b=document.createElement("b");b.textContent="✍️ "+t.title;var sm=document.createElement("small");smset(sm,t,r);bt.append(b,sm);bt.addEventListener("click",function(){if(!mkBank(t.mk).length){try{window.__CHX.toast("문제를 불러오지 못했어요. 인터넷을 확인하고 다시 눌러 주세요")}catch(e){}return}openQz(t)});var w=document.createElement("div");w.className="qtw";w.appendChild(bt);histBlock(t).forEach(function(y){w.appendChild(y)});box.appendChild(w)})}
+(function(){var q4=document.getElementById("qm4");if(!q4)return;var b=document.createElement("button");b.type="button";b.className="chip";b.id="qm6";b.textContent="✍️ 문장 만들기";b.setAttribute("aria-pressed","false");b.addEventListener("click",function(){qMode=6;tabRender()});q4.parentNode.insertBefore(b,q4.nextSibling);
+ var st=document.createElement("style");st.textContent=".mkq{white-space:pre-line}.mkh{display:flex;flex-wrap:wrap;gap:7px;margin:4px 0 8px}.mkh span{background:var(--soft);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:5px 11px;font-size:16px;font-weight:700}.mkc{font-size:13.5px;font-weight:700;color:#1e6fe0;margin:0 0 10px;line-height:1.5}.qr .mkr{margin:7px 0;padding:8px 10px;border-radius:10px;background:rgba(255,255,255,.8);line-height:1.5}.qr .mkr b{display:block;font-size:13px!important;margin:0;color:#6b5a48!important}.qr .mkr span{display:block;font-size:16px;font-weight:700;overflow-wrap:anywhere}.qr .mkr.my span{color:#c0392b!important}.qr .mkr.an span{color:#14663a!important}";document.head.appendChild(st)})();
