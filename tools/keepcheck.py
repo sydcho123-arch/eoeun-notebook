@@ -9,6 +9,8 @@ import sys, os
 STU = ['e5a', 'e5b', 'e6a', 'e6b', 'm1a', 'm1b', 'm1c']
 ALL = ['h2a'] + STU
 KEEP = [  # (반 목록, 파일, 있어야 하는 글자, 설명)
+ (ALL, 'game.js', 'function sgScene(', '12-31 21:03 첫돌 잔치 밤의 노래(맥주집 악단)'),
+ (ALL, 'game.js', 'function sgHat(', '12-31 모자 쓴 아저씨를 마을 식당과 같은 모습으로'),
  (ALL, 'game.js', 'function enhCost(id,n){return ENHGC', '12-31 20:28 장비별 강화 비용 · 4강 1.5배 · 4·5강 수치 내림'),
  (ALL, 'game.js', '강화하는 방법과 비용', '12-31 설명서 강화 3쪽'),
  (ALL, 'index.html', '#vgeq .evi i.emo', '12-22 창고 빈칸 아이템 그림·등급표 위치'),
