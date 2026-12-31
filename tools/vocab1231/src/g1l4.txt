@@ -1,0 +1,305 @@
+#title Lesson 4|The Joy of Traveling
+#not fantastic perfect yummy favorite
+#not travel explore visit ride
+#not souvenir fee
+# V: 단어|품사|영영풀이|뜻
+V|travel|v|to go from one place to another, often far away|여행하다
+V|visit|v|to go to see a person or a place|방문하다
+V|spend|v|to use time or money for something|(시간·돈을) 쓰다
+V|enjoy|v|to get pleasure from doing something|즐기다
+V|explore|v|to go around a new place to learn about it|탐험하다, 둘러보다
+V|explain|v|to make something easy to understand by talking about it|설명하다
+V|join|v|to do something together with other people or become a member|함께하다, 가입하다
+V|order|v|to ask for food or drink in a restaurant|주문하다
+V|wear|v|to have clothes, shoes, or glasses on your body|입다, 쓰다
+V|pay|v|to give money for something you buy or use|지불하다
+V|ride|v|to sit on a horse, a bike, or something like it and move along|타다
+V|surf|v|to stand on a board and move on the waves of the sea|서핑하다
+V|village|n|a very small town, often in the countryside|마을
+V|cliff|n|a high and steep side of rock, often next to the sea|절벽
+V|view|n|the things you can see from a place, such as mountains or the sea|전망, 경치
+V|souvenir|n|a thing you buy to remember a place you visited|기념품
+V|sunrise|n|the time when the sun comes up in the morning|일출
+V|island|n|a piece of land with water all around it|섬
+V|bridge|n|something built over a river or a road so that people can cross it|다리
+V|entrance|n|a door or a gate that you use to go into a place|입구
+V|fee|n|the money you give to enter a place or use a service|요금
+V|vacation|n|a time when you do not have to go to school or work|방학, 휴가
+V|schedule|n|a plan that shows what will happen and at what time|일정, 시간표
+V|trail|n|a small path through a forest or on a mountain|오솔길, 산책로
+V|museum|n|a building where you can see old, important, or beautiful things|박물관, 미술관
+V|joy|n|a feeling of great happiness|기쁨
+V|terrace|n|a flat place outside a house or a restaurant where people can sit|테라스
+V|local|n|a person who lives in the place you are talking about|현지인, 주민
+V|colorful|adj|having many bright colors|색이 다채로운
+V|narrow|adj|having only a short distance from one side to the other|좁은
+V|fantastic|adj|very, very good|환상적인
+V|famous|adj|known by a lot of people|유명한
+V|perfect|adj|having nothing wrong; as good as it can be|완벽한
+V|favorite|adj|liked more than all the others|가장 좋아하는
+V|excited|adj|very happy because something good is going to happen|신난, 들뜬
+V|full|adj|having no more space inside|가득 찬
+V|yummy|adj|tasting very good|맛있는
+V|early|adv|before the usual time|일찍
+V|especially|adv|more than other things or people|특히
+V|almost|adv|not completely, but very close to it|거의
+V|lastly|adv|used to say the final thing in a list|마지막으로
+V|yesterday|adv|on the day before today|어제
+# 과거형 · p.p. (22)
+P|다음 중 동사의 변화가 잘못 짝지어진 것은?|go - went - went|come - came - come;take - took - taken;spend - spent - spent;buy - bought - bought|go의 p.p.는 gone이다. go - went - gone
+P|다음 중 동사의 변화가 바르게 짝지어진 것은?|ride - rode - ridden|ride - rided - rided;ride - rode - rode;ride - ridden - rode;ride - rid - ridden|ride - rode - ridden (타다)
+P|다음 중 동사의 변화가 바르게 짝지어진 것은?|wear - wore - worn|wear - weared - weared;wear - wore - wore;wear - worn - worn;wear - wore - weared|wear - wore - worn (입다)
+P|다음 중 동사의 변화가 잘못 짝지어진 것은?|eat - ate - ate|drink - drank - drunk;see - saw - seen;get - got - gotten;do - did - done|eat의 p.p.는 eaten이다. eat - ate - eaten
+P|다음 중 동사의 과거형이 잘못된 것은?|pay - payed|enjoy - enjoyed;visit - visited;plan - planned;try - tried|pay의 과거형은 paid이다. pay - paid - paid
+P|다음 중 동사의 과거형이 잘못된 것은?|plan - planed|travel - traveled;explore - explored;join - joined;carry - carried|plan은 「단모음 + 단자음」으로 끝나 n을 한 번 더 쓴다. planned
+P|다음 중 동사의 변화가 바르게 짝지어진 것은?|drink - drank - drunk|buy - brought - brought;come - came - came;take - taked - taken;go - gone - went|drink - drank - drunk. buy는 bought, brought는 bring의 과거형이다.
+P|Last summer, my family ____ to San Francisco.|went|gone;go;goes;goed|Last summer → 과거. go - went - gone에서 과거형은 went
+P|She ____ a purple T-shirt to the island yesterday.|wore|worn;weared;wear;wears|yesterday → 과거. wear - wore - worn에서 과거형은 wore
+P|We ____ two hours at the museum last Sunday.|spent|spended;spend;spends;spened|last Sunday → 과거. spend - spent - spent
+P|He ____ some souvenirs for his friends last week.|bought|brought;buyed;buy;boughten|last week → 과거. buy의 과거형은 bought. brought는 bring(가져오다)의 과거형이다.
+P|I ____ the entrance fee and went into the garden.|paid|payed;pay;pays;paied|뒤에 went가 있으므로 과거. pay - paid - paid
+P|Have you ever ____ a horse?|ridden|rode;ride;rided;riding|Have + p.p. → ride - rode - ridden
+P|My uncle has ____ to Spain many times.|been|was;went;be;being|has + p.p. → be의 p.p.는 been (가 본 적이 있다)
+P|They have already ____ lunch on the terrace.|eaten|ate;eat;eated;eating|have + p.p. → eat - ate - eaten
+P|We ____ mint tea at a tea house last night.|drank|drunk;drinked;drink;drinking|last night → 과거. drink - drank - drunk에서 과거형은 drank
+P|다음 중 원형과 과거형의 관계가 나머지와 다른 하나는?|cut - cut|spend - spent;buy - bought;take - took;come - came|cut은 원형과 과거형이 같다. 나머지는 모양이 바뀐다.
+P|다음 중 과거형과 p.p.의 모양이 서로 다른 동사는?|take|spend;buy;pay;make|take - took - taken. 나머지는 과거형과 p.p.가 같다(spent, bought, paid, made).
+P|다음 중 과거형과 p.p.의 모양이 서로 같은 동사는?|find|go;eat;ride;wear|find - found - found. 나머지는 과거형과 p.p.가 다르다.
+P|I ____ up early and saw a beautiful sunrise yesterday.|got|gotten;get;gets;geted|yesterday → 과거. get - got - gotten에서 과거형은 got
+P|Many people have ____ pictures of the blue streets.|taken|took;take;taked;taking|have + p.p. → take - took - taken
+P|다음 중 동사의 과거형이 바르게 쓰인 문장은?|She enjoyed the view from the cliff.|He planed a trip to Brazil.;We rided bikes on the island.;I buyed a gift for Mom.;They spended a day in London.|enjoyed가 맞다. planned, rode, bought, spent로 고쳐야 한다.
+# -ing (14)
+G|다음 중 동사의 -ing형이 잘못된 것은?|plan - planing|ride - riding;enjoy - enjoying;get - getting;visit - visiting|plan은 n을 한 번 더 쓴다. planning
+G|다음 중 동사의 -ing형이 잘못된 것은?|explore - exploreing|travel - traveling;surf - surfing;take - taking;swim - swimming|e로 끝나는 동사는 e를 빼고 -ing를 붙인다. exploring
+G|다음 중 동사의 -ing형이 바르게 짝지어진 것은?|swim - swimming|ride - rideing;take - takeing;get - geting;shop - shoping|swim → swimming. 나머지는 riding, taking, getting, shopping
+G|다음 중 동사의 -ing형이 바르게 짝지어진 것은?|shop - shopping|enjoy - enjoing;eat - eatting;wear - wearring;drive - driveing|shop → shopping. 나머지는 enjoying, eating, wearing, driving
+G|We are ____ lunch at the beach now.|having|haveing;have;had;havving|are + v-ing → have는 e를 빼고 having
+G|I enjoyed ____ pictures of the blue buildings.|taking|takeing;take;took;to take|enjoy + v-ing → take는 e를 빼고 taking
+G|She is looking forward to ____ in the sea.|swimming|swim;swiming;swam;swims|look forward to + v-ing → swimming (m을 한 번 더)
+G|They are ____ a trip to Bangkok for next month.|planning|planing;plan;planned;plans|are + v-ing → planning (n을 한 번 더)
+G|다음 중 -ing를 붙일 때 마지막 글자를 한 번 더 쓰는 동사는?|sit|eat;wait;visit;look|sit → sitting. 나머지는 eating, waiting, visiting, looking
+G|다음 중 -ing를 붙일 때 e를 빼는 동사는?|ride|see;agree;be;surf|ride → riding. see, agree, be는 e를 빼지 않는다(seeing, agreeing, being).
+G|My sister is ____ a gondola in Venice.|riding|rideing;ridding;ride;rode|is + v-ing → ride는 e를 빼고 riding
+G|다음 중 밑줄 친 단어의 모양이 바르지 않은 것은?|I am {{writting}} a postcard.|He is {{running}} on the beach.;She is {{lying}} on the sand.;We are {{getting}} on the bus.;They are {{making}} a plan.|write → writing (t를 한 번만 쓴다)
+G|다음 중 밑줄 친 단어의 모양이 바르지 않은 것은?|The sun is {{comeing}} up.|I am {{studying}} the map.;He is {{putting}} on a hat.;We are {{leaving}} the island.;She is {{buying}} a ticket.|come → coming (e를 뺀다)
+G|Tom likes ____ to new places with his family.|traveling|travels;travel;traveled;travling|like + v-ing → traveling
+# 유의어 (36)
+S|The views from the cliffs were {{fantastic}}.|wonderful|terrible;narrow;strange;ordinary|fantastic = wonderful (환상적인, 아주 멋진)
+S|Chefchaouen is {{famous}} for its blue buildings.|well-known|unknown;favorite;ready;expensive|famous = well-known (유명한)
+S|I {{bought}} some souvenirs in a small shop.|purchased|sold;lent;brought;borrowed|buy = purchase (사다). brought는 bring(가져오다)의 과거형이다.
+S|We are going to take a {{trip}} to Bangkok.|journey|bridge;schedule;lesson;street|trip = journey (여행)
+S|What are you going to do during summer {{vacation}}?|holiday|season;weather;homework;festival|vacation = holiday (휴가, 방학)
+S|{{Almost}} everything here is purple.|Nearly|Exactly;Never;Hardly;Already|almost = nearly (거의). hardly는 '거의 ~않다'라는 뜻이다.
+S|I {{especially}} like the churros.|particularly|usually;finally;hardly;slowly|especially = particularly (특히)
+S|{{Lastly}}, we are going to see a musical.|Finally|Recently;Firstly;Suddenly;Usually|lastly = finally (마지막으로)
+S|The hamburger looks {{yummy}}.|delicious|dirty;salty;heavy;fresh|yummy = delicious (맛있는)
+S|He will {{explain}} today's schedule.|tell us about|ask us about;forget about;hide;change|explain = tell about (~에 대해 알려 주다, 설명하다)
+S|Can I {{join}} you?|come along with|get away from;wait for;ask about;look after|join = come along with (함께하다)
+S|I'm going to {{explore}} the island by bicycle.|look around|look after;look like;leave;draw|explore = look around (둘러보다). look after는 '돌보다', look like는 '~처럼 보이다'
+S|There were some {{pretty}} houses in the village.|beautiful|empty;expensive;modern;ugly|pretty = beautiful (예쁜)
+S|We walked along a {{trail}} in the forest.|path|river;fence;cliff;bridge|trail = path (오솔길, 길)
+S|We are {{looking forward to}} the trip.|excited about|worried about;tired of;sorry about;thinking twice about|look forward to = be excited about (~을 기대하다)
+S|The {{joy}} of traveling is meeting new people.|pleasure|danger;price;problem;purpose|joy = pleasure (기쁨, 즐거움)
+S|You have to pay a {{fee}} to enter the garden.|charge|gift;ticket office;visit;wage|fee = charge (요금). wage는 '임금(일하고 받는 돈)'이다.
+S|The {{locals}} drink mint tea every day.|people living there|people visiting there;people working abroad;tour guides;young children|local = 그곳에 사는 사람
+S|This town is {{perfect}} for a family trip.|ideal|terrible;common;similar;difficult|perfect = ideal (더할 나위 없이 좋은)
+S|I had a {{great}} time in Paris.|wonderful|terrible;boring;busy;short|great = wonderful (아주 좋은)
+S|Let's take a {{picture}} in front of the bridge.|photo|plan;break;seat;lesson|picture = photo (사진)
+S|We {{ate}} lunch on the terrace.|had|made;brought;ordered;served|eat = have (먹다)
+S|There are {{a lot of}} interesting shops here.|many|a few;few;no;enough|a lot of + 셀 수 있는 복수 명사 = many (많은)
+S|She wants to {{travel}} around the world.|take a trip|take a rest;take a class;take a seat;take a look|travel = take a trip (여행하다)
+S|What time does the tour {{start}}?|begin|end;arrive;stop;continue|start = begin (시작하다)
+S|He {{wore}} a purple hat that day.|had on|took off;threw away;picked up;looked for|wear = have on (입고 있다, 쓰고 있다). take off는 '벗다'
+S|We {{got to}} the hotel late at night.|arrived at|left for;looked for;passed by;paid for|get to = arrive at (~에 도착하다)
+S|{{In the morning}}, we will visit Tower Bridge.|Before noon|At midnight;After lunch;In the evening;After sunset|in the morning = before noon (오전에)
+S|The two streets look {{alike}}.|similar|different;straight;narrow;busy|alike = similar (비슷한)
+S|I'm {{sure}} you will like this island.|certain|sorry;afraid;surprised;doubtful|sure = certain (확신하는)
+S|My aunt runs a bike {{rental}} shop near the beach.|for lending|for selling;for fixing;for making;for washing|rental = 돈을 받고 빌려주는 (대여)
+S|The tower is {{close to}} the river.|near|far from;across;behind;above|close to = near (가까운)
+S|She {{went back}} to the hotel after dinner.|returned|remained;moved;hurried;called|go back = return (돌아가다)
+S|This place is {{fun}} for children.|enjoyable|dangerous;difficult;boring;tiring|fun = enjoyable (즐거운)
+S|All the museums here are {{free}} on Sundays.|without a fee|not busy;not open;without a guide;not crowded|여기서 free = 무료의 (요금이 없는)
+S|I {{love}} Thai food.|like very much|hate;cook well;want to sell;don't know|love = like very much (아주 좋아하다)
+# 반의어 (26)
+A|I walked through the {{narrow}} streets.|wide|long;crowded;dark;straight|narrow(좁은) ↔ wide(넓은)
+A|The box was {{full}} of old postcards.|empty|heavy;closed;useful;tiny|full(가득 찬) ↔ empty(텅 빈)
+A|She {{bought}} a small painting at the market.|sold|paid;drew;found;brought|buy(사다) ↔ sell(팔다)
+A|I'm going to get up {{early}} tomorrow.|late|fast;soon;alone;again|early(일찍) ↔ late(늦게). lately는 '최근에'라는 뜻이다.
+A|This town is {{famous}} for its white houses.|unknown|popular;ancient;quiet;favorite|famous(유명한) ↔ unknown(알려지지 않은)
+A|The {{entrance}} of the museum is over there.|exit|ticket;window;gate;elevator|entrance(입구) ↔ exit(출구). gate(문)는 반대말이 아니다.
+A|We watched the {{sunrise}} on the beach.|sunset|sunshine;sunlight;daytime;weather|sunrise(일출) ↔ sunset(일몰)
+A|The musical was {{interesting}}.|boring|exciting;expensive;long;interested|interesting(재미있는) ↔ boring(지루한)
+A|{{Remember}} your passport when you travel.|Forget|Bring;Show;Lose;Return|remember(기억하다) ↔ forget(잊다)
+A|Please {{put on}} your hat.|take off|look for;pick up;try on;throw away|put on(쓰다, 입다) ↔ take off(벗다). try on은 '입어 보다'
+A|The plane will {{leave}} at three.|arrive|fly;start;pass;land on|leave(떠나다) ↔ arrive(도착하다)
+A|The tickets were {{cheap}}.|expensive|free;small;common;useful|cheap(싼) ↔ expensive(비싼)
+A|He is always {{busy}} on Mondays.|free|tired;late;angry;hungry|busy(바쁜) ↔ free(한가한)
+A|The bookstore {{opens}} at nine.|closes|starts;moves;stops by;waits|open(열다) ↔ close(닫다)
+A|It was {{easy}} to find the hotel.|difficult|exciting;possible;important;quick|easy(쉬운) ↔ difficult(어려운)
+A|{{All}} of the shops were open.|None|Most;Some;Both;Many|all(모두) ↔ none(아무것도 ~ 않다)
+A|The tour starts {{before}} lunch.|after|during;without;around;until|before(~ 전에) ↔ after(~ 후에)
+A|We sat {{outside}} the restaurant.|inside|beside;behind;near;across from|outside(밖에) ↔ inside(안에)
+A|My room was on the {{top}} floor.|bottom|middle;next;same;second|top(맨 위의) ↔ bottom(맨 아래의)
+A|The hotel looked very {{modern}}.|old|new;clean;large;bright|modern(현대적인) ↔ old(오래된)
+A|She {{lent}} me her guidebook.|borrowed|gave;sold;showed;sent|lend(빌려주다) ↔ borrow(빌리다)
+A|The street was very {{noisy}} at night.|quiet|crowded;dark;safe;clean|noisy(시끄러운) ↔ quiet(조용한)
+A|This trail is {{safe}} for children.|dangerous|difficult;boring;perfect;narrow|safe(안전한) ↔ dangerous(위험한)
+A|He {{always}} travels with his dog.|never|often;usually;sometimes;mostly|always(항상) ↔ never(결코 ~ 않다)
+A|I {{like}} walking along the beach.|dislike|enjoy;finish;practice;remember|like(좋아하다) ↔ dislike(싫어하다)
+A|The bridge is very {{long}}.|short|tall;wide;old;strong|long(긴) ↔ short(짧은)
+# 관계가 다른 하나 (26)
+R|narrow - wide|famous - well-known;almost - nearly;trip - journey;yummy - delicious|narrow - wide는 반의어, 나머지는 모두 유의어이다.
+R|picture - photo|full - empty;early - late;buy - sell;entrance - exit|picture - photo는 유의어, 나머지는 모두 반의어이다.
+R|travel - traveler|visit - visited;enjoy - enjoyed;join - joined;explain - explained|travel - traveler(여행자)는 「동사 - 사람」, 나머지는 「원형 - 과거형」이다.
+R|visit - visitor|spend - spent;take - took;buy - bought;ride - rode|visit - visitor(방문객)는 「동사 - 사람」, 나머지는 「원형 - 과거형」이다.
+R|quick - quickly|color - colorful;care - careful;wonder - wonderful;use - useful|quick - quickly는 「형용사 - 부사」, 나머지는 「명사 - 형용사(-ful)」이다.
+R|friend - friendly|slow - slowly;special - specially;clear - clearly;perfect - perfectly|friendly(친절한)는 명사 + ly = 형용사, 나머지는 「형용사 - 부사」이다.
+R|sunrise - sunset|vacation - holiday;joy - pleasure;fee - charge;trail - path|sunrise - sunset은 반의어, 나머지는 모두 유의어이다.
+R|especially - particularly|remember - forget;open - close;arrive - leave;lend - borrow|especially - particularly는 유의어, 나머지는 모두 반의어이다.
+R|surf - surfer|excite - excited;bore - bored;interest - interested;tire - tired|surf - surfer(서퍼)는 「동사 - 사람」, 나머지는 「동사 - 감정 형용사(-ed)」이다.
+R|good - better|go - went;come - came;see - saw;eat - ate|good - better는 「원급 - 비교급」, 나머지는 「원형 - 과거형」이다.
+R|town - village|safe - dangerous;cheap - expensive;easy - difficult;noisy - quiet|town - village는 비슷한 말, 나머지는 모두 반의어이다.
+R|shop - store|child - children;foot - feet;leaf - leaves;city - cities|shop - store는 유의어, 나머지는 「단수 - 복수」이다.
+R|win - lose|begin - start;hurry - rush;return - go back;choose - pick|win(이기다) - lose(지다)는 반의어, 나머지는 모두 유의어이다.
+R|enter - entrance|swim - swimmer;paint - painter;run - runner;drive - driver|enter - entrance(입구)는 「동사 - 명사(장소)」, 나머지는 「동사 - 사람」이다.
+R|beauty - beautiful|happy - happily;easy - easily;lucky - luckily;angry - angrily|beauty - beautiful은 「명사 - 형용사」, 나머지는 「형용사 - 부사」이다.
+R|heavy - light|heavy - heavier;cheap - cheaper;easy - easier;safe - safer|heavy(무거운) - light(가벼운)는 반의어, 나머지는 「원급 - 비교급」이다.
+R|restaurant - food|boat - ship;gift - present;street - road;kid - child|식당과 음식은 비슷한 말이 아니다. 나머지는 모두 유의어이다.
+R|ride - ridden|go - went;take - took;see - saw;eat - ate|ride - ridden은 「원형 - p.p.」, 나머지는 「원형 - 과거형」이다. ride의 과거형은 rode
+R|excited - exciting|plan - planning;ride - riding;take - taking;get - getting|excited - exciting은 둘 다 형용사, 나머지는 「원형 - -ing형」이다.
+R|usual - unusual|teach - teacher;sing - singer;write - writer;dance - dancer|usual - unusual은 반의어, 나머지는 「동사 - 사람」이다.
+R|happy - unhappy|luck - lucky;sun - sunny;rain - rainy;cloud - cloudy|happy - unhappy는 반의어, 나머지는 「명사 - 형용사(-y)」이다.
+R|begin - beginning|explore - explorer;visit - visitor;travel - traveler;work - worker|begin - beginning은 「동사 - 명사(시작)」, 나머지는 「동사 - 사람」이다.
+R|long - length|large - larger;early - earlier;big - bigger;narrow - narrower|long - length(길이)는 「형용사 - 명사」, 나머지는 「원급 - 비교급」이다.
+R|aunt - uncle|bike - bicycle;movie - film;sea - ocean;class - lesson|aunt(이모, 고모) - uncle(삼촌)은 여자와 남자의 짝, 나머지는 모두 유의어이다.
+R|different - difference|sad - sadly;loud - loudly;safe - safely;quiet - quietly|different - difference(차이)는 「형용사 - 명사」, 나머지는 「형용사 - 부사」이다.
+R|morning - evening|begin - began;drink - drank;swim - swam;sing - sang|morning - evening은 때를 나타내는 명사, 나머지는 「원형 - 과거형」이다.
+# 교과서 문장 빈칸 (34)
+T|Ronda is on cliffs, so the ____ are fantastic.|views|fees;lessons;schedules;souvenirs|절벽 위에 있어서 '전망'이 환상적이다 → views
+T|Now, we're eating lunch on the ____ of a restaurant.|terrace|cliff;bridge;entrance;island|식당의 '테라스'에서 점심을 먹는다 → terrace
+T|All the food here is great, but I ____ like the churros.|especially|lastly;hardly;recently;suddenly|다 맛있지만 '특히' 추로스가 좋다 → especially
+T|Hemingway loved Ronda and ____ many summers here.|spent|paid;took;wore;bought|시간을 '보내다' → spend - spent
+T|I also enjoyed walking through the ____ streets. They were not wide.|narrow|empty;famous;perfect;huge|넓지 않은 → narrow(좁은)
+T|The streets were full of interesting shops, and I bought some ____.|souvenirs|sunrises;visitors;vacations;locals|여행지 가게에서 사는 것 → souvenirs(기념품)
+T|Chefchaouen is ____ for its sunrises.|famous|perfect;late;similar;different|be famous for: ~으로 유명하다
+T|Tomorrow, I'm going to get up early and enjoy a beautiful ____.|sunrise|sunset;midnight;entrance;souvenir|일찍 일어나서 보는 것 → sunrise(일출)
+T|I'm drinking mint tea at a tea house, just like the ____.|locals|cliffs;museums;lessons;holidays|'현지 사람들'처럼 → locals
+T|____ everything here is purple – the houses, the buses, and even the bridges.|Almost|Never;Lastly;Early;Hardly|'거의' 모든 것 → Almost everything. hardly는 '거의 ~ 않다'이다.
+T|Purple is my ____ color, so the island is just perfect for me.|favorite|famous;narrow;local;boring|'가장 좋아하는' 색 → favorite
+T|I didn't even pay the entrance ____ to the island.|fee|view;trail;trip;gate|pay the entrance fee: 입장료를 내다
+T|I didn't pay because I was ____ a purple T-shirt.|wearing|spending;joining;riding;paying|보라색 티셔츠를 '입고' 있어서 → wearing
+T|Now, I'm on my ____ to a bike rental shop.|way|road;trip;street;plan|on one's way to: ~로 가는 길에
+T|The island is not big, so I'm going to ____ it by bicycle.|explore|explain;wear;order;spend|자전거로 '둘러보다' → explore. explain은 '설명하다'이다.
+T|I'm especially looking ____ to visiting the Lavender Garden.|forward|after;back;for;like|look forward to: ~을 기대하다
+T|Purple Island is an ____ in Korea. There is water all around it.|island|entrance;hour;aunt;office|사방이 물인 땅 → island(섬)
+T|I'm going to ____ my aunt in San Francisco this summer.|visit|join in;arrive;explain;order|이모를 '방문하다' → visit. arrive는 바로 뒤에 사람이 올 수 없다.
+T|My family is going to ____ a trip to Bangkok next month.|take|spend;do;pay;ride|take a trip: 여행을 가다
+T|I'm going to take a cooking ____. I love Thai food.|class|view;fee;trail;schedule|take a cooking class: 요리 수업을 듣다
+T|We're going to ____ a gondola for sure.|ride|wear;walk;order;join|곤돌라를 '타다' → ride
+T|Yangyang is great for ____. The waves there are good.|surfing|shopping;camping;cooking;skiing|파도가 좋은 곳 → surfing(서핑)
+T|Do you have any ____ for this summer vacation?|plans|fees;views;cliffs;tickets|방학 '계획'이 있니? → plans
+T|We're going to walk the Olle ____ in Jeju-do.|trails|bridges;waves;islands;lessons|올레'길'을 걷다 → trails
+T|Is this your ____ trip to Jeju-do? – Yes, and I'm very excited.|first|early;before;front;next door|첫 번째 여행이라서 신난다 → first
+T|Today is our second day in London, and I'll ____ today's schedule.|explain|explore;enjoy;expect;enter|일정을 '설명하다' → explain
+T|____, we're going to see a musical in the evening. That is the last thing today.|Lastly|Firstly;Almost;Especially;Yesterday|오늘의 마지막 일정 → Lastly(마지막으로)
+T|An amusement park? Sounds fun! Can I ____ you?|join|order;visit;explain;spend|나도 '같이 가도' 돼? → join
+T|Ann, what are you going to ____? – A chicken salad.|order|wear;explore;pay;ride|식당에서 음식을 '주문하다' → order
+T|I'm going to order a hamburger. It looks ____.|yummy|thirsty;hungry;narrow;excited|음식이 '맛있어' 보인다 → yummy
+T|I'm going to visit museums and ____ shopping.|go|play;take;make;have|go shopping: 쇼핑하러 가다
+T|All day ____, I enjoyed taking pictures of the blue streets.|long|full;much;whole;great|all day long: 하루 종일
+T|The streets were ____ of interesting shops.|full|filled;famous;perfect;busy|be full of: ~으로 가득 차다. filled는 with와 함께 쓴다.
+T|A lot of ____ things are waiting for us in Jeju-do. I can't wait!|exciting|excited;boring;bored;excite|'신나게 하는' 일들 → exciting. excited는 신난 사람의 느낌이다.
+# 일반 문장 빈칸 (42)
+B|The road was too ____ for two cars, so we had to wait.|narrow|wide;famous;colorful;empty|차 두 대가 지나갈 수 없다 → narrow(좁은)
+B|You can see the whole city from the tower. The ____ is amazing!|view|fee;rental;joy;plan|탑에서 도시가 다 보인다 → view(전망)
+B|My grandmother lives in a small ____ in the mountains. Only fifty people live there.|village|island;museum;bridge;hall|50명만 사는 작은 '마을' → village
+B|We crossed the river by walking over the old ____.|bridge|trail;cliff;terrace;entrance|강을 건너는 것 → bridge(다리)
+B|I bought this key ring in Paris. It is a ____ from my trip.|souvenir|ticket;schedule;vacation;passport|여행에서 사 온 '기념품' → souvenir
+B|You must pay an entrance ____ of ten dollars to go into the zoo.|fee|gate;coin;trail;visit|동물원 '입장료' → entrance fee
+B|Don't stand near the ____. You could fall into the sea.|cliff|village;market;theater;street|떨어질 수 있는 곳 → cliff(절벽)
+B|The teacher ____ the math problem again because we didn't understand it.|explained|explored;enjoyed;ordered;visited|이해를 못 해서 다시 '설명했다' → explained
+B|Nari was so ____ about the trip that she couldn't sleep.|excited|exciting;bored;boring;interesting|신난 '사람의 느낌' → excited
+B|The movie was so ____ that I fell asleep.|boring|bored;exciting;excited;interested|영화가 '지루해서' 잠들었다 → boring
+B|It is ____ ten o'clock. It's 9:58 now.|almost|already;exactly;early;after|9시 58분 → '거의' 10시 → almost
+B|I like all sports, but I ____ love soccer.|especially|hardly;lastly;never;slowly|다 좋지만 '특히' 축구 → especially
+B|The bus was ____, so we couldn't get on.|full|empty;free;early;narrow|버스가 '꽉 차서' 못 탔다 → full
+B|We ____ our tent next to the lake and cooked dinner.|put up|put on;put off;took off;gave up|put up a tent: 텐트를 치다. put on은 '입다', put off는 '미루다'이다.
+B|The boys want to ____ the old castle and find secret rooms.|explore|explain;wear;order;lend|오래된 성을 '탐험하다' → explore
+B|Please check the ____. The next train leaves at 4:20.|schedule|souvenir;lesson;view;fee|기차 시간을 알려 주는 것 → schedule(시간표)
+B|I usually ____ my free time reading comic books.|spend|pay;buy;cost;take|spend + 시간 + v-ing: ~하면서 시간을 보내다
+B|How much did you ____ for those shoes?|pay|cost;buy;sell;order|pay for: ~의 값을 치르다. cost는 물건이 주어일 때 쓴다.
+B|She is a ____ singer. Everyone in Korea knows her.|famous|favorite;local;perfect;friendly|모두가 안다 → famous(유명한)
+B|There is not a single mistake on your test. It's ____!|perfect|narrow;similar;early;empty|틀린 것이 하나도 없다 → perfect(완벽한)
+B|He got up ____ to catch the first bus.|early|lately;late;fast asleep;easily|첫차를 타려고 '일찍' → early
+B|Would you like to ____ our tennis club? We need one more member.|join|visit;explain;order;enter into|동아리에 '가입하다' → join
+B|The painting is very ____. It has red, yellow, blue, and green in it.|colorful|careful;beautifully;dark;plain|여러 색이 있다 → colorful(다채로운)
+B|We ____ two pizzas and a salad, but only one pizza came.|ordered|cooked;served;explained;joined|피자를 '주문했다' → ordered
+B|My brother can't ____ a bike yet, so he walks to school.|ride|drive;wear;fly;run|자전거를 '타다' → ride. drive는 자동차에 쓴다.
+B|It's cold outside. ____ your coat before you go out.|Put on|Take off;Turn on;Put off;Try out|추우니 코트를 '입어라' → Put on
+B|Jejudo is the biggest ____ in Korea.|island|village;bridge;museum;beach|한국에서 가장 큰 '섬' → island
+B|The ____ to the museum is on the left. You can't go in from this side.|entrance|exit;souvenir;view;floor|들어가는 곳 → entrance(입구)
+B|We walked along the forest ____ for two hours.|trail|cliff;cave;schedule;gate|숲속 '오솔길' → trail
+B|During the winter ____, students don't go to school.|vacation|schedule;lesson;weather;sunrise|학교에 가지 않는 때 → vacation(방학)
+B|First, wash the tomatoes. Next, cut them. ____, put them on the bread.|Lastly|Yesterday;Almost;Early;Especially|순서의 마지막 → Lastly
+B|The musical ____ at seven, so let's meet at six thirty.|begins|ends;spends;arrives;wins|7시에 '시작한다' → begins
+B|I take piano ____ every Friday after school.|lessons|plans;trips;views;fees|take piano lessons: 피아노 수업을 받다
+B|She was full of ____ when she saw her puppy again.|joy|fear;anger;danger;trouble|강아지를 다시 만나 '기쁨'으로 가득 → joy
+B|We are looking forward to ____ you again soon.|seeing|see;saw;seen;sees|look forward to + v-ing → seeing
+B|The bikes at this ____ shop are 5,000 won an hour. You must bring them back by six.|rental|gift;coffee;flower;repair|시간당 돈을 내고 돌려줘야 한다 → rental(대여)
+B|My favorite ____ is spring because it is warm.|season|weather;month;holiday;view|봄 → 계절(season)
+B|This café is popular with both tourists and ____.|locals|islands;schedules;souvenirs;trails|관광객과 '현지인' 모두 → locals
+B|Minho ____ a lot of money on clothes last month.|spent|paid;bought;cost;sold|spend + 돈 + on: ~에 돈을 쓰다
+B|I'm on my ____ home now. I'll be there in ten minutes.|way|road;trip;street;walk|on my way home: 집에 가는 길에
+B|The desert is hot in the day, ____ it is very cold at night.|but|so;because;if;or|반대되는 내용 → but
+B|Wear a helmet ____ you ride a bike. It's safer.|when|that;but;so;or|자전거를 탈 '때' → when
+# 주관식 (50)  정답은 넓게
+W|The view from the hill was {{wonderful}}.|fantastic;great;amazing;awesome;beautiful;excellent;marvelous;fabulous;super;terrific;incredible|wonderful = fantastic (환상적인)
+W|This city is {{well-known}} for its bridges.|famous;popular;renowned;noted;celebrated|well-known = famous (유명한)
+W|I want to {{purchase}} a small gift for my mom.|buy;get|purchase = buy (사다)
+W|It was a long {{journey}} to the island.|trip;travel;tour;voyage;ride|journey = trip (여행)
+W|My summer {{holiday}} starts next Monday.|vacation;break|holiday = vacation (방학, 휴가)
+W|There were {{nearly}} a hundred people at the beach.|almost;about;around|nearly = almost (거의)
+W|I like fruit, {{particularly}} strawberries.|especially;specially;mostly;mainly|particularly = especially (특히)
+W|{{Finally}}, we are going to see the garden.|lastly;last|finally = lastly (마지막으로)
+W|This soup is really {{delicious}}.|yummy;tasty;good|delicious = yummy (맛있는)
+W|The street was {{not wide}}.|narrow;thin|not wide = narrow (좁은)
+W|My uncle lives in a {{very small town}}.|village|a very small town = village (마을)
+W|I'm going to {{go and see}} my aunt this weekend.|visit;see;meet|go and see = visit (방문하다)
+W|She always {{has on}} a blue cap.|wears;wear|have on = wear. 주어가 She이므로 wears
+W|Can you {{tell me about}} the plan?|explain;describe|tell about = explain (설명하다)
+W|Can I {{become a member of}} your club?|join;enter|become a member of = join (가입하다)
+W|You need to show your ticket at the {{way in}}.|entrance;entry;gate;door|the way in = entrance (입구)
+W|We must finish everything on today's {{timetable}}.|schedule;plan|timetable = schedule (일정)
+W|We watched {{the sun coming up}} on New Year's Day.|sunrise;the sunrise;dawn|the sun coming up = sunrise (일출)
+W|The children were {{very happy}} about the trip.|excited;glad;delighted;thrilled;pleased;joyful|very happy = excited (신난)
+W|The box had {{no space left}}. It was ____.|full;filled;packed|no space left = full (가득 찬)
+W|Soccer is the sport {{I like the most}}. It is my ____ sport.|favorite;favourite;best|I like the most = favorite (가장 좋아하는)
+W|We walked on a {{small path}} in the forest.|trail;track;road;way|path = trail (오솔길)
+W|He felt great {{pleasure}} when he won.|joy;happiness;delight|pleasure = joy (기쁨)
+W|I will {{ask for}} a chicken salad at the restaurant.|order;get;have|ask for (food) = order (주문하다)
+W|Let's {{look around}} the old town.|explore;tour;see;visit|look around = explore (둘러보다)
+W|The {{shop}} near the lake sells old postcards.|store;market|shop = store (가게)
+W|Look at this {{photo}} of the blue village.|picture;image;photograph|photo = picture (사진)
+W|She lives {{close to}} the museum.|near;by;beside|close to = near (가까이)
+W|What time does the show {{start}}?|begin;open|start = begin (시작하다)
+W|I {{have a good time at}} the beach every summer.|enjoy;love|have a good time at = enjoy (즐기다)
+W|After lunch, we {{went back}} to school. We ____ to school.|returned;return|go back = return (돌아가다). 과거이므로 returned
+W|That {{bicycle}} is mine.|bike;cycle|bicycle = bike (자전거)
+W|I'm {{certain}} that you will love this place.|sure;positive;confident|certain = sure (확신하는)
+W|This place is {{ideal}} for camping.|perfect;great;good;best;excellent|ideal = perfect (더할 나위 없이 좋은)
+W|{{A lot of}} tourists visit this town.|many;lots of;numerous;plenty of|a lot of = many (많은)
+W|Your bag is {{almost the same as}} mine. The two bags are ____.|similar;alike|almost the same = similar (비슷한)
+W|We should {{get up}} at five to see the sunrise.|wake up;wake;rise;get out of bed|get up = wake up (일어나다)
+W|The island is a {{pretty}} place.|beautiful;lovely;nice;cute;attractive;gorgeous|pretty = beautiful (아름다운)
+W|It takes two hours to {{get to}} the airport. We will ____ at the airport at six.|arrive|get to = arrive at (도착하다)
+W|We {{got on horses}} and went along the beach. We ____ horses.|rode;ride|get on a horse and go = ride (타다). 과거이므로 rode
+W|The {{people who live there}} were very kind to us.|locals;residents;villagers;the locals;natives|people who live there = locals (현지인)
+W|I {{like}} Thai food {{very much}}.|love;adore|like very much = love (아주 좋아하다)
+W|It is {{not difficult}} to find our hotel.|easy;simple|not difficult = easy (쉬운)
+W|The museum has {{lots of bright colors}}. It is very ____.|colorful;colourful;bright|having many bright colors = colorful (다채로운)
+W|I was {{not on time}} for the train because I got up late.|late|not on time = late (늦은)
+W|This is a thing {{to remember our trip}}. It is a ____.|souvenir;memento;keepsake|여행을 기억하려고 사는 것 = souvenir (기념품)
+W|How much {{money do I have to pay}}? How much is the entrance ____?|fee;charge;price;ticket;cost|들어갈 때 내는 돈 = fee (요금)
+W|Let's {{take a trip}} around the world together.|travel;tour;journey|take a trip = travel (여행하다)
+W|A {{high side of rock next to the sea}} is dangerous. Don't go near the ____.|cliff;cliffs|바다 옆의 높은 바위 벽 = cliff (절벽)
+W|I'm {{looking forward to}} the camping trip. I'm very ____ about it.|excited;happy;thrilled;glad|look forward to = be excited about (기대하다)
