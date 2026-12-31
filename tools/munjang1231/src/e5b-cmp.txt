@@ -1,0 +1,162 @@
+#? 비교급(a·er / more + a)과 than 을 쓸 것
+#- more than
+#! 비교급은 「a + er + than」, 긴 말은 「more + a + than」이에요. good → better, bad → worse 처럼 모양이 바뀌는 말도 있어요.
+e|나는 너보다 키가 크다.|tall|I am taller than {you|you are}
+e|이 책은 저 책보다 두껍다.|this book,thick,that book|this book is thicker than that {book|one}
+e|나의 개는 너의 개보다 크다.|dog,big,your|my dog is {bigger|larger} than {your dog|yours|your dog is}
+e|그는 나보다 빠르다.|fast|he is faster than {me|I am|I}
+e|오늘은 어제보다 춥다.|today,cold,yesterday|today is colder than yesterday|it is colder today than yesterday
+e|그녀는 언니보다 어리다.|young,sister|she is younger than her ob/ sister {|is}
+e|Tom은 Ben보다 힘이 세다.|strong|Tom is stronger than Ben {|is}
+e|이 가방은 저 가방보다 무겁다.|this bag,heavy,that bag|this bag is heavier than that {bag|one}
+e|기차는 버스보다 빠르다.|trains,fast,buses|trains are faster than buses|{a|the} train is faster than {a|the} bus
+e|이 신발은 저 신발보다 싸다.|these shoes,cheap,those|these shoes are cheaper than those {shoes|}
+e|코끼리는 말보다 크다.|elephants,big,horses|elephants are {bigger|larger} than horses|{an|the} elephant is {bigger|larger} than {a|the} horse
+e|너의 방은 내 방보다 작다.|small,your room,my room|your room is smaller than {my room|mine}
+e|수학은 과학보다 어렵다.|math,difficult,science|math is {more difficult|harder} than science
+e|이 영화는 그 책보다 재미있다.|movie,interesting,book|this movie is {more interesting|more fun|funnier} than the book
+e|이 꽃은 저 꽃보다 아름답다.|flower,beautiful|this flower is more beautiful than that {flower|one}
+e|나의 자전거는 네 것보다 비싸다.|bike,expensive,yours|my bike is more expensive than {yours|your bike}
+e|이 펜은 저 펜보다 좋다.|pen,good|this pen is better than that {pen|one}
+e|내 점수는 네 점수보다 나쁘다.|score,bad,yours|my score is {worse|lower} than {yours|your score}
+n|나의 형은 아빠보다 키가 크다.|brother,tall,dad|my ob/ brother is taller than {my |our |}dad {|is}
+n|Jane은 언니보다 빨리 달린다.|run,fast,sister|Jane runs faster than her ob/ sister {|does}
+n|나는 너보다 일찍 일어난다.|get up,early|I {get|wake} up earlier than {you|you do}
+n|한라산은 지리산보다 높다.|Hallasan,high,Jirisan|Hallasan is {higher|taller} than Jirisan
+n|나의 할머니는 할아버지보다 나이가 많으시다.|grandmother,old,grandfather|my grandmother is older than my grandfather {|is}
+n|이 문제는 저 문제보다 쉽다.|question,easy|this {question|problem} is easier than that {question|problem|one}
+n|건강은 돈보다 중요하다.|health,important,money|health is more important than money
+n|너의 가방은 내 가방보다 가볍다.|bag,light,mine|your bag is lighter than {mine|my bag}
+n|그는 그의 형보다 노래를 잘한다.|sing,well,brother|he sings better than his ob/ brother {|does}|he is {better at singing|a better singer} than his ob/ brother {|is}
+n|서울은 부산보다 크다.|Seoul,big,Busan|Seoul is {bigger|larger} than Busan
+n|여름은 봄보다 덥다.|summer,hot,spring|summer is hotter than spring
+n|비행기는 기차보다 빠르니?|airplanes,fast,trains|are {airplanes|planes} faster than trains?|is {an airplane|a plane|the airplane|the plane} faster than {a|the} train?
+n|너는 네 친구보다 키가 크니?|tall,friend|are you taller than your friend?
+n|이 의자는 저 의자보다 편안하지 않다.|chair,comfortable|this chair is not more comfortable than that {chair|one}
+n|나는 형보다 책을 더 많이 읽는다.|read,books,brother|I read more books than my ob/ brother {|does}
+n|그녀는 나보다 돈을 더 많이 가지고 있다.|have,money|she has more money than {me|I do|I have|I}
+n|이 강은 저 강보다 깊다.|river,deep|this river is deeper than that {river|one}
+n|나의 고양이는 네 고양이보다 뚱뚱하다.|cat,fat,yours|my cat is fatter than {yours|your cat}
+n|농구 선수들은 축구 선수들보다 키가 크다.|basketball players,tall,soccer players|{the |}basketball players are taller than {the |}soccer players
+n|이 노래는 저 노래보다 유명하다.|song,famous|this song is more famous than that {song|one}
+h|나는 내 동생보다 키가 크지만, 그는 나보다 빨리 달린다.|tall,brother,but,run,fast|I am taller than my yb/ brother ;but he runs faster than {me|I do|I}
+h|이 차가 저 차보다 비쌌기 때문에, 나는 저 차를 샀다.|because,car,expensive,buy|I bought that {car|one} @because this car was more expensive than that {car|one}|this car was more expensive than that {car|one} ;so I bought that {car|one}
+h|고양이와 개 중에서 어느 것이 더 귀엽니?|which,cute,cats,dogs|which is cuter, cats or dogs?|which are cuter, cats or dogs?|which is cuter, a cat or a dog?|which are cuter, dogs or cats?|which is cuter, dogs or cats?
+h|네가 나보다 일찍 도착하면, 나에게 전화해라.|if,arrive,early,call|call me @if you arrive earlier than {me|I do|I}
+h|이 케이크는 저 케이크보다 작지만, 더 맛있다.|cake,small,but,delicious|this cake is smaller than that {cake|one} &but(it) is more delicious|this cake is smaller than that {cake|one}, but more delicious|this cake is smaller than that {cake|one} but more delicious
+h|누가 너보다 영어를 더 잘 말하니?|who,speak,English,well|who speaks English better than {you|you do}?
+#? 비교급 앞에 much 를 쓰거나, 「비교급 and 비교급」을 쓸 것
+#- more than much
+#! 「훨씬 더 ~」는 비교급 앞에 much 를 써요. very 는 쓸 수 없어요. 「점점 더 ~」는 비교급 and 비교급이에요.
+e|나는 너보다 훨씬 키가 크다.|much,tall|I am much taller than {you|you are}
+e|이 상자는 저 상자보다 훨씬 무겁다.|box,much,heavy|this box is much heavier than that {box|one}
+e|날씨가 점점 더 추워진다.|it,get,cold|{it|the weather} {is getting|gets} colder and colder
+e|그는 나보다 훨씬 빠르다.|much,fast|he is much faster than {me|I am|I}
+n|이 영화는 저 영화보다 훨씬 더 재미있다.|movie,much,interesting|this movie is much more interesting than that {movie|one}
+n|나의 여동생은 점점 더 키가 크고 있다.|sister,get,tall|my yb/ sister {is getting|gets} taller and taller
+n|너의 방은 내 방보다 훨씬 더 깨끗하다.|room,much,clean,mine|your room is much cleaner than {mine|my room}
+n|그 가수는 점점 더 유명해지고 있다.|singer,become,famous|the singer {is becoming|is getting|becomes|gets} more and more famous
+n|비행기는 자동차보다 훨씬 더 비싸다.|airplanes,much,expensive,cars|{airplanes|planes} are much more expensive than cars|{an airplane|a plane} is much more expensive than a car
+h|겨울이 오면, 밤은 점점 더 길어진다.|when,winter,come,nights,get,long|{nights|the nights|the night} {get|gets|are getting|is getting} longer and longer @when winter comes
+h|이 책은 그 책보다 훨씬 더 두껍지만, 더 쉽다.|book,much,thick,but,easy|this book is much thicker than {that|the} {book|one} &but(it) is easier|this book is much thicker than {that|the} {book|one} but easier|this book is much thicker than {that|the} {book|one}, but easier
+#? 최상급(the + a·est / the most + a)을 쓸 것
+#- the most
+#! 최상급은 「the + a + est」, 긴 말은 「the most + a」예요. 뒤에 「in + 장소·무리」 또는 「of + 여럿」을 붙여 「~중에서」를 써요.
+e|나는 우리 반에서 가장 키가 크다.|tall,in my class|I am the tallest {student |boy |girl |}in {my|our} class
+e|그는 가장 빠른 소년이다.|fast,boy|he is the fastest boy
+e|이것은 가장 큰 상자이다.|big,box|this is the {biggest|largest} box
+e|그녀는 세 명 중에서 가장 어리다.|young,of the three|she is the youngest of the three
+e|이것은 가장 비싼 가방이다.|expensive,bag|this is the most expensive bag
+e|겨울은 가장 추운 계절이다.|winter,cold,season|winter is the coldest season
+e|이 개는 셋 중에서 가장 작다.|this dog,small,of the three|this dog is the smallest of the three
+e|그것은 가장 좋은 책이다.|good,book|it is the best book
+e|오늘은 가장 더운 날이다.|today,hot,day|today is the hottest day
+e|치타는 가장 빠른 동물이다.|the cheetah,fast,animal|the cheetah is the fastest animal|cheetahs are the fastest animals
+e|그녀는 가장 유명한 가수이다.|famous,singer|she is the most famous singer
+e|이것은 가장 쉬운 문제이다.|easy,question|this is the easiest {question|problem}
+e|나의 할아버지는 우리 가족 중에서 가장 나이가 많으시다.|grandfather,old,in my family|my grandfather is the oldest {person |}in {my|our} family
+e|이 꽃은 정원에서 가장 아름답다.|this flower,beautiful,in the garden|this flower is the most beautiful {flower |one |}in the garden
+e|그것은 최악의 날이었다.|bad,day|it was the worst day
+n|러시아는 세계에서 가장 큰 나라이다.|Russia,big,country,in the world|Russia is the {biggest|largest} country in the world
+n|Tom은 우리 팀에서 가장 힘센 선수이다.|strong,player,in our team|Tom is the strongest player {in|on} {our|my} team
+n|나는 우리 가족 중에서 가장 일찍 일어난다.|get up,early,in my family|I {get|wake} up {the |}earliest in {my|our} family
+n|이 식당은 이 도시에서 가장 유명하다.|restaurant,famous,in this city|this restaurant is the most famous {restaurant |one |}in this city
+n|네가 가장 좋아하는 과목은 무엇이니?|what,subject,like,the most|what subject do you like the {most|best}?|which subject do you like the {most|best}?|what is the subject {|that |which }you like the {most|best}?
+n|이것은 다섯 개 중에서 가장 긴 연필이다.|long,pencil,of the five|this is the longest pencil of the five {|pencils}
+n|누가 너의 반에서 가장 키가 크니?|who,tall,in your class|who is the tallest {student |person |boy |girl |}in your class?
+n|에베레스트산은 세계에서 가장 높은 산이다.|Mount Everest,high,mountain,in the world|Mount Everest is the {highest|tallest} mountain in the world
+n|나의 엄마는 우리 가족 중에서 가장 요리를 잘하신다.|mom,good,cook,in my family|my mom is the best cook in {my|our} family|my mom cooks {the |}best in {my|our} family
+n|2월은 일 년 중 가장 짧은 달이다.|February,short,month,of the year|February is the shortest month {of|in} the year
+n|이것은 그 가게에서 가장 싼 신발이다.|these,cheap,shoes,in the store|these are the cheapest shoes in the {store|shop}
+n|그 영화는 모든 영화 중에서 가장 지루했다.|movie,boring,of all the movies|the movie was the most boring {one |}of {all the movies|all movies|all}|of all the movies, the movie was the most boring {|one}
+n|서울은 한국에서 가장 큰 도시이다.|Seoul,big,city,in Korea|Seoul is the {biggest|largest} city in Korea
+n|그 소녀는 다섯 명 중에서 가장 빨리 달린다.|girl,run,fast,of the five|the girl runs {the |}fastest of the five
+n|이 방은 우리 집에서 가장 따뜻한 방이다.|room,warm,in our house|this room is the warmest {room|one} in {our|my} house|this is the warmest room in {our|my} house
+n|어느 것이 가장 비싼 가방이니?|which,expensive,bag|which is the most expensive bag?|which one is the most expensive bag?|which bag is the most expensive?
+n|나는 우리 반에서 가장 키가 작지 않다.|short,in my class|I am not the shortest {student |boy |girl |}in {my|our} class
+n|오늘은 내 인생에서 가장 행복한 날이다.|today,happy,day,of my life|today is the happiest day {of|in} my life
+h|그는 우리 반에서 가장 똑똑한 학생이지만, 가장 게으르다.|smart,student,in our class,but,lazy|he is the smartest student in {our|my} class &but(he) is the laziest {|student|one}
+h|이것은 내가 본 영화 중에서 가장 무서운 영화이다.|scary,movie,of the movies,see|this is the {scariest|most scary} movie {|that |which }I {have ever seen|have seen|ever saw|saw}|this is the {scariest|most scary} {movie |one |}of the movies {|that |which }I {have ever seen|have seen|saw|watched|have watched}
+h|세 명의 형제 중에서 누가 가장 키가 크니?|who,tall,of the three brothers|who is the tallest of the three brothers?|of the three brothers, who is the tallest?
+h|네가 가장 빨리 달리면, 너는 상을 받을 것이다.|if,run,fast,get,prize|you will/are {get|win|receive} {a|the} prize @if you run {the |}fastest
+h|이 산은 한국에서 가장 높지만, 세계에서 가장 높지는 않다.|mountain,high,in Korea,but,in the world|this mountain is the {highest|tallest} {mountain |one |}in Korea &but(it) is not the {highest|tallest} {mountain |one |}in the world
+h|그녀는 가장 노래를 잘하는 가수이기 때문에, 나는 그녀를 좋아한다.|because,good,singer,like|I like her @because she is the best singer|she is the best singer ;so I like her
+#? 비교급 또는 최상급을 골라 쓸 것
+#- more than the most
+#! 「~보다 더」면 비교급 + than, 「가장 ~」이면 the + 최상급이에요. er · est 와 more · most 를 같이 쓰면 안 돼요.
+e|나는 Tom보다 나이가 많다.|old|I am older than Tom {|is}
+e|이것은 가장 긴 강이다.|long,river|this is the longest river
+e|그 집은 우리 집보다 크다.|house,big,ours|{the|that} house is {bigger|larger} than {ours|our house|my house|mine}
+e|그녀는 가장 친절한 의사이다.|kind,doctor|she is the kindest doctor
+e|물은 주스보다 좋다.|water,good,juice|water is better than juice
+e|나의 머리는 네 머리보다 길다.|hair,long,yours|my hair is longer than {yours|your hair}
+e|그는 가장 부유한 남자이다.|rich,man|he is the richest man
+e|거북이는 토끼보다 느리다.|turtles,slow,rabbits|turtles are slower than rabbits|{a|the} turtle is slower than {a|the} rabbit
+e|이것은 저것보다 중요하다.|important|this is more important than that
+e|이 수프는 저 수프보다 뜨겁다.|soup,hot|this soup is hotter than that {soup|one}
+e|그것은 가장 위험한 동물이다.|dangerous,animal|it is the most dangerous animal
+e|나의 엄마는 아빠보다 바쁘시다.|mom,busy,dad|my mom is busier than my dad {|is}
+e|이것은 가장 작은 새이다.|small,bird|this is the smallest bird
+n|달은 지구보다 작다.|the moon,small,the earth|the moon is smaller than the earth
+n|그는 세계에서 가장 빠른 사람이다.|fast,person,in the world|he is the fastest {person|man} in the world
+n|나는 어제보다 오늘 기분이 더 좋다.|feel,good,today,yesterday|I feel better today than yesterday|I feel better than yesterday today|today I feel better than yesterday
+n|이 문제는 시험에서 가장 어려웠다.|question,difficult,on the test|this {question|problem} was the {most difficult|hardest} {question |problem |one |}{on|in} the test
+n|너의 영어는 작년보다 더 좋다.|English,good,last year|your English is better than last year
+n|이 가게에서 가장 싼 모자는 어느 것이니?|which,cheap,hat,in this store|which is the cheapest hat in this {store|shop}?|which hat is the cheapest {|one }in this {store|shop}?
+n|나의 개는 네 고양이보다 똑똑하다.|dog,smart,cat|my dog is smarter than your cat {|is}
+n|금은 은보다 비싸다.|gold,expensive,silver|gold is more expensive than silver
+n|그것은 이 박물관에서 가장 오래된 그림이다.|old,picture,in this museum|it is the oldest {picture|painting} in this museum
+n|Mina는 Jisu보다 춤을 더 잘 춘다.|dance,well|Mina dances better than Jisu {|does}|Mina is {better at dancing|a better dancer} than Jisu {|is}
+n|나는 너보다 더 열심히 공부했다.|study,hard|I studied harder than {you|you did}
+n|이 길은 저 길보다 넓니?|road,wide|is this {road|street} wider than that {road|street|one}?
+n|그는 형보다 더 무거운 가방을 들었다.|carry,heavy,bag,brother|he carried a heavier bag than his ob/ brother {|did}
+n|나의 방은 우리 집에서 가장 작은 방이다.|room,small,in our house|my room is the smallest {room|one} in {our|my} house
+n|오늘은 어제보다 훨씬 덥다.|today,much,hot,yesterday|today is much hotter than yesterday|it is much hotter today than yesterday
+n|누가 가장 많은 책을 읽었니?|who,read,books|who read the most books?
+n|그 섬은 겨울보다 여름에 더 아름답다.|island,beautiful,in summer,in winter|the island is more beautiful in {the |}summer than in {the |}winter
+h|나는 Tom보다 늦게 왔지만, 가장 일찍 끝냈다.|come,late,but,finish,early|I came later than Tom {|did} &but(I) finished {the |}earliest|I came later than Tom {|did} &but(I) finished {it |}{the |}earliest
+h|비행기가 배보다 빠르기 때문에, 우리는 비행기를 탈 것이다.|because,airplanes,fast,ships,take,airplane|we will/are take {an airplane|a plane|the airplane|the plane} @because {airplanes|planes} are faster than {ships|boats}|{airplanes|planes} are faster than {ships|boats} ;so we will/are take {an airplane|a plane|the airplane|the plane}
+h|이 도시에서 가장 높은 건물은 어디에 있니?|where,tall,building,in this city|where is the {tallest|highest} building in this city?
+h|네가 더 건강해지고 싶으면, 더 많은 물을 마셔라.|if,want,be,healthy,drink,water|drink more water @if you want to {be|become|get} {healthier|more healthy}
+h|내 신발은 너의 신발보다 오래됐지만, 더 깨끗하다.|shoes,old,yours,but,clean|my shoes are older than {yours|your shoes} &but(they) are {cleaner|more clean}|my shoes are older than {yours|your shoes} but cleaner
+n|너의 신발은 내 신발보다 더 좋아 보인다.|shoes,look,good,mine|your shoes look better than {mine|my shoes} {|do}
+n|내 형은 나보다 돈을 더 적게 쓴다.|brother,spend,less,money|my ob/ brother spends less money than {me|I do|I}
+n|그는 우리 학교에서 가장 인기 있는 선생님이다.|popular,teacher,in our school|he is the most popular teacher {in|at} {our|my} school
+n|이 다리는 저 다리보다 훨씬 더 길다.|bridge,much,long|this bridge is much longer than that {bridge|one}
+n|나는 네 명 중에서 가장 늦게 도착했다.|arrive,late,of the four|I arrived {the |}latest of the four
+n|고래는 바다에서 가장 큰 동물이다.|the whale,big,animal,in the sea|the whale is the {biggest|largest} animal in the sea
+n|햄버거는 피자보다 맛있니?|hamburgers,delicious,pizza|are hamburgers more delicious than pizza?
+n|너는 네 형보다 용감하다.|brave,brother|you are braver than your ob/ brother {|is}
+n|사막은 숲보다 건조하다.|deserts,dry,forests|deserts are drier than forests|{a|the} desert is drier than {a|the} forest
+n|그녀는 나보다 더 조심스럽게 운전한다.|drive,carefully|she drives more carefully than {me|I do|I}
+h|나는 가장 작은 케이크를 원하지 않았기 때문에, 더 큰 것을 골랐다.|because,want,small,cake,choose,big,one|I {chose|picked} {a|the} {bigger|larger} one @because I did not want the smallest cake|I did not want the smallest cake ;so I {chose|picked} {a|the} {bigger|larger} one
+h|Syd는 세 명 중에서 가장 어리지만, 가장 키가 크다.|young,of the three,but,tall|Syd is the youngest of the three &but(he) is the tallest|Syd is the youngest of the three, but she is the tallest|Syd is the youngest of the three but the tallest|Syd is the youngest of the three, but the tallest
+h|내가 너보다 빨리 달릴 수 있을까?|can,run,fast|can I run faster than {you|you can}?|will I be able to run faster than you?
+h|버스가 지하철보다 싸기 때문에, 나는 버스를 탄다.|because,the bus,cheap,the subway,take|I take {the bus|a bus|buses|it} @because the bus is cheaper than the subway|the bus is cheaper than the subway ;so I take {the bus|a bus|it}
+h|너는 네 언니보다 키가 크니, 아니면 작니?|tall,or,short,sister|are you taller or shorter than your ob/ sister?|are you taller than your ob/ sister, or shorter?
+h|네가 가장 좋아하는 선수보다 더 빠른 선수는 누구니?|who,fast,player,favorite|who is {a|the} faster player than your favorite {player|one}?|who is faster than your favorite player?|who is {a|the} player {who|that} is faster than your favorite {player|one}?
+h|날씨가 더 따뜻해지면, 우리는 소풍을 갈 것이다.|if,it,get,warm,go on a picnic|we will/are go on a picnic @if {it|the weather} {gets|becomes} warmer|we will/are go on a picnic @when {it|the weather} {gets|becomes} warmer
+h|나는 어렸을 때, 우리 반에서 가장 키가 작았다.|when,young,short,in my class|I was the shortest {student |boy |girl |}in {my|our} class @when I was {young|little}
+h|비가 점점 더 많이 내려서, 우리는 집으로 달려갔다.|it,rain,more and more,so,run home|it rained more and more ;so we ran home|it was raining more and more ;so we ran home|we ran home @because it {rained|was raining} more and more
+h|이 도시는 서울보다 작지만, 부산보다 크다.|city,small,Seoul,but,big,Busan|this city is smaller than Seoul &but(it) is {bigger|larger} than Busan|this city is smaller than Seoul but {bigger|larger} than Busan|this city is smaller than Seoul, but {bigger|larger} than Busan
+h|가장 중요한 것은 이기는 것이 아니라, 최선을 다하는 것이다.|important,thing,win,but,do your best|the most important thing is not to win but to do {your|our|my} best|the most important thing is not to win, but to do {your|our|my} best|the most important thing is not winning but doing {your|our|my} best|the most important thing is not winning, but doing {your|our|my} best

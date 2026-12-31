@@ -134,3 +134,29 @@ h|그녀는 요리사가 되기 위해 파리에 갔고, 거기서 요리하는 
 h|내가 집에 왔을 때, 먹을 것이 아무것도 없었다.|when,come home,there,nothing,eat|there was {nothing|not anything} to eat @when I {came|got|arrived} home
 h|아기를 깨우지 않는 것은 중요해서, 우리는 조용히 걸었다.|it,important,wake up,baby,so,walk,quietly|it was important {not to|to not} wake {up the baby|the baby up|the baby} ;so we walked quietly
 h|나는 의사가 되고 싶기 때문에, 과학을 공부하는 것은 나에게 중요하다.|because,want,become,doctor,important,study,science|it is important for me to study science @because I want to {become|be} a doctor|I want to {become|be} a doctor ;so it is important for me to study science
+e|나는 너를 돕고 싶다.||I want to help you
+n|그는 버스를 기다리기 위해 거기에 서 있었다.|stand,there,wait for,bus|he {stood|was standing} there ~ wait for {the|a} bus
+n|우리가 규칙을 지키는 것은 중요하다.|it,important,us,follow,rules|it is important for us to {follow|keep} {the |our |}rules
+n|나는 함께 놀 친구가 필요하다.|need,friend,play with|I need {a friend|friends} to play with
+n|그녀는 유명해지기를 원하지 않는다.|want,become,famous|she does not want to {become|be|get} famous
+n|이 신발은 너무 작아서 신을 수 없다.|shoes,too,small,wear|these shoes are too small to {wear|put on}
+n|우리는 겨울에 스키를 타러 가기로 계획한다.|plan,go skiing,winter|we plan to go skiing in {the |}winter
+n|나의 형은 새 자전거를 사기 위해 일했다.|brother,work,buy,new bike|my ob/ brother worked ~ {buy|get} a new bike
+n|그의 직업은 버스를 운전하는 것이다.|job,drive,bus|his job =is= drive a bus
+n|그 커피는 마시기에 너무 뜨겁다.|coffee,too,hot,drink|the coffee is too hot to drink
+n|그녀는 나를 다시 봐서 놀랐다.|surprised,see,again|she was surprised to see me again
+n|나는 아빠에게 줄 카드를 만들었다.|make,card,give,dad|I made a card to give {to |}my {dad|father}
+n|그들은 시끄럽게 말하지 않기로 약속했다.|promise,talk,loudly|they promised {not to|to not} {talk|speak} {loudly|loud}
+n|네 방을 청소하는 것은 어렵지 않다.|it,difficult,clean,room|it is not {difficult|hard} to clean your room
+n|너는 그 책을 읽을 시간이 있니?|have,time,read,book|do you have {|any |the |some }time to read the book?
+n|그 아이는 신발을 신을 만큼 충분히 나이가 들었다.|child,old,enough,put on,shoes|the child is old enough to {put on|wear} {|the |his |her }shoes
+n|그는 물고기를 잡기 위해 강에 갔다.|go,river,catch,fish|he went to the river ~ catch {fish|a fish|some fish}
+h|내가 너무 피곤했기 때문에, 숙제를 하는 것을 잊었다.|because,too,tired,forget,do,homework|I forgot to do my homework @because I was {too|very|so} tired|I was {too|very|so} tired ;so I forgot to do my homework
+h|그녀는 새 친구들을 사귀고 싶지만, 너무 부끄러워서 말할 수 없다.|want,make,new friends,but,too,shy,talk|she wants to make new friends ;but she is too shy to {talk|speak}
+h|네가 건강해지고 싶으면, 채소를 먹는 것이 중요하다.|if,want,become,healthy,it,important,eat,vegetables|it is important to eat vegetables @if you want to {become|be|get|stay} healthy
+h|그 영화를 보기 위해, 우리는 한 시간을 기다렸다.|watch,movie,wait,for one hour|we waited for {one|an} hour ~ {watch|see} the movie
+h|그들은 살 집이 없었기 때문에, 슬펐다.|because,have,house,live in,sad|they were sad @because they {had no house|did not have a house|did not have any house} to live in|they {had no house|did not have a house} to live in ;so they were sad
+h|그 소년은 그 문을 열 만큼 충분히 키가 크니?|boy,tall,enough,open,door|is the boy tall enough to open the door?
+h|나는 엄마를 돕기 위해 설거지를 했고, 그녀는 그것을 보고 행복했다.|help,mom,do the dishes,and,happy,see|I {did|washed} the dishes ~ help my {mom|mother} ;and she was happy to see {it|that}
+h|너는 언제 영어를 배우기 시작했니?|when,start,learn,English|when did you {start|begin} to {learn|study} English?
+h|이 문제는 너무 어렵지만, 나는 그것을 풀고 싶다.|problem,too,difficult,but,want,solve|this {problem|question} is {too|very|so} {difficult|hard} ;but I want to solve it

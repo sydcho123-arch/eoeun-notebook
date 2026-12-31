@@ -1,0 +1,155 @@
+#? 관계대명사(who · whom · which · that)를 꼭 쓸 것
+#- who whom which that
+#! 사람이면 who, 사물·동물이면 which 를 써요(둘 다 that 도 돼요). 뒤에 바로 V 가 오면 R.P 가 S 자리예요.
+e|나는 요리하는 남자를 안다.||I know {a|the} man who/ cooks
+e|이것은 노래하는 새이다.||this is a/ bird which/ sings
+e|그는 춤추는 소녀를 보았다.||he saw a/ girl who/ {danced|was dancing|dances|is dancing}
+e|나는 영어를 말하는 친구가 있다.||I have a friend who/ speaks English
+e|그녀는 달리는 말을 가지고 있다.||she has a horse which/ runs
+e|우리는 피아노를 치는 소년을 만났다.||we met a/ boy who/ {plays|played|was playing} the piano
+e|이것은 매우 빠른 자동차이다.||this is a/ car which/ is very/ fast
+e|나는 매우 큰 개가 있다.||I have a dog which/ is very/ {big|large}
+e|그들은 친절한 의사를 만났다.||they met a/ doctor who/ {was|is} kind
+e|Syd는 우유를 마시는 고양이가 있다.||Syd has a cat which/ drinks milk
+e|나는 버스를 운전하는 남자를 안다.||I know {a|the} man who/ drives {a|the} bus
+e|그녀는 수영하는 물고기를 보았다.||she saw a/ fish which/ {swam|was swimming|swims|is swimming}
+e|이것은 날 수 있는 로봇이다.||this is a/ robot which/ can fly
+e|그는 의사인 형이 있다.||he has {a|an older|a big} brother who/ is a doctor
+e|우리는 큰 집을 가진 친구가 있다.||we have a friend who/ has a {big|large} house
+e|나는 책을 읽는 소년을 보았다.||I saw a/ boy who/ {read|was reading|reads|is reading} {a book|books|the book}
+e|그녀는 빵을 만드는 여자이다.||she is a/ woman who/ {makes|bakes} bread
+e|그것은 말하는 앵무새이다.||it is a/ parrot which/ {talks|speaks}
+e|Mina는 축구를 하는 오빠가 있다.||Mina has {a|an older|a big} brother who/ plays soccer
+e|나는 열심히 공부하는 학생을 좋아한다.||I like {a student|the student} who/ studies hard|I like students who/ study hard
+n|노래를 잘하는 그 소녀는 내 친구이다.||the girl who/ sings well is my friend
+n|빨리 달리는 그 개는 하얗다.||the dog which/ runs {fast|quickly} is white
+n|영어를 가르치는 그 남자는 키가 크다.||the man who/ teaches English is tall
+n|탁자 위에 있는 책은 내 것이다.||the book which/ is on the table is mine
+n|학교로 가는 버스는 노란색이다.||the bus which/ goes to school is yellow
+n|안경을 쓴 그 여자는 내 선생님이다.||the woman who/ {wears|is wearing} glasses is my teacher
+n|창문을 깬 소년은 울었다.||the boy who/ broke the window cried
+n|이 집에 사는 사람들은 친절하다.|people,live in,this house,kind|{the|} people who/ live in this house are kind
+n|나는 우리를 도와준 경찰관을 기억한다.|remember,police officer,help|I remember the police officer who/ helped us
+n|그녀는 바다 근처에 있는 호텔에 머물렀다.|stay,hotel,near the sea|she stayed {at|in} {a|the} hotel which/ {was|is} near the sea
+n|이 케이크를 만든 여자는 나의 이모이다.|woman,make,cake,aunt|the woman who/ {made|baked} this cake is my aunt
+n|동물들을 좋아하는 아이들은 동물원에 간다.|children,like,animals,go,zoo|{the|} children who/ like animals go to the zoo
+n|상자 안에 있는 고양이는 작다.||the cat which/ is in the box is {small|little}
+n|그는 다리가 네 개인 의자를 샀다.|buy,chair,have,four legs|he bought a/ chair which/ {has|had} four legs
+n|나무 위에 있는 새들은 노래하고 있다.|birds,on the tree,sing|the birds which/ are {on|in} the tree are singing
+n|나는 매일 운동하는 할아버지가 있다.|have,grandfather,exercise,every day|I have a grandfather who/ exercises {every day|each day}
+n|문 앞에 서 있는 남자는 누구니?|who,man,stand,in front of,door|who is the man who/ is standing in front of the door?
+n|비싼 가방을 가진 그 여자는 부유하다.|woman,have,expensive,bag,rich|the woman who/ has {an|the} expensive bag is rich
+n|너는 불어를 말할 수 있는 사람을 아니?|know,person,can,speak,French|do you know {a person|anyone|someone} who/ can speak French?
+n|그 경기를 이긴 선수는 행복했다.|player,win,game,happy|the player who/ won the {game|match} was happy
+n|우리는 정원이 있는 집을 원한다.||we want a/ house which/ has a garden
+n|편지를 쓰고 있는 소녀는 Jane이다.||the girl who/ is writing {a|the} letter is Jane
+n|나는 어제 도착한 소포를 열었다.|open,package,arrive,yesterday|I opened the package which/ {arrived|came} yesterday
+n|꼬리가 긴 원숭이는 바나나를 먹었다.|monkey,have,long tail,eat,banana|the monkey which/ {has|had} a long tail ate {a banana|bananas|the banana}
+n|한국에 온 그 가수는 유명하다.|singer,come,Korea,famous|the singer who/ came to Korea is famous
+n|그 소년은 우유가 들어 있는 컵을 떨어뜨렸다.|boy,drop,cup,have,milk|the boy dropped {the|a} cup which/ had milk {in it|}
+n|병원에서 일하는 사람들은 매우 바쁘다.|people,work,hospital,busy|{the|} people who/ work {at|in} {a|the} hospital are very/ busy
+n|나는 초콜릿으로 만들어진 케이크를 좋아한다.|like,cake,made of,chocolate|I like {a cake|the cake} which/ is made {of|with|from} chocolate|I like cakes which/ are made {of|with|from} chocolate
+h|나는 우리를 도와준 사람에게 줄 선물을 샀다.|buy,gift,person,help|I bought a/ gift for the person who/ helped us
+h|비를 좋아하는 소년은 우산을 쓰지 않았다.|boy,like,rain,use,umbrella|the boy who/ {likes|liked} {the |}rain did not use {an|the|his} umbrella
+h|저기서 놀고 있는 아이들은 너의 친구들이니?|children,play,over there,friends|are the children who/ are playing {over there|there} your friends?
+h|수학을 가르치는 선생님은 친절하지만, 과학을 가르치는 선생님은 엄격하다.|teacher,teach,math,kind,science,strict|the teacher who/ teaches math is kind ;but the {teacher|one} who/ teaches science is strict
+h|나는 돈이 많은 사람보다 친절한 사람을 좋아한다.|like,person,kind,more than,have,much money|I like {a person|the person} who/ is kind more than {a person|the person|one} who/ has {much|a lot of|lots of} money
+h|길을 잃은 아이는 울었지만, 우리는 그의 엄마를 찾았다.|child,get lost,cry,but,find,mom|the child who/ {got|was} lost cried ;but we found {his|her} mom
+h|네 뒤에 앉아 있는 학생은 어디에 사니?|where,student,sit,behind,live|where does the student who/ is sitting behind you live?
+h|이 문을 여는 열쇠는 내 가방 안에 있지 않다.|key,open,this door,bag|the key which/ opens this door is not in my bag
+h|나는 물속에서 살지 않는 동물들을 그렸다.|draw,animals,live,in water|I drew {the|} animals which/ do not live in {the |}water
+h|일찍 자는 아이들은 아침에 피곤하지 않다.|children,go to bed,early,tired,in the morning|{the|} children who/ {go to bed|sleep} early are not tired in the morning
+#! 뒤에 S + V 가 오면 R.P 는 O 자리예요. 사람은 whom(who · that), 사물은 which(that). 뒤에 it · him 을 또 쓰면 안 돼요.
+e|이것은 내가 산 책이다.||this is {the|a} book which/ I bought
+e|그는 내가 아는 소년이다.||he is {the|a} boy whom/ I know
+e|나는 네가 만든 케이크를 먹었다.||I ate the cake which/ you {made|baked}
+e|그녀는 우리가 만난 의사이다.||she is {the|a} doctor whom/ we met
+e|이것은 Syd가 원하는 자전거이다.||this is {the|a} bike which/ Syd wants
+e|나는 그가 그린 그림을 좋아한다.||I like the {picture|painting} which/ he {drew|painted}
+e|그것은 내가 잃어버린 가방이다.||it is {the|a} bag which/ I lost
+e|너는 내가 사랑하는 친구이다.||you are {the|a} friend whom/ I love
+e|나는 엄마가 요리한 음식을 좋아한다.||I like the food which/ my mom {cooked|cooks|made}
+e|이것은 네가 찾은 열쇠이다.||this is {the|a} key which/ you found
+e|그녀는 내가 돕는 학생이다.||she is {the|a} student whom/ I help
+e|그는 네가 준 펜을 가지고 있다.|have,pen,give|he has the pen which/ you gave {|him|me|to him}
+e|나는 네가 쓴 편지를 읽었다.||I read the letter which/ you wrote
+e|저것은 우리가 본 영화이다.||that is {the|a} movie which/ we {saw|watched}
+e|이 사람은 그녀가 좋아하는 가수이다.|this,singer,like|this is {the|a} singer whom/ she likes
+e|나는 아빠가 고친 의자에 앉았다.|sit on,chair,dad,fix|I sat {on|in} the chair which/ my dad fixed
+e|그것은 그가 읽은 신문이다.||it is {the|a} newspaper which/ he read
+e|그들은 내가 초대한 친구들이다.||they are {the|} friends whom/ I invited
+n|내가 산 신발은 비쌌다.||the shoes which/ I bought were expensive
+n|그녀가 좋아하는 소년은 키가 크다.||the boy whom/ she likes is tall
+n|네가 부른 노래는 아름다웠다.||the song which/ you sang was beautiful
+n|우리가 도와준 남자는 의사였다.||the man whom/ we helped was a doctor
+n|그가 만든 의자는 튼튼하다.||the chair which/ he made is strong
+n|내가 어제 만난 소녀는 친절했다.||the girl whom/ I met yesterday was kind
+n|네가 어제 산 모자는 어디에 있니?|where,hat,buy,yesterday|where is the hat which/ you bought yesterday?
+n|나의 할머니가 만드신 스웨터는 따뜻하다.|sweater,grandmother,make,warm|the sweater which/ my grandmother made is warm
+n|Tom이 잃어버린 시계는 비싸지 않았다.|watch,lose,expensive|the watch which/ Tom lost was not expensive
+n|이것은 우리가 살고 있는 집이다.|this,house,live in|this is {the|a} house which/ we live in|this is {the|a} house in which we live
+n|내가 매일 타는 버스는 파란색이다.|bus,take,every day,blue|the bus which/ I {take|ride} {every day|each day} is blue
+n|그가 기르는 개는 매우 똑똑하다.|he,have,dog,smart|the dog which/ he {has|keeps|raises} is very/ smart
+n|그녀는 내가 준 선물을 열지 않았다.|open,gift,give|she did not open the {gift|present} which/ I gave {|her|to her}
+n|우리가 방문한 박물관은 매우 컸다.|visit,museum,big|the museum which/ we visited was very/ {big|large}
+n|네가 찾고 있는 열쇠는 책상 위에 있다.|key,look for,on the desk|the key which/ you are looking for is on the desk
+n|나는 모두가 좋아하는 선생님을 만났다.|meet,teacher,everyone,like|I met {the|a} teacher whom/ {everyone|everybody} {likes|liked}
+n|그가 읽고 있는 책은 어렵다.||the book which/ he is reading is {difficult|hard}
+n|나의 형이 고친 컴퓨터는 잘 작동한다.|computer,brother,fix,work,well|the computer which/ my ob/ brother fixed works well
+n|네가 초대한 사람들은 오지 않았다.|people,invite,come|the people whom/ you invited did not come
+n|Jane은 내가 가고 싶은 나라에 산다.|live,country,want,visit|Jane lives in {the|a} country which/ I want to {visit|go to}
+n|내가 전화한 친구는 자고 있었다.|friend,call,sleep|the friend whom/ I called was {sleeping|asleep}
+n|이것은 내가 가장 좋아하는 노래이다.|this,song,like the most|this is the song which/ I like {the |}{most|best}
+n|우리가 먹은 피자는 맛있었다.||the pizza which/ we ate was {delicious|good}
+n|네가 어제 본 영화는 재미있었니?|movie,watch,yesterday,interesting|was the movie which/ you {watched|saw} yesterday {interesting|fun}?
+n|그들이 심은 나무는 빨리 자란다.|tree,plant,grow,fast|the tree which/ they planted grows {fast|quickly}
+n|나는 아빠가 사 주신 자전거를 탄다.|ride,bike,dad,buy|I ride the bike which/ my dad bought {|me|for me}
+h|내가 만난 남자는 네가 아는 의사이다.|man,meet,doctor,know|the man whom/ I met is {the|a} doctor whom/ you know
+h|네가 빌려준 책은 재미있었지만, 매우 길었다.|book,lend,interesting,but,long|the book which/ you lent {|me|to me} was {interesting|fun} &but(it) was very/ long
+h|우리가 어제 산 사과들은 너의 가방 안에 있니?|apples,buy,yesterday,bag|are the apples which/ we bought yesterday in your bag?
+h|그녀가 가르치는 학생들은 수학을 좋아하지 않는다.|students,teach,like,math|the students whom/ she teaches do not like math
+h|내가 가지고 싶은 것은 네가 만든 로봇이다.|thing,want,have,robot,make|the thing which/ I want to have is the robot which/ you made
+h|나는 네가 추천한 책을 읽었고, 그것을 좋아했다.|read,book,recommend,and,like|I read the book which/ you recommended ;and I liked it|I read the book which/ you recommended and liked it
+h|그가 기다리는 친구는 언제 오니?|when,friend,wait for,come|when does the friend whom/ he {is waiting|waits} for come?|when will the friend whom/ he is waiting for come?|when is the friend whom/ he is waiting for coming?
+h|비가 왔기 때문에, 우리는 네가 말한 공원에 가지 않았다.|because,rain,go,park,talk about|we did not go to the park which/ you {talked|told us|told me} about @because it rained|it rained ;so we did not go to the park which/ you {talked|told us|told me} about
+h|내가 어렸을 때 살았던 마을은 작았다.|town,live in,when,young,small|the town which/ I lived in when I was young was {small|little}|the town in which I lived when I was young was {small|little}
+#! 먼저 앞의 명사가 사람인지 사물인지 보고, 뒤에 V 가 오는지 S + V 가 오는지 보세요. main 문장의 V 를 빠뜨리지 마세요.
+e|이것은 물에서 사는 동물이다.|this,animal,live in,water|this is an/ animal which/ lives in {the |}water
+e|나는 일찍 일어나는 친구가 있다.||I have a friend who/ {gets|wakes} up early
+e|그는 우리가 존경하는 선생님이다.||he is {the|a} teacher whom/ we respect
+e|이것은 그녀가 만든 인형이다.||this is {the|a} doll which/ she made
+e|나는 달콤한 사과를 원한다.|want,apple,sweet|I want an/ apple which/ is sweet
+e|그것은 내가 싫어하는 음식이다.||it is {the|a} food which/ I {hate|dislike|do not like}
+e|그녀는 꽃을 파는 여자이다.||she is {a|the} woman who/ sells {|the} flowers
+e|나는 네가 찍은 사진을 보았다.||I saw the {picture|pictures|photo|photos} which/ you took
+e|우리는 요리할 수 있는 로봇이 있다.||we have a robot which/ can cook
+e|그는 내가 가르친 학생이다.||he is {the|a} student whom/ I taught
+e|이것은 Tom이 부순 컵이다.||this is the cup which/ Tom broke
+e|나는 버스를 기다리는 소녀를 보았다.|see,girl,wait for,bus|I saw a/ girl who/ was waiting for {a|the} bus|I saw a/ girl who/ waited for {a|the} bus
+n|네가 만난 소년은 축구를 잘하는 학생이다.|boy,meet,student,play soccer,well|the boy whom/ you met is a/ student who/ plays soccer well
+n|나는 노래를 부르는 남자의 이름을 모른다.|know,name,man,sing|I do not know the name of the man who/ {sings|is singing} {|the song|a song|songs}
+n|그 가게에서 일하는 여자는 우리 엄마가 아는 사람이다.|woman,work,store,person,mom,know|the woman who/ works {at|in} the store is {a|the} person whom/ my mom knows
+n|부산에 사는 나의 삼촌은 요리사이다.|uncle,live,Busan,cook|my uncle who/ lives in Busan is a {cook|chef}|my uncle, who lives in Busan, is a {cook|chef}
+n|나의 여동생이 좋아하는 동물은 토끼이다.|animal,sister,like,rabbit|the animal which/ my yb/ sister likes is a rabbit
+n|네가 앉아 있는 의자는 내 것이다.|chair,sit on,mine|the chair which/ you are sitting {on|in} is mine
+n|학교에 늦은 학생들은 뛰었다.|students,late for school,run|the students who/ were late for school ran
+n|내가 받은 편지는 할머니가 쓰신 것이 아니었다.|letter,get,from,grandmother|the letter which/ I {got|received} was not from my grandmother
+n|이 약을 먹은 사람들은 괜찮다.|people,take,medicine,fine|the people who/ took this medicine are {fine|okay}
+n|우리가 묵은 호텔은 수영장이 있었다.|hotel,stay at,have,swimming pool|the hotel which/ we stayed {at|in} had a swimming pool
+n|그 소년은 자기가 잡은 물고기를 나에게 보여 주었다.|boy,show,fish,catch|the boy showed me the fish which/ he caught|the boy showed the fish which/ he caught to me
+n|비싼 차를 산 남자는 나의 이웃이다.|man,buy,expensive,car,neighbor|the man who/ bought {the|an} expensive car is my {neighbor|neighbour}
+n|너는 우리가 어제 본 별들을 기억하니?|remember,stars,see,yesterday|do you remember the stars which/ we saw yesterday?
+n|나는 짖지 않는 개를 원한다.||I want a/ dog which/ does not bark
+n|그녀가 입은 드레스는 엄마가 만든 드레스이다.|dress,wear,mom,make|the dress which/ she {wore|is wearing|wears} is {the|a} dress which/ her mom made
+n|내가 사는 도시에는 큰 공원이 있다.|there,big park,city,live in|there is a {big|large} park in the city which/ I live in|the city which/ I live in has a {big|large} park|in the city which/ I live in, there is a {big|large} park|there is a {big|large} park in the city in which I live
+h|그 문제를 푼 학생은 한 명도 없었다.|there,no,student,solve,problem|there was no student who/ solved the {problem|question}|there were no students who/ solved the {problem|question}
+h|우리에게 길을 알려 준 남자는 내가 아는 사람이 아니었다.|man,show,way,person,know|the man who/ {showed|told} us the way was not {a|the} person whom/ I {knew|know}
+h|네가 산 케이크는 맛있었지만, Tom이 만든 케이크는 맛있지 않았다.|cake,buy,delicious,but,make|the cake which/ you bought was {delicious|good} ;but the {cake|one} which/ Tom {made|baked} was not {|delicious|good}
+h|네가 좋아하는 책이 있으면, 나에게 말해라.|if,there,book,like,tell|tell me @if there is a book which/ you like
+h|나는 그가 사는 집을 보았을 때, 놀랐다.|when,see,house,live in,surprised|I was surprised @when I saw the house which/ he {lives|lived} in
+h|이것은 나의 아빠가 만들고 싶어 하신 집이니?|this,house,dad,want,build|is this {the|a} house which/ my dad wanted to {build|make}?
+h|피아노를 치고 있는 소녀는 내가 어제 너에게 말한 친구이다.|girl,play,piano,friend,tell,about,yesterday|the girl who/ is playing the piano is {the|a} friend whom/ I told you about yesterday
+h|네가 준 우산이 없었기 때문에, 나는 비에 젖었다.|because,have,umbrella,give,get wet|I got wet @because I did not have the umbrella which/ you gave {|me|to me}|I did not have the umbrella which/ you gave {|me|to me} ;so I got wet
+h|그가 잡은 물고기는 우리 모두가 먹을 만큼 충분히 크지 않았다.|fish,catch,big,enough,all of us,eat|the fish which/ he caught was not {big|large} enough for all of us to eat
+h|나는 Syd가 만난 가수를 만나고 싶지만, 시간이 없다.|want,meet,singer,but,have,time|I want to {meet|see} the singer whom/ Syd met ;but I {do not have|have no} time|I want to {meet|see} the singer whom/ Syd met but {do not have|have no} time
+h|비를 싫어하는 고양이는 밖에 나가지 않았지만, 네가 키우는 개는 나갔다.|cat,hate,rain,go out,but,dog,have|the cat which/ {hates|hated} {the |}rain did not go {out|outside} ;but the dog which/ you {have|raise|keep} {did|went out|went outside}

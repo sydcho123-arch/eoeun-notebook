@@ -1,0 +1,157 @@
+#? 의문사로 시작하는 질문을 쓸 것
+#- who whom what which where when why how whose
+#! Who 가 「누가」(S 자리)이면 바로 뒤에 V 가 와요. 「누구를」(O 자리)이면 뒤에 do · does · did 나 조동사가 와요.
+e|그는 누구니?||who is he?
+e|이 여자는 누구니?||who is this woman?
+e|누가 그 빵을 먹었니?||who ate the bread?
+e|누가 내 가방을 가져갔니?||who took my bag?
+e|누가 춤출 수 있니?||who can dance?
+e|너는 누구를 만났니?||{whom|who} did you {meet|see}?
+e|그녀는 누구를 사랑하니?||{whom|who} does she love?
+e|누가 문을 열었니?||who opened the door?
+n|누가 이 의자를 만들었니?||who {made|built} this chair?
+n|누가 너의 엄마를 도와드리니?||who helps your {mom|mother}?
+n|너는 어제 누구를 도와주었니?|help,yesterday|{whom|who} did you help yesterday?
+n|저 키 큰 남자는 누구니?|tall,man|who is {that|the} tall man?
+n|누가 우리에게 과학을 가르치니?|teach,us,science|who teaches us science?|who teaches science to us?
+n|너는 누구와 함께 사니?|live,with|{whom|who} do you live with?|with whom do you live?
+n|네가 가장 좋아하는 배우는 누구니?|favorite,actor|who is your favorite {actor|actress}?
+n|그들은 어젯밤에 누구를 기다렸니?|wait for,last night|{whom|who} did they wait for last night?|{whom|who} were they waiting for last night?|for whom did they wait last night?
+h|누가 창문을 깼고, 왜 그것을 깼니?|break,window,and,why|who broke the window ;and why did {he|she|they} break it?
+h|너는 공원에서 누구를 만났고, 무엇을 했니?|meet,in the park,and,what,do|{whom|who} did you {meet|see} {in|at} the park ;and what did you do?
+h|누가 이 무거운 상자를 옮길 수 있니?|can,carry,this,heavy box|who can {carry|move} this heavy box?|who is able to {carry|move} this heavy box?
+h|네가 아플 때, 누가 너를 돌봐 주니?|when,sick,take care of|who {takes care of|looks after} you when you are {sick|ill}?|when you are {sick|ill}, who {takes care of|looks after} you?
+#! What 은 「무엇」, Which 는 정해진 것 중에서 「어느 것」이에요. What · Which 바로 뒤에 명사를 붙일 수도 있어요.
+e|이것은 무엇이니?||what is this?
+e|너는 무엇을 샀니?||what did you {buy|get}?
+e|그는 무엇을 원하니?||what does he want?
+e|너는 지금 무엇을 읽고 있니?||what are you reading now?
+e|네 이름은 무엇이니?||what is your name?
+e|너는 무슨 동물을 좋아하니?|what,animal,like|what {animal|animals} do you like?
+e|그녀는 매일 무엇을 마시니?|drink,every day|what does she drink {every day|each day}?
+e|어느 것이 네 책이니?|your,book|which is your book?|which one is your book?|which book is yours?
+e|너는 무엇을 할 수 있니?||what can you do?
+e|지금은 몇 시니?|what,time,now|what time is it now?|what is the time now?
+n|너는 어느 색을 더 좋아하니, 빨간색 아니면 파란색?|color,like,better,red,blue|which color do you like {better|more}, red or blue?
+n|너는 어느 것을 원하니, 우유 아니면 주스?|want,milk,juice|which do you want, milk or juice?|which one do you want, milk or juice?
+n|어느 버스가 학교로 가니?|bus,go,school|which bus goes to school?|which bus goes to the school?
+n|너는 어제 저녁으로 무엇을 먹었니?|eat,for dinner,yesterday|what did you {eat|have} for dinner yesterday?|what did you {eat|have} yesterday for dinner?
+n|그는 몇 시에 일어나니?|what,time,get up|what time does he {get|wake} up?
+n|그 상자 안에 무엇이 있니?|in the box|what is in the box?|what is there in the box?
+n|네가 가장 좋아하는 음식은 무엇이니?|favorite,food|what is your favorite food?
+n|너의 아빠는 어떤 종류의 음악을 좋아하시니?|dad,like,kind of,music|what kind of music does your dad like?|what kinds of music does your dad like?
+n|어느 가방이 더 비싸니?|bag,more expensive|which bag is more expensive?
+n|너는 주말에 보통 무엇을 하니?|usually,do,on weekends|what do you usually do on {weekends|the weekend|the weekends|weekend}?
+n|무엇이 너를 행복하게 만드니?|make,you,happy|what makes you happy?
+h|너는 무엇을 샀고, 얼마를 썼니?|buy,and,how much money,spend|what did you {buy|get} ;and how much money did you spend?
+h|비가 오면, 너는 집에서 무엇을 하니?|if,rain,do,at home|what do you do at home {if|when} it rains?|{if|when} it rains, what do you do at home?
+h|너의 형은 커서 무엇이 되고 싶어 하니?|brother,want,be,when,grow up|what does your ob/ brother want to {be|become} when he grows up?|when he grows up, what does your ob/ brother want to {be|become}?
+h|이 두 신발 중에서 어느 것이 더 싸니?|of the two shoes,cheaper|which is cheaper of the two shoes?|which of the two shoes is cheaper?|of the two shoes, which is cheaper?
+h|내가 너에게 전화했을 때, 너는 무엇을 하고 있었니?|when,call,do|what were you doing when I called you?|when I called you, what were you doing?
+#! When 은 때, Where 는 장소, Why 는 이유를 물어요. 순서는 「의문사 + do · be · 조동사 + S + V」예요.
+e|너는 어디에 가니?||where do you go?|where are you going?
+e|그 시험은 언제니?||when is the test?
+e|너는 왜 행복하니?||why are you happy?
+e|그녀는 어디에 사니?||where does she live?
+e|너는 언제 자니?|go to bed|when do you {go to bed|sleep|go to sleep}?
+e|내 신발은 어디에 있니?||where are my shoes?
+e|그는 왜 늦었니?||why was he late?
+e|그 기차는 언제 떠나니?||when does the train leave?
+e|너는 어디에서 공부하니?||where do you study?
+e|그들은 왜 뛰고 있니?||why are they running?
+e|너는 언제 돌아올 거니?|will,come back|when {will you|are you going to} {come|be} back?
+e|Tom은 어디에 있었니?||where was Tom?
+e|너는 왜 울었니?||why did you cry?
+n|너는 어제 어디에서 점심을 먹었니?|eat,lunch,yesterday|where did you {eat|have} lunch yesterday?
+n|너의 여름 방학은 언제 시작하니?|summer vacation,start|when does your summer vacation {start|begin}?
+n|나는 이 표를 어디에서 살 수 있니?|can,buy,ticket|where can I {buy|get} this ticket?
+n|그녀는 왜 학교에 가지 않았니?|go,school|why didn't she go to school?|why did she not go to school?
+n|너의 부모님은 언제 결혼하셨니?|parents,get married|when did your parents {get married|marry}?
+n|가장 가까운 은행은 어디에 있니?|the nearest,bank|where is the nearest bank?
+n|너는 왜 영어를 배우니?|learn,English|why do you {learn|study} English?|why are you {learning|studying} English?
+n|우리는 언제 그 영화를 볼 수 있니?|can,watch,movie|when can we {watch|see} the movie?
+n|너는 이 사진을 어디에서 찍었니?|take,picture|where did you take this {picture|photo}?
+n|그는 왜 매일 달리니?|run,every day|why does he run {every day|each day}?
+n|너의 할머니는 어디에서 태어나셨니?|grandmother,born|where was your grandmother born?
+n|그 가게는 언제 문을 여니?|store,open|when does the {store|shop} open?
+n|너는 왜 창문을 열어야 하니?|have to,open,window|why do you have to open the window?
+n|그들은 겨울에 어디로 여행할 거니?|will,travel,in winter|where {will they|are they going to} travel in {the |}winter?
+n|너는 왜 나를 기다리지 않았니?|wait for|why didn't you wait for me?|why did you not wait for me?
+h|너는 언제, 어디에서 그를 만났니?|meet|when and where did you meet him?|where and when did you meet him?
+h|네가 배고프지 않으면, 왜 그것을 먹고 있니?|if,hungry,eat|why are you eating it if you are not hungry?|if you are not hungry, why are you eating it?
+h|그 버스는 언제 떠나고, 어디에서 멈추니?|bus,leave,and,stop|when does the bus leave ;and where does it stop?
+h|너는 왜 집에 일찍 가야 했니?|have to,go home,early|why did you have to go home early?
+h|내가 없을 때, 너희는 왜 싸웠니?|when,not here,fight|why did you fight when I was not {here|there}?|when I was not {here|there}, why did you fight?
+h|나는 너의 가족을 언제 만날 수 있니?|can,meet,family|when can I {meet|see} your family?|when will I be able to {meet|see} your family?
+#! How 는 「어떻게」예요. 바로 뒤에 형용사 · 부사를 붙이면 「얼마나 ~」예요. 셀 수 있으면 how many, 셀 수 없으면 how much 를 써요.
+e|너는 어떻게 지내니?|you|how are you?|how are you doing?
+e|너는 몇 살이니?|old|how old are you?
+e|너는 키가 얼마나 크니?|tall|how tall are you?
+e|이것은 얼마니?|much|how much is {this|it}?
+e|그는 학교에 어떻게 가니?|go,school|how does he {go|get} to school?
+e|너는 책이 몇 권 있니?|many,books,have|how many books do you have?
+e|날씨가 어떠니?|weather|how is the weather?
+e|그 영화는 어땠니?|movie|how was the movie?
+e|너는 얼마나 자주 수영하니?|often,swim|how often do you swim?
+e|그것은 얼마나 머니?|far|how far is it?
+n|너는 이 케이크를 어떻게 만들었니?|make,cake|how did you {make|bake} this cake?
+n|네 형은 몇 살이니?|old,brother|how old is your ob/ brother?
+n|너는 하루에 물을 얼마나 마시니?|much,water,drink,a day|how much water do you drink {a|in a|each|every|per} day?
+n|그 방에는 몇 명의 학생이 있니?|many,students,in the room|how many students are {there |}in the room?
+n|너는 매일 몇 시간 자니?|many,hours,sleep,every day|how many hours do you sleep {every day|each day|a day}?
+n|나는 역에 어떻게 갈 수 있니?|can,get,station|how can I {get|go} to the station?
+n|이 다리는 얼마나 기니?|long,bridge|how long is this bridge?
+n|그녀는 얼마나 빨리 달릴 수 있니?|fast,can,run|how fast can she run?
+n|이 신발은 얼마니?|much,shoes|how much are these shoes?|how much is this pair of shoes?
+n|너는 얼마나 자주 도서관에 가니?|often,go,library|how often do you go to the library?
+n|너는 서울에 얼마나 오래 머물 거니?|long,will,stay,Seoul|how long {will you|are you going to} stay in Seoul?
+n|너의 새 학교는 어떠니?|new,school|how is your new school?|how do you like your new school?
+h|너는 돈이 얼마나 있고, 얼마가 필요하니?|much money,have,and,need|how much money do you have ;and how much do you need?|how much money do you have ;and how much money do you need?
+h|여기에서 너의 집까지 얼마나 머니?|far,from,here,house|how far is it from here to your {house|home}?|how far is your {house|home} from here?
+h|비가 왔을 때, 너는 집에 어떻게 갔니?|when,rain,go home|how did you {go|get} home when it rained?|when it rained, how did you {go|get} home?
+h|이 사과들을 사려면 돈이 얼마나 필요하니?|much money,need,to buy,apples|how much money do {I|you|we} need to buy these apples?
+h|너는 일주일에 책을 몇 권 읽을 수 있니?|many,books,can,read,in a week|how many books can you read {in |}a week?
+#! 의문사를 고를 때는 답이 무엇일지 생각해 보세요. 사람 · 물건 · 때 · 장소 · 이유 · 방법이 단서예요.
+e|너는 누구니?||who are you?
+e|그들은 무엇을 만들었니?||what did they make?
+e|그녀는 언제 도착했니?||when did she arrive?
+e|이 개는 왜 짖니?|this,dog,bark|why does this dog bark?|why is this dog barking?
+e|나의 안경은 어디에 있니?|my,glasses|where are my glasses?
+e|그는 어떻게 그것을 알았니?||how did he know {it|that}?
+e|너는 어느 책을 읽었니?|book,read|which book did you read?
+e|누가 노래하고 있니?||who is singing?
+e|너는 왜 피곤하니?||why are you tired?
+n|너는 어제 왜 나에게 전화했니?|call,yesterday|why did you call me yesterday?
+n|너의 선생님은 어디에서 오셨니?|teacher,from|where is your teacher from?|where does your teacher come from?|where did your teacher come from?
+n|누가 이 노래를 불렀니?|sing,song|who sang this song?
+n|그 콘서트는 언제 끝났니?|concert,end|when did the concert {end|finish}?
+n|너는 네 친구를 위해 무엇을 만들 거니?|will,make,for,friend|what {will you|are you going to} make for your friend?
+n|이 단어는 무엇을 의미하니?|word,mean|what does this word mean?
+n|너의 고양이는 왜 상자 안에 있니?|cat,in the box|why is your cat in {the|a} box?
+n|어느 팀이 그 경기에서 이겼니?|team,win,game|which team won the {game|match}?
+n|너는 자전거 타는 것을 언제 배웠니?|learn,to ride a bike|when did you learn {how |}to ride a bike?
+n|너는 그 소식을 어떻게 들었니?|hear,news|how did you hear the news?
+n|너의 삼촌은 어디에서 일하시니?|uncle,work|where does your uncle work?
+n|너는 이번 주말에 누구를 방문할 거니?|will,visit,this weekend|{whom|who} {will you|are you going to} visit this weekend?
+n|그 아기는 왜 자지 않니?|baby,sleep|why doesn't the baby sleep?|why does the baby not sleep?|why isn't the baby sleeping?|why is the baby not sleeping?
+n|우리는 무엇을 가져와야 하니?|should,bring|what {should we|must we|do we have to} bring?
+n|너는 이 문을 어떻게 여니?|open,door|how do you open this door?
+n|네가 산 펜은 몇 개니?|many,pens,buy|how many pens did you {buy|get}?
+n|너는 어느 계절을 가장 좋아하니?|season,like,most|which season do you like {the |}{most|best}?|what season do you like {the |}{most|best}?
+h|너는 언제 그것을 잃어버렸고, 어디에서 찾았니?|lose,and,find|when did you lose it ;and where did you find it?
+h|네가 부자라면, 무엇을 살 거니?|if,rich,will,buy|what {will you|would you|are you going to} buy if you {are|were} rich?|if you {are|were} rich, what {will you|would you|are you going to} buy?
+h|누가 너에게 이 책을 주었니?|give,this book|who gave you this book?|who gave this book to you?
+h|너는 왜 아침을 먹지 않고 학교에 갔니?|go,school,without breakfast|why did you go to school without {breakfast|eating breakfast|having breakfast}?
+h|나는 어디에서 버스를 타야 하고, 어디에서 내려야 하니?|should,take,bus,and,get off|where {should I|must I|do I have to} {take|get on|catch} the bus ;and where {should I|must I|do I have to} get off?
+h|너는 축구와 야구 중에 어느 것을 더 좋아하고, 왜 그것을 좋아하니?|like better,soccer,baseball,and,why|which do you like {better|more}, soccer or baseball, and why do you like it?
+h|내일 날씨가 어떨까?|weather,will,tomorrow|how {will the weather be|is the weather going to be} tomorrow?|what {will the weather be|is the weather going to be} like tomorrow?
+n|너의 학교는 몇 시에 끝나니?|what,time,school,finish|what time does your school {finish|end}?
+n|그 강아지는 왜 떨고 있니?|puppy,shake|why is the puppy shaking?
+n|누가 내 케이크를 먹지 않았니?|eat,my,cake|who did not eat my cake?
+n|너는 어디에서 그 가수를 보았니?|see,singer|where did you see the singer?
+n|이 사진 속의 소년은 누구니?|boy,in this picture|who is the boy in this {picture|photo}?
+n|너는 지난 토요일에 무엇을 했니?|do,last Saturday|what did you do last Saturday?
+n|너의 언니는 얼마나 키가 크니?|tall,sister|how tall is your ob/ sister?
+h|네가 어렸을 때, 너는 어디에서 살았니?|when,young,live|where did you live when you were {young|little|a child}?|when you were {young|little|a child}, where did you live?
+h|그 가게에는 몇 명의 사람들이 있었니?|many,people,in the store|how many people were {there |}in the {store|shop}?
+h|너는 왜 그 영화를 좋아하지 않니?|like,movie|why don't you like the movie?|why do you not like the movie?

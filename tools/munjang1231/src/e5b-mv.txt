@@ -1,0 +1,165 @@
+#? must · have to · should 중에서 쓸 것
+#- must have should has had not
+#! must · have to 는 「꼭 ~해야 한다」, should 는 「~하는 게 좋다」예요. 뒤에는 언제나 동사원형을 써요.
+e|나는 숙제를 해야 한다.||I must/ do my homework
+e|너는 일찍 자야 한다.||you must/ {go to bed|sleep|go to sleep} early
+e|그는 약을 먹어야 한다.|take,medicine|he musts/ take {|the |some |his }medicine
+e|우리는 손을 씻어야 한다.||we must/ wash {our |the |}hands
+e|그녀는 집에 가야 한다.||she musts/ go home
+e|너는 물을 많이 마셔야 한다.|drink,much,water|you must/ drink much/ water
+e|학생들은 열심히 공부해야 한다.||{the |}students must/ study hard
+e|우리는 여기에서 기다려야 한다.||we must/ wait here
+n|나의 형은 매일 아침 일찍 일어나야 한다.|brother,get up,early,every morning|my ob/ brother musts/ {get|wake} up early {every|each} morning
+n|너는 비가 올 때 우산을 가져가야 한다.|take,umbrella,when,rain|you must/ {take|bring} {an|your} umbrella @when it rains
+n|그녀는 오늘 자기 방을 청소해야 한다.|clean,room,today|she musts/ clean her room #today
+n|나는 어제 병원에 가야 했다.|go,hospital,yesterday|I had to {go to the hospital|see a doctor|go to a hospital} #yesterday
+n|우리는 도서관에서 조용히 해야 한다.|quiet,library|we must/ be quiet #in the library
+n|너는 네 친구에게 사과해야 한다.|say sorry,friend|you must/ {say sorry|apologize} to your friend
+n|내가 이 책을 읽어야 하니?|read,this,book|{should|must} I read this book?|do I have to read this book?
+n|그는 왜 내일 학교에 가야 하니?|why,go,school,tomorrow|why does he have to go to school tomorrow?|why {should|must} he go to school tomorrow?
+h|버스가 오지 않았기 때문에, 우리는 걸어야 했다.|because,bus,come,walk|we had to walk @because the bus did not come|the bus did not come ;so we had to walk
+h|네가 아프면, 너는 집에 있어야 한다.|if,sick,stay,home|you must/ {stay|be} {|at }home @if you are {sick|ill}
+h|나는 숙제를 해야 하지만, 졸리다.|do,homework,but,sleepy|I must/ do my homework ;but I am sleepy
+h|너는 건강해지고 싶으면, 채소를 먹어야 한다.|if,want,healthy,eat,vegetables|you must/ eat {|more |some }vegetables @if you want to {be|become|get|stay} healthy
+#? must not · should not · don't have to 중에서 쓸 것 (주어에 맞게)
+#- must not should do does have to
+#! must not 은 「~하면 안 된다」, should not 은 「~하지 않는 게 좋다」, don't have to 는 「~할 필요가 없다」예요. 뜻이 완전히 달라요.
+e|너는 뛰면 안 된다.||you mustnt/ run
+e|우리는 늦으면 안 된다.||we mustnt/ be late
+e|너는 거짓말하면 안 된다.|tell a lie|you mustnt/ {lie|tell a lie|tell lies}
+e|나는 오늘 학교에 갈 필요가 없다.|go,school,today|I do not have to go to school #today
+e|그는 일할 필요가 없다.||he does not have to work
+e|너는 울 필요가 없다.||you do not have to cry
+n|너는 수업 시간에 휴대전화를 쓰면 안 된다.|use,phone,in class|you mustnt/ use {your |a |the |}phone #in class
+n|그녀는 밤에 커피를 마시면 안 된다.|drink,coffee,at night|she mustnt/ drink coffee #at night
+n|우리는 여기에 쓰레기를 버리면 안 된다.|throw,trash,here|we mustnt/ throw {|away }{|the }trash here
+n|그는 그 책을 살 필요가 없다.|buy,book|he does not have to {buy|get} the book
+n|너는 나를 기다릴 필요가 없다.|wait for|you do not have to wait for me
+n|그들은 일요일에 일찍 일어날 필요가 없다.|get up,early,on Sunday|they do not have to {get|wake} up early #on {Sunday|Sundays}
+n|너는 그의 비밀을 말하면 안 된다.|tell,secret|you mustnt/ tell his {secret|secrets}
+n|우리가 그것을 지금 끝낼 필요는 없다.|finish,now|we do not have to finish it now
+h|길이 미끄럽기 때문에, 너는 빨리 운전하면 안 된다.|because,road,slippery,drive,fast|you mustnt/ drive {fast|quickly} @because the road is slippery|the road is slippery ;so you mustnt/ drive {fast|quickly}
+h|너는 요리할 필요는 없지만, 설거지를 해야 한다.|cook,but,wash,dishes|you do not have to cook ;but you must/ {wash|do} the dishes
+h|내일은 토요일이기 때문에, 나는 일찍 잘 필요가 없다.|because,tomorrow,Saturday,go to bed,early|I do not have to {go to bed|sleep|go to sleep} early @because {tomorrow is|it is} Saturday {|tomorrow}|tomorrow is Saturday ;so I do not have to {go to bed|sleep|go to sleep} early
+h|아기가 자고 있을 때, 너는 시끄럽게 노래하면 안 된다.|when,baby,sleep,sing,loudly|you mustnt/ sing {loudly|loud} @when the baby is {sleeping|asleep}
+#? will 또는 be going to 를 쓸 것
+#- will going
+#! 앞으로 할 일은 will + 동사원형, 또는 be going to + 동사원형으로 써요. be 는 S 에 맞게 am · are · is 를 써요.
+e|나는 너를 도와줄 것이다.||I will/am help you
+e|그녀는 내일 떠날 것이다.||she will/is leave #tomorrow
+e|우리는 축구를 할 것이다.||we will/are play soccer
+e|비가 올 것이다.|it,rain|it will/is rain
+e|그는 의사가 될 것이다.||he will/is {be|become} a doctor
+e|나는 새 신발을 살 것이다.||I will/am {buy|get} new shoes
+e|그들은 부산에 갈 것이다.||they will/are go to Busan
+e|나는 늦지 않을 것이다.||I {will|am} not {be|going to be} late|I will not be late|I am not going to be late
+n|Mina는 다음 주에 할머니를 방문할 것이다.|visit,grandmother,next week|Mina will/is {visit|see} her grandmother #next week
+n|너는 오늘 밤에 영화를 볼 거니?|watch,movie,tonight|{will you|are you going to} {watch|see} {a|the} movie tonight?
+n|우리는 이번 여름에 캠핑을 갈 것이다.|go camping,this summer|we will/are go camping #this summer
+n|나의 아빠는 내일 일하지 않으실 것이다.|dad,work,tomorrow|my dad will not work #tomorrow|my dad is not going to work #tomorrow
+n|그 기차는 곧 도착할 것이다.|train,arrive,soon|the train will/is arrive #soon
+n|너는 내일 무엇을 할 거니?|what,do,tomorrow|what {will you|are you going to} do tomorrow?
+n|나는 내 여동생을 위해 케이크를 만들 것이다.|make,cake,for,sister|I will/am {make|bake} a cake for my yb/ sister
+n|그녀는 그 파티에 오지 않을 것이다.|come,party|she will not {come|go} to the party|she is not going to {come|go} to the party
+n|나는 다음 달에 열두 살이 될 것이다.|twelve,years old,next month|I will/am {be|become|turn} twelve {years old|} #next month
+h|비가 오면, 우리는 집에 머물 것이다.|if,rain,stay,home|we will/are stay {|at }home @if it rains
+h|나는 그에게 전화할 것이지만, 그는 받지 않을 것이다.|call,but,answer|I will/am call him ;but he will not answer {|it|the phone|me}|I will/am call him ;but he is not going to answer {|it|the phone|me}
+h|나는 커서, 우주에 갈 것이다.|when,grow up,go,to space|I will/am go {to|into} space @when I grow up
+h|내일 눈이 올 것이기 때문에, 우리는 눈사람을 만들 것이다.|because,snow,tomorrow,make,snowman|we will/are make a snowman @because it will/is snow tomorrow|it will/is snow #tomorrow ;so we will/are make a snowman
+#? can 또는 may 를 쓸 것
+#- can may could be able
+#! can 은 「~할 수 있다」, may 는 「~해도 된다 · ~일지도 모른다」예요. 부탁하거나 허락을 물을 때는 can · may 를 맨 앞에 써요.
+e|나는 수영할 수 있다.||I can swim|I am able to swim
+e|그녀는 피아노를 칠 수 있다.||she can play the piano|she is able to play the piano
+e|너는 지금 가도 된다.|go,now|you may/ {go|leave} now
+e|너는 나를 도와줄 수 있니?||can you help me?|could you help me?|are you able to help me?
+e|제가 이 책을 읽어도 되나요?|read,this,book|mayq/ I read this book?
+e|그들은 빨리 달릴 수 있다.||they can run {fast|quickly}|they are able to run {fast|quickly}
+e|그는 운전할 수 없다.||he can not drive|he is not able to drive
+e|제가 들어가도 되나요?|come in|mayq/ I {come in|go in|enter}?
+e|새들은 날 수 있다.||{the |}birds can fly|{the |}birds are able to fly
+n|그 아기는 아직 걸을 수 없다.|baby,walk,yet|the baby can not {walk yet|yet walk}|the baby is not able to walk yet
+n|너는 내 컴퓨터를 써도 된다.|use,computer|you may/ use my computer
+n|그는 아플지도 모른다.|may,sick|he might/ be {sick|ill}
+n|제가 창문을 열어도 되나요?|open,window|mayq/ I open the window?
+n|나의 할아버지는 영어를 잘 말하실 수 있다.|grandfather,speak,English,well|my grandfather can speak English well|my grandfather is able to speak English well
+n|내일 비가 올지도 모른다.|it,may,rain,tomorrow|it might/ rain #tomorrow
+n|너는 여기에서 사진을 찍으면 안 된다.|take,pictures,here,may|you {may|can} not take {pictures|a picture|photos|a photo} here|you {must|should} not take {pictures|a picture|photos|a photo} here
+n|너는 저 산을 볼 수 있니?||can you see that mountain?|are you able to see that mountain?
+n|우리는 그 문제를 풀 수 있다.|solve,problem|we can solve the {problem|question}|we are able to solve the {problem|question}
+n|그녀는 우리 선생님일지도 모른다.|may,teacher|she might/ be {our|my} teacher
+h|너는 숙제를 끝낸 후에, 놀아도 된다.|after,finish,homework,play|you may/ play @after you {finish|finished|have finished} your homework
+h|나는 수영할 수 없지만, 빨리 달릴 수 있다.|swim,but,run,fast|I can not swim ;but I can run {fast|quickly}|I can not swim but can run {fast|quickly}
+h|네가 원하면, 너는 이 케이크를 먹어도 된다.|if,want,eat,this,cake|you may/ {eat|have} this cake @if you want {|to}
+h|그는 바쁘기 때문에, 오지 않을지도 모른다.|because,busy,come,may|he might/ not come @because he is busy|he is busy ;so he might/ not come
+#? 알맞은 조동사(must · have to · should · will · can · may)를 골라 쓸 것
+#- must have should will can may not has
+#! 우리말 끝을 잘 보세요. 「~해야 한다 · ~할 것이다 · ~할 수 있다 · ~해도 된다」마다 조동사가 달라요. 조동사 뒤는 언제나 동사원형이에요.
+e|나는 너를 기억할 것이다.||I will/am remember you
+e|너는 네 방을 청소해야 한다.||you must/ clean your room
+e|그는 기타를 칠 수 있다.||he can play the guitar|he is able to play the guitar
+e|너는 이 물을 마셔도 된다.||you may/ drink this water
+e|우리는 조용히 해야 한다.|quiet|we must/ be quiet
+e|그녀는 나에게 전화할 것이다.||she will/is call me
+e|너는 요리할 수 있니?||can you cook?|are you able to cook?
+e|그는 숙제를 해야 한다.||he musts/ do his homework
+e|우리는 이길 수 있다.||we can win|we are able to win
+e|나는 내일 너를 만날 것이다.|meet,tomorrow|I will/am {meet|see} you #tomorrow
+e|너는 여기에 앉아도 된다.|sit,here|you may/ sit here
+e|제가 물을 마셔도 되나요?|drink,water|mayq/ I {drink|have} {some |}water?
+e|그것은 사실일지도 모른다.|it,may,true|it might/ be true
+e|그 소년은 자전거를 탈 수 있다.||the boy can ride {a|the} bike|the boy is able to ride {a|the} bike
+e|우리는 규칙을 지켜야 한다.|follow,rules|we must/ {follow|keep} {the |our |}rules
+e|너는 그것을 만지면 안 된다.|touch|you {must not|should not|can not|may not} touch {it|that}
+e|나는 내일 수영할 것이다.||I will/am swim #tomorrow
+e|나의 엄마는 운전할 수 있다.||my {mom|mother} can drive|my {mom|mother} is able to drive
+e|너는 네 부모님을 도와야 한다.||you must/ help your parents
+n|너는 음식을 먹기 전에 손을 씻어야 한다.|before,eat,wash,hands|you must/ wash {your |}hands @before you eat {|food}|you must/ wash {your |}hands before eating {|food}|before eating {|food}, you must/ wash {your |}hands
+n|그는 다음 주에 시험을 볼 것이다.|take,test,next week|he will/is {take|have} {a|the} test #next week
+n|나의 여동생은 혼자 신발을 신을 수 있다.|sister,put on,shoes,alone|my yb/ sister can put on {her |}shoes {alone|by herself}|my yb/ sister can put {her |}shoes on {alone|by herself}
+n|우리는 언제 떠나야 하니?|when,leave|when {should|must} we leave?|when do we have to leave?
+n|너는 내 우산을 가져가도 된다.|take,umbrella|you may/ {take|borrow} my umbrella
+n|그들은 우리와 함께 가지 않을 것이다.|go,with us|they will not {go|come} with us|they are not going to {go|come} with us
+n|나는 이 상자를 들 수 없다.|lift,box|I can not {lift|carry|hold} this box|I am not able to {lift|carry|hold} this box
+n|그녀는 매일 피아노를 연습해야 한다.|practice,piano,every day|she musts/ practice {|playing }the piano #{every day|each day}
+n|누가 이 문을 열 수 있니?|who,open,door|who can open this door?|who is able to open this door?
+n|나는 오늘 밤에 별을 볼 것이다.|look at,stars,tonight|I will/am {look at|see|watch} {the |}stars #tonight
+n|너는 네 개를 산책시켜야 하니?|walk,dog|do you have to walk your dog?|{must|should} you walk your dog?
+n|아이들은 밤에 혼자 나가면 안 된다.|children,go out,alone,at night|{the |}children mustnt/ go out alone #at night
+n|나의 삼촌은 네 자전거를 고칠 수 있다.|uncle,fix,bike|my uncle can {fix|repair} your bike|my uncle is able to {fix|repair} your bike
+n|그 가게는 닫혀 있을지도 모른다.|store,may,closed|the {store|shop} might/ be closed
+n|우리는 표를 살 필요가 없다.|buy,tickets|we do not have to {buy|get} {the |}{tickets|a ticket|the ticket}
+n|나는 너의 이름을 잊지 않을 것이다.|forget,name|I will not forget your name|I am not going to forget your name
+n|너는 몇 개의 언어를 말할 수 있니?|how many,languages,speak|how many languages can you speak?|how many languages are you able to speak?
+n|그는 어제 늦게까지 일해야 했다.|work,late,yesterday|he had to work {late|until late} #yesterday
+n|제가 당신의 펜을 빌려도 되나요?|borrow,pen|mayq/ I {borrow|use} your pen?
+n|그 새는 날개가 부러져서 날 수 없다.|bird,fly,because,wing,broken|the bird can not fly @because its {wing is|wings are} broken|its {wing is|wings are} broken ;so the bird can not fly|the bird can not fly @because it has {a broken wing|broken wings}
+n|나는 매일 책을 읽을 것이다.|read,books,every day|I will/am read {books|a book|a} #{every day|each day}
+n|너는 그에게 사실을 말해야 한다.|tell,truth|you must/ tell him the truth|you must/ tell the truth to him
+n|우리는 창문을 닫아야 하니?|close,window|do we have to {close|shut} the {window|windows}?|{should|must} we {close|shut} the {window|windows}?
+n|그녀는 우리를 볼 수 없었다.|can,see|she could not see us|she was not able to see us
+h|비가 그치면, 우리는 밖에서 놀 수 있다.|if,rain,stop,play,outside|we can play outside @if {the rain|it} stops {|raining}|we {can|will be able to} play outside @if the rain stops
+h|너는 피곤하면, 쉬어야 한다.|if,tired,rest|you must/ {rest|take a rest|get some rest|get rest} @if you are tired
+h|나는 돈이 없기 때문에, 그것을 살 수 없다.|because,have,money,buy|I can not {buy|get} it @because I {have no|do not have} money|I {have no|do not have} money ;so I can not {buy|get} it
+h|그는 늦게 일어났기 때문에, 뛰어야 했다.|because,get up,late,run|he had to run @because he {got|woke} up late|he {got|woke} up late ;so he had to run
+h|나는 너를 도울 수 있지만, 너는 먼저 노력해야 한다.|help,but,try,first|I can help you ;but you must/ try first|I can help you ;but first you must/ try
+h|네가 집에 오면, 나는 저녁을 요리할 것이다.|when,come home,cook,dinner|I will/am {cook|make} dinner @when you {come|get} home
+h|너는 게임을 해도 되지만, 늦게 자면 안 된다.|play,games,but,go to bed,late|you may/ play {games|a game|the game} ;but you {must not|should not} {go to bed|sleep|go to sleep} late
+n|너는 이 의자에 앉으면 안 된다.|sit on,chair|you {must not|should not|can not|may not} sit {on|in} this chair
+n|나의 친구는 다음 달에 이사할 것이다.|friend,move,next month|my friend will/is move #next month
+n|너는 한국 음식을 요리할 수 있니?|cook,Korean food|can you {cook|make} Korean food?|are you able to {cook|make} Korean food?
+n|우리는 내일까지 이것을 끝내야 한다.|finish,by tomorrow|we must/ finish this by tomorrow
+n|그는 너의 편지를 읽을 것이다.|read,letter|he will/is read your letter
+n|나는 그 소리를 들을 수 없었다.|can,hear,sound|I could not hear the {sound|noise}|I was not able to hear the {sound|noise}
+n|그들은 지금 자고 있을지도 모른다.|may,sleep,now|they might/ be {sleeping|asleep} now
+n|너는 따뜻한 옷을 입어야 한다.|wear,warm clothes|you must/ {wear|put on} warm clothes
+n|그녀는 오늘 저녁을 요리할 필요가 없다.|cook,dinner,today|she does not have to {cook|make} dinner #today
+n|너는 언제 돌아올 거니?|when,come back|when {will you|are you going to} {come|be} back?
+n|나는 이 문제를 혼자 풀 수 있다.|solve,problem,alone|I can solve this {problem|question} {alone|by myself}|I am able to solve this {problem|question} {alone|by myself}
+h|네가 나를 도와주면, 우리는 그것을 빨리 끝낼 수 있다.|if,help,finish,quickly|we can finish it {quickly|fast} @if you help me
+h|그녀는 아팠기 때문에, 학교에 갈 수 없었다.|because,sick,can,go,school|she could not go to school @because she was {sick|ill}|she was not able to go to school @because she was {sick|ill}|she was {sick|ill} ;so she could not go to school|she was {sick|ill} ;so she was not able to go to school
+h|너는 이 책을 읽을 필요는 없지만, 저 책은 읽어야 한다.|read,this book,but,that book|you do not have to read this book ;but you must/ read that {book|one}
+h|나는 숙제를 끝낸 후에, 친구들을 만날 것이다.|after,finish,homework,meet,friends|I will/am {meet|see} {my |}friends @after I {finish|have finished} my homework
+h|네가 도서관에 있을 때, 너는 크게 말하면 안 된다.|when,library,talk,loudly|you mustnt/ {talk|speak} {loudly|loud} @when you are {in|at} {the|a} library
+h|길을 건너기 전에, 우리는 양쪽을 봐야 한다.|before,cross,street,look,both ways|we must/ look both ways @before we cross the {street|road}|we must/ look both ways before crossing the {street|road}|before crossing the {street|road}, we must/ look both ways
+h|나의 형은 운전할 수 있지만, 나는 할 수 없다.|brother,drive,but|my ob/ brother can drive ;but I can not {|drive}|my ob/ brother is able to drive ;but I am not {|able to drive|able to}
