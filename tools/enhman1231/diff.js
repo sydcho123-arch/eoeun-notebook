@@ -1,0 +1,3 @@
+/* 12-31 선생님: 강화 창에 「지금 → 강화하면」 숫자로 보이기 */
+function enhDiff(id,nx){var d=CH.ITEMDB[id],t=d&&ENH[d.slot];if(!t)return'';var n=nx-1,f=function(k,x){return Math.round(((d[k]||0)+t[k][x])*10)/10+(ENHPCT[k]?'%':'')},o='+'+nx+'강: '+Object.keys(t).map(function(k){return ENHNM[k]+' '+f(k,n)+' → <b class="up">'+f(k,nx)+'</b>'}).join(' · ');
+ try{if(d.ex&&(nx===3||nx===5)){var m0=n>=3?1.5:1,m1=nx===5?2:1.5,cl=function(x){return x.replace(' (방패 들 때)','')},a=fxList(d,m0).map(cl).join(', '),b=fxList(d,m1).map(cl).join(', ');if(a!==b)o+='<span class="exl">✨ '+(CH.fxOn(id)?'부여 효과: '+a+' → <b class="up">'+b+'</b>':'효과를 부여하면: '+a+' → <b class="up">'+b+'</b>')+'</span>'}}catch(_){}return o}
