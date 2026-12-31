@@ -1,4 +1,4 @@
-src=open('/home/claude/vo/tv.py').read().split('with sync_playwright')[0];exec(src)
+src=open('/home/claude/vo/tv.py').read().split('\nwith sync_playwright')[0];exec(src)
 with sync_playwright() as p:
   g=mk(p,port,'/home/claude/vo/VT/h2a');g.goto(g.U);g.wait_for_timeout(9000);OFF(g);g.evaluate(SEED.replace('정시윤','시험이'));g.goto(g.U);g.wait_for_timeout(9000);OFF(g)
   H="()=>{document.querySelectorAll('#chT,.chtoast,.cht,#chToast').forEach(e=>e.remove());[...document.body.children].forEach(e=>{if(getComputedStyle(e).position==='fixed'&&/기록 코드/.test(e.textContent)&&e.id!=='qz')e.style.display='none'})}"
