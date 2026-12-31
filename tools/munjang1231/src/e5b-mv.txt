@@ -125,7 +125,7 @@ n|그녀는 매일 피아노를 연습해야 한다.|practice,piano,every day|sh
 n|누가 이 문을 열 수 있니?|who,open,door|who can open this door?|who is able to open this door?
 n|나는 오늘 밤에 별을 볼 것이다.|look at,stars,tonight|I will/am {look at|see|watch} {the |}stars #tonight
 n|너는 네 개를 산책시켜야 하니?|walk,dog|do you have to walk your dog?|{must|should} you walk your dog?
-n|아이들은 밤에 혼자 나가면 안 된다.|children,go out,alone,at night|{the |}children mustnt/ go out alone #at night
+n|아이들은 밤에 혼자 나가면 안 된다.|children,go out,alone,at night|{the |}children {must not|should not|can not|may not} go out alone #at night
 n|나의 삼촌은 네 자전거를 고칠 수 있다.|uncle,fix,bike|my uncle can {fix|repair} your bike|my uncle is able to {fix|repair} your bike
 n|그 가게는 닫혀 있을지도 모른다.|store,may,closed|the {store|shop} might/ be closed
 n|우리는 표를 살 필요가 없다.|buy,tickets|we do not have to {buy|get} {the |}{tickets|a ticket|the ticket}
@@ -144,7 +144,7 @@ h|나는 돈이 없기 때문에, 그것을 살 수 없다.|because,have,money,b
 h|그는 늦게 일어났기 때문에, 뛰어야 했다.|because,get up,late,run|he had to run @because he {got|woke} up late|he {got|woke} up late ;so he had to run
 h|나는 너를 도울 수 있지만, 너는 먼저 노력해야 한다.|help,but,try,first|I can help you ;but you must/ try first|I can help you ;but first you must/ try
 h|네가 집에 오면, 나는 저녁을 요리할 것이다.|when,come home,cook,dinner|I will/am {cook|make} dinner @when you {come|get} home
-h|너는 게임을 해도 되지만, 늦게 자면 안 된다.|play,games,but,go to bed,late|you may/ play {games|a game|the game} ;but you {must not|should not} {go to bed|sleep|go to sleep} late
+h|너는 게임을 해도 되지만, 늦게 자면 안 된다.|play,games,but,go to bed,late|you may/ play {games|a game|the game} ;but you {must not|should not|can not|may not} {go to bed|sleep|go to sleep} late
 n|너는 이 의자에 앉으면 안 된다.|sit on,chair|you {must not|should not|can not|may not} sit {on|in} this chair
 n|나의 친구는 다음 달에 이사할 것이다.|friend,move,next month|my friend will/is move #next month
 n|너는 한국 음식을 요리할 수 있니?|cook,Korean food|can you {cook|make} Korean food?|are you able to {cook|make} Korean food?
@@ -160,6 +160,6 @@ h|네가 나를 도와주면, 우리는 그것을 빨리 끝낼 수 있다.|if,h
 h|그녀는 아팠기 때문에, 학교에 갈 수 없었다.|because,sick,can,go,school|she could not go to school @because she was {sick|ill}|she was not able to go to school @because she was {sick|ill}|she was {sick|ill} ;so she could not go to school|she was {sick|ill} ;so she was not able to go to school
 h|너는 이 책을 읽을 필요는 없지만, 저 책은 읽어야 한다.|read,this book,but,that book|you do not have to read this book ;but you must/ read that {book|one}
 h|나는 숙제를 끝낸 후에, 친구들을 만날 것이다.|after,finish,homework,meet,friends|I will/am {meet|see} {my |}friends @after I {finish|have finished} my homework
-h|네가 도서관에 있을 때, 너는 크게 말하면 안 된다.|when,library,talk,loudly|you mustnt/ {talk|speak} {loudly|loud} @when you are {in|at} {the|a} library
+h|네가 도서관에 있을 때, 너는 크게 말하면 안 된다.|when,library,talk,loudly|you {must not|should not|can not|may not} {talk|speak} {loudly|loud} @when you are {in|at} {the|a} library
 h|길을 건너기 전에, 우리는 양쪽을 봐야 한다.|before,cross,street,look,both ways|we must/ look both ways @before we cross the {street|road}|we must/ look both ways before crossing the {street|road}|before crossing the {street|road}, we must/ look both ways
 h|나의 형은 운전할 수 있지만, 나는 할 수 없다.|brother,drive,but|my ob/ brother can drive ;but I can not {|drive}|my ob/ brother is able to drive ;but I am not {|able to drive|able to}

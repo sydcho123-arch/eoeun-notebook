@@ -121,7 +121,7 @@ n|나는 네가 어제 말한 것에 동의한다.|agree with,say,yesterday|I ag
 n|그녀는 자신이 가진 것에 만족한다.|happy with,have|she is {happy|satisfied} with what she has
 n|우리가 아는 것은 많지 않다.|know,much|what we know is not {much|a lot}
 n|나의 엄마가 요리한 것은 항상 맛있다.|mom,cook,always,delicious|what my mom {cooks|makes} is always delicious
-h|내가 원하는 것은 비싸지 않지만, 찾기가 어렵다.|want,expensive,difficult,find|what I want is not expensive ;but it is {difficult|hard} to find {|it}|what I want is not expensive but {|it }is {difficult|hard} to find
+h|내가 원하는 것은 비싸지 않지만, 찾기가 어렵다.|want,expensive,difficult,find|what I want is not expensive ;but it is {difficult|hard} to find {|it}|what I want is not expensive but is {difficult|hard} to find
 h|네가 한 것은 작아 보일 수도 있지만, 많은 사람들을 도왔다.|do,may,look small,help,many people|what you did {may|might} look small ;but it helped {many|a lot of|lots of} people|what you did {may|might} look small but helped {many|a lot of|lots of} people
 h|네가 어제 배운 것을 잊어버렸다면, 네 선생님께 물어봐라.|if,forget,learn,yesterday,ask|ask your teacher @if you {forgot|have forgotten} what you learned yesterday
 h|그가 말한 것은 사실이었기 때문에, 아무도 화내지 않았다.|because,say,true,nobody,angry|{nobody|no one} {was|got} angry @because what he said was true|what he said was true ;so {nobody|no one} {was|got} angry

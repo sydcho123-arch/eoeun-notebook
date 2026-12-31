@@ -6,7 +6,7 @@ e|이 책은 저 책보다 두껍다.|this book,thick,that book|this book is thi
 e|나의 개는 너의 개보다 크다.|dog,big,your|my dog is {bigger|larger} than {your dog|yours|your dog is}
 e|그는 나보다 빠르다.|fast|he is faster than {me|I am|I}
 e|오늘은 어제보다 춥다.|today,cold,yesterday|today is colder than yesterday|it is colder today than yesterday
-e|그녀는 언니보다 어리다.|young,sister|she is younger than her ob/ sister {|is}
+e|그녀는 나보다 어리다.|young|she is younger than {me|I am|I}
 e|Tom은 Ben보다 힘이 세다.|strong|Tom is stronger than Ben {|is}
 e|이 가방은 저 가방보다 무겁다.|this bag,heavy,that bag|this bag is heavier than that {bag|one}
 e|기차는 버스보다 빠르다.|trains,fast,buses|trains are faster than buses|{a|the} train is faster than {a|the} bus
