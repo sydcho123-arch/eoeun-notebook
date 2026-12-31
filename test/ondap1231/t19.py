@@ -1,0 +1,15 @@
+src=open('/home/claude/o1231/t1.py').read().split('with sync_playwright')[0];exec(src)
+with sync_playwright() as p:
+  g=mk(p,port,'/home/claude/o1231/T/'+c);load(g);g.evaluate(SEED.replace('정시윤','시험이'));load(g,5000)
+  st=lambda:g.evaluate("()=>{const s=__CHX.st(),q=s.q||{},a=(__ev('hasArch()')?__ev('ARC()'):null);return {lv:s.lv.lv,g:s.lv.g,cr:s.pt,un20:!!(s.lv.un||{})[20],key20:!!(s.lv.keys||{})[20],arch:a&&[a.lv,a.g]}}")
+  g.evaluate("()=>{const s=__CHX.st();s.lv.lv=19;s.lv.g=90;s.lv.un={10:1};s.lv.keys={10:1};s.lv.b10={app:0,nb:0,sv:0};s.lv.tot={app:90000,nb:90000,sv:300};__CHX.sv()}")
+  try: ev(g,"(function(){archJoin('아저씨');var a=ARC();a.lv=19;a.g=90;X.sv()})()")
+  except Exception as e: print('궁수',str(e)[:80])
+  print(c,'처음',st())
+  ids=E2(g,"SETS.map(S=>S.id)")
+  for i in ids[:14]:
+    E2(g,"openQz(SETS.filter(S=>S.id==='%s')[0])"%i);play(g,20);E2(g,"closeRaw()")
+  print('  퀴즈 14세트 만점 뒤',st())
+  print('  조건',g.evaluate("()=>__chLv.conds(20).map(x=>[x.t.slice(0,14),x.ok!=null?x.ok:x.v>=1])"))
+  g.evaluate("()=>{try{__chLv.open(20)}catch(e){}}");g.wait_for_timeout(600);print('  떠나기 눌러 봄',st())
+  load(g,5000);print('  껐다 켠 뒤',st(),g.er[:2]);g.b.close()
