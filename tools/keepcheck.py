@@ -22,6 +22,8 @@ KEEP = [  # (반 목록, 파일, 있어야 하는 글자, 설명)
  (ALL, 'game.js', 'window.__pzNo=lock', '12-30 석상 소문 뒤 축제 광장 못 감'),
  (['m1a', 'e6b'], 'sets.js', 'function mkShow(it,h,r,nx)', '12-31 문장 만들기(문법마다 150문제)'),
  (STU, 'sets.js', 'function onCommit(S)', '12-31 오답노트(틀린 문제 200개부터 섹터)'),
+ (STU, 'game.js', "LVH.open=function(n){if(n>=20){try{X.toast('🔒 다음 이야기는 준비 중", '🔴 Lv.20 잠금 — 선생님이 풀라고 할 때까지 절대 지우지 말 것 (12-31 다시 확인)'),
+ (STU, 'game.js', 'function gcap(l){return l.lv===19?100:150}', '12-31 레벨 19 게이지 100 고정'),
  (STU, 'game.js', '12-31 오답노트 스킬 포인트', '12-31 오답노트 스킬 포인트 섹터 3까지'),
  (['m1a'], 'sets.js', 'gift1230out', '12-30 정시윤 광장에서 꺼내기'),
  (['m1a'], 'sets.js', 'gift1224ap', '12-24 중1A 정시윤 크라운 200·행동력 6'),
@@ -76,6 +78,8 @@ KEEP = [  # (반 목록, 파일, 있어야 하는 글자, 설명)
  (['e6a'], 'data.js', '"title":"<m.v>"', '12-22 초6A <m.v> 필기장'),
  (['e6a'], 'sets.js', 'e6a-1222-17', '12-22 초6A 문제 145문항'),
 ]
+# 🔴 학생 반에 있으면 안 되는 글자 (12-31 선생님: 단어 문제는 레벨 20~29가 다 끝날 때까지 아이들이 못 보게)
+BAN = [(STU, k, '단어 문제 — 선생님이 열라고 할 때까지 학생 반 금지') for k in ('VOCAB31', 'zg-vo', 'zv-')]
 def main():
     if len(sys.argv) != 3 or sys.argv[1] not in ALL: sys.exit('쓰는 법: keepcheck.py <반> <폴더>')
     c, d = sys.argv[1:]; bad = skip = 0; T = {}
@@ -88,6 +92,10 @@ def main():
         nz = lambda x: x.replace('": ', '":').replace(', "', ',"')  # 12-28 자동 갱신은 띄어쓰기를 넣어 저장함
         if key in t or (f == 'data.js' and nz(key) in nz(t)): print(f'  있음   {f}: {why}')
         else: print(f'  ✗ 없음 {f}: {why}'); bad += 1
+    for who, k, why in BAN:
+        if c not in who: continue
+        for p in os.listdir(d):
+            if p.endswith(('.js', '.html')) and k in open(os.path.join(d, p), encoding='utf-8', errors='ignore').read(): print(f'  ✗ 금지 {p}: {k} {why}'); bad += 1
     if len(T) == 0: print('올릴 폴더에 볼 파일이 없음'); sys.exit(2)
     print(f'{c}: ' + ('올리기 금지 — 최신판을 다시 받아 그 위에 고칠 것' if bad else '통과') + (f' (안 본 것 {skip}개)' if skip else ''))
     sys.exit(1 if bad else 0)
