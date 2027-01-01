@@ -5,6 +5,7 @@
 #   올릴 파일만 있어도 된다. 없는 파일은 「안 봄」으로 표시한다.
 #   2027-01-01부터 모든 반: 앱 본체(옛 index.html)는 play.html. index.html 은 가로로 돌려 주는 얇은 틀 — 고치거나 옛 index.html 로 덮지 말 것
 #   고2A(h2a)는 play.html 하나에 게임이 다 들어 있다.
+#   판 번호와 바뀐 내용은 이 저장소의 「판기록.md」. 올린 대화가 KEEP 과 판기록에 직접 적는다(선생님이 옮기지 않으시게, 2027-01-02)
 # 새로 고친 것이 있으면 KEEP에 한 줄을 더한다. 일부러 없앤 것이면 그 줄을 지우고 문서에 적는다.
 import sys, os
 STU = ['e5a', 'e5b', 'e6a', 'e6b', 'm1a', 'm1b', 'm1c']
@@ -20,6 +21,13 @@ KEEP = [  # (반 목록, 파일, 있어야 하는 글자, 설명)
  (ALL, 'play.html', 'window.__SH=P', '01-01 전체화면·우편함을 틀에 부탁'),
  (ALL, 'play.html', 'id="wide39"', '01-01 가로용 창 모양'),
  (ALL, 'play.html', 'mnturn', '01-01 세로·가로 바꾸기 단추'),
+ (ALL, 'play.html', '.sgskip{display:none!important}', '01-01 22:13 모든 씬 건너뛰기 없음'),
+ (ALL, 'play.html', '/* mnturn2 01-01', '01-01 23:43 메뉴 「세로로 하기」 단추를 눈에 잘 띄게'),
+ (ALL, 'play.html', "'세로로 하기':'가로로 하기'", '01-01 23:43 「세로로 하기」 글씨'),
+ (ALL, 'play.html', "if(!c._ox)c._ox=", '01-02 00:08 돌린 화면에서 스킬 트리·전투 기술 목록·순서표 밀기'),
+ (['h2a'], 'play.html', "EPMUS='f:danbi'", '01-01 23:43 고2A 마지막 장면 음악'),
+ (['h2a'], 'play.html', 'html body .epi .epimg img{', '01-01 23:43 고2A 가로에서 사진 아래 글 안 잘림'),
+ (['h2a'], 'play.html', 'function card(p){', '01-02 00:23 고2A 장면 사이 이름 화면'),
  (ALL, 'index.html', '#vgeq .evi i.emo', '12-22 창고 빈칸 아이템 그림·등급표 위치'),
  (ALL, 'game.js', 'T(Math.round(c0),Math.round(c0)).h=2;', '12-22 고대 골렘전 가운데 3층 칸'),
  (ALL, 'game.js', 'T(7,7).h=2;/* 12-22 20:39', '12-22 이끼 낀 유적 가운데 3층 칸'),
