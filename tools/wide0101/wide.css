@@ -35,3 +35,7 @@ body:has(.vgscr.on .vgmenu:not([hidden])) :is(.vgjoy,.vgjump){visibility:hidden!
 /* 설명서 */
 html body .mnbook .mnw{width:min(740px,96vw)!important;max-width:none!important;height:96vh;max-height:96vh!important}html body .mnbook .mnhd{padding-top:5px!important;padding-bottom:5px!important}html body .mnbook .mnft{padding-top:5px!important;padding-bottom:5px!important}html body .mnbook .mnchd{display:grid;grid-template-columns:290px minmax(0,1fr);column-gap:16px;align-items:start}html body .mnbook .mnchd>.mna{grid-column:1;grid-row:1/12}html body .mnbook .mnchd>:not(.mna){grid-column:2}
 }
+/* mnturn2 01-01 23:35 선생님 「세로로 하기 버튼」: 눈에 잘 띄는 파란 단추 */
+@media (orientation:portrait){html body .vgscr .vgmenu .mngrid>.mnturn{grid-column:1/-1}}
+html body .vgscr .vgmenu .mngrid>.mnturn{background:linear-gradient(#5fa8ef,#2f6fc4)!important;color:#fff!important;border-color:#24589c!important;text-shadow:0 1px 2px #0006}
+@media (orientation:landscape) and (max-height:520px){html body .vgscr .vgmenu .mngrid>.mnturn{order:8;min-height:42px;font-size:16px!important}html body .vgscr .vgmenu .mngrid>.mnturn b{font-size:15px}}

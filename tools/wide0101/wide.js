@@ -3,7 +3,7 @@
 function vis(e){if(!e)return false;var c=getComputedStyle(e);return c.display!=='none'&&c.visibility!=='hidden'}
 function game(){return !!(D.querySelector('.vgscr.on,.warb,.epi,#zcov,#zcov2,.bcover')||vis(D.getElementById('mono'))||vis(D.getElementById('chRoom'))||vis(D.getElementById('chEnter'))||D.querySelector('.gdrm'))}
 /* 메뉴에 「세로로 보기·가로로 보기」 단추 — game.js 는 그대로 두고 여기서 넣음 */
-function btn(){var f=D.querySelectorAll('.vgmenu .mnfs');for(var i=0;i<f.length;i++){var m=f[i].parentNode;if(m.querySelector('.mnturn'))continue;var b=D.createElement('button');b.type='button';b.className='mnturn';b.innerHTML='🔄<b>'+(P.wide()?'세로로 보기':'가로로 보기')+'</b>';f[i].after(b)}}
+function btn(){var f=D.querySelectorAll('.vgmenu .mnfs');for(var i=0;i<f.length;i++){var m=f[i].parentNode;if(m.querySelector('.mnturn'))continue;var b=D.createElement('button');b.type='button';b.className='mnturn';b.innerHTML='🔄<b>'+(P.wide()?'세로로 하기':'가로로 하기')+'</b>';f[i].after(b)}}
 /* 메뉴 단추 수에 맞춰 빈칸 없이 */
 function fitm(){var g=D.querySelectorAll('.vgscr.on .vgmenu:not([hidden]) .mngrid');for(var i=0;i<g.length;i++){var L=[].filter.call(g[i].children,function(b){return !/mnexit|mnfs|mnturn/.test(b.className)&&getComputedStyle(b).display!=='none'}),n=L.length,per=(n===4||n>6)?4:n<3?n||1:3,r=n%per;L.forEach(function(b,k){b.style.setProperty('--sp',r&&k>=n-r?12/r:12/per)})}}
 D.addEventListener('click',function(){setTimeout(fitm,0);setTimeout(fitm,60)},true);
