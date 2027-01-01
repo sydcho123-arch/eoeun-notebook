@@ -14,6 +14,11 @@ KEEP = [  # (반 목록, 파일, 있어야 하는 글자, 설명)
  (ALL, 'game.js', 'function sgHat(', '12-31 모자 쓴 아저씨를 마을 식당과 같은 모습으로'),
  (ALL, 'game.js', 'function enhCost(id,n){return ENHGC', '12-31 20:28 장비별 강화 비용 · 4강 1.5배 · 4·5강 수치 내림'),
  (ALL, 'game.js', '강화하는 방법과 비용', '12-31 설명서 강화 3쪽'),
+ (['h2a'], '!index.html', 'rotate(90deg)', '01-01 가로 틀'),
+ (['h2a'], '!index.html', "fr.src='play.html'", '01-01 틀이 본체를 엶'),
+ (['h2a'], 'play.html', 'window.__SH=P', '01-01 전체화면·우편함을 틀에 부탁'),
+ (['h2a'], 'play.html', 'id="wide39"', '01-01 가로용 창 모양'),
+ (['h2a'], 'play.html', 'mnturn', '01-01 세로·가로 바꾸기 단추'),
  (ALL, 'index.html', '#vgeq .evi i.emo', '12-22 창고 빈칸 아이템 그림·등급표 위치'),
  (ALL, 'game.js', 'T(Math.round(c0),Math.round(c0)).h=2;', '12-22 고대 골렘전 가운데 3층 칸'),
  (ALL, 'game.js', 'T(7,7).h=2;/* 12-22 20:39', '12-22 이끼 낀 유적 가운데 3층 칸'),
@@ -92,7 +97,9 @@ def main():
     c, d = sys.argv[1:]; bad = skip = 0; T = {}
     for who, f, key, why in KEEP:
         if c not in who: continue
-        f = 'index.html' if c == 'h2a' else f
+        if f[:1] == '!': f = f[1:]
+        elif os.path.exists(os.path.join(d, 'play.html')) and (c == 'h2a' or f == 'index.html'): f = 'play.html'  # 2027-01-01: 게임 본체가 play.html, index.html 은 가로 틀
+        else: f = 'index.html' if c == 'h2a' else f
         p = os.path.join(d, f)
         if not os.path.exists(p): print(f'  안 봄  {f}: {why}'); skip += 1; continue
         t = T.setdefault(p, open(p, encoding='utf-8').read())
