@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 # 올리기 전 「섞임 검사」 — 다른 대화에서 고친 것이 지워지지 않았는지 본다 (2026-12-22 선생님)
 # 쓰는 법: python3 keepcheck.py <반> <올릴 폴더>
-#   반: h2a e5a e5b e6a e6b m1a m1b m1c  (m2 중2반은 2026-12-29 종강·제외)   폴더: index.html game.js sets.js data.js 가 있는 곳
+#   반: h2a e5a e5b e6a e6b m1a m1b m1c  (m2 중2반은 2026-12-29 종강·제외)   폴더: index.html play.html game.js sets.js data.js 가 있는 곳
 #   올릴 파일만 있어도 된다. 없는 파일은 「안 봄」으로 표시한다.
-#   고2A(h2a)는 index.html 하나에 게임이 다 들어 있다.
+#   2027-01-01부터 모든 반: 앱 본체(옛 index.html)는 play.html. index.html 은 가로로 돌려 주는 얇은 틀 — 고치거나 옛 index.html 로 덮지 말 것
+#   고2A(h2a)는 play.html 하나에 게임이 다 들어 있다.
 # 새로 고친 것이 있으면 KEEP에 한 줄을 더한다. 일부러 없앤 것이면 그 줄을 지우고 문서에 적는다.
 import sys, os
 STU = ['e5a', 'e5b', 'e6a', 'e6b', 'm1a', 'm1b', 'm1c']
@@ -14,11 +15,11 @@ KEEP = [  # (반 목록, 파일, 있어야 하는 글자, 설명)
  (ALL, 'game.js', 'function sgHat(', '12-31 모자 쓴 아저씨를 마을 식당과 같은 모습으로'),
  (ALL, 'game.js', 'function enhCost(id,n){return ENHGC', '12-31 20:28 장비별 강화 비용 · 4강 1.5배 · 4·5강 수치 내림'),
  (ALL, 'game.js', '강화하는 방법과 비용', '12-31 설명서 강화 3쪽'),
- (['h2a'], '!index.html', 'rotate(90deg)', '01-01 가로 틀'),
- (['h2a'], '!index.html', "fr.src='play.html'", '01-01 틀이 본체를 엶'),
- (['h2a'], 'play.html', 'window.__SH=P', '01-01 전체화면·우편함을 틀에 부탁'),
- (['h2a'], 'play.html', 'id="wide39"', '01-01 가로용 창 모양'),
- (['h2a'], 'play.html', 'mnturn', '01-01 세로·가로 바꾸기 단추'),
+ (ALL, '!index.html', 'rotate(90deg)', '01-01 가로 틀'),
+ (ALL, '!index.html', "fr.src='play.html'", '01-01 틀이 본체를 엶'),
+ (ALL, 'play.html', 'window.__SH=P', '01-01 전체화면·우편함을 틀에 부탁'),
+ (ALL, 'play.html', 'id="wide39"', '01-01 가로용 창 모양'),
+ (ALL, 'play.html', 'mnturn', '01-01 세로·가로 바꾸기 단추'),
  (ALL, 'index.html', '#vgeq .evi i.emo', '12-22 창고 빈칸 아이템 그림·등급표 위치'),
  (ALL, 'game.js', 'T(Math.round(c0),Math.round(c0)).h=2;', '12-22 고대 골렘전 가운데 3층 칸'),
  (ALL, 'game.js', 'T(7,7).h=2;/* 12-22 20:39', '12-22 이끼 낀 유적 가운데 3층 칸'),

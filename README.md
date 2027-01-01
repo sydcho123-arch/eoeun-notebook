@@ -2,6 +2,7 @@
 ## 반 필기장 앱 구조 (2026-12-09부터)
 
 - 회차·교재·필기장 자료는 각 반 앱의 **data.js** 파일에 있습니다 (`window.NB_DATA = {...};`).
+- **2027-01-01부터 앱 본체는 play.html**(아래의 index.html 은 모두 play.html 로 읽을 것). 새 index.html 은 가로 화면 틀이라 고치지 않습니다.
 - index.html에는 게임·화면 코드만 있고, `const DATA = window.NB_DATA ...` 한 줄로 data.js를 씁니다.
 - 자료를 고칠 때는 data.js만 받아서 고치고 data.js만 올립니다. index.html(4MB 넘음)은 건드리지 않습니다.
 - 아이폰 GitHub 사이트도 같은 구조: 저장소의 data.js만 바꾸면 됩니다 (`tools/sync.py ... <data.js> <저장소>`).

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+@@TITLE@@@@META@@
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#fbf7ee}html.g,html.g body{background:#10160e;touch-action:none}#st{position:fixed;left:0;top:0;transform-origin:0 0;overflow:hidden}#st iframe{border:0;width:100%;height:100%;display:block}#mb{position:fixed;left:0;bottom:0;width:300px;height:100px;opacity:0;pointer-events:none;z-index:-1}</style></head><body><div id="st"></div><script>
+/* 바깥 틀 (2027-01-01 선생님 「레벨 10~19도 가로로」). 앱 본체는 play.html — 고칠 것은 모두 play.html 에.
+   · 게임에 들어가면(play.html 이 알려 줌) 폰이 세로여도 화면을 옆으로 돌려 가로로 보여 주고 전체화면으로
+   · 필기장·문제 풀기로 돌아오면 세로로, 전체화면도 풂
+   · 게임 메뉴 「세로로 보기 / 가로로 보기」, 고른 것을 기억(appwide) */
+(function(){
+var W=window,D=document,st=D.getElementById('st'),fr=null,KEY='appwide',want='wide',arm=1,block=0,busy=0,G=0,mine=0;
+try{if(localStorage.getItem(KEY)==='tall')want='tall'}catch(e){}
+function on(){return !!(D.fullscreenElement||D.webkitFullscreenElement)}
+function can(){return D.fullscreenEnabled!==false&&!!(D.documentElement.requestFullscreen||D.documentElement.webkitRequestFullscreen)}
+function fit(){var w=innerWidth,h=innerHeight,r=G&&want==='wide'&&h>w&&w<620;st.style.width=(r?h:w)+'px';st.style.height=(r?w:h)+'px';st.style.transform=r?'translateX('+w+'px) rotate(90deg)':'none';r=r?1:0;if(W.__rot!==r){W.__rot=r;try{SH.cb.forEach(function(f){f(r)})}catch(e){}}}
+function lock(){try{var o=screen.orientation;if(G&&want==='wide'&&o&&o.lock){var p=o.lock('landscape');p&&p.catch&&p.catch(function(){})}}catch(e){}}
+function unlock(){try{screen.orientation.unlock()}catch(e){}}
+function go(u){if(on())return Promise.resolve();if(u)arm=1;var el=D.documentElement,f=el.requestFullscreen||el.webkitRequestFullscreen;if(!f)return Promise.reject(new Error('막힘'));busy=1;var p;try{p=f.call(el,{navigationUI:'hide'})}catch(e){busy=0;return Promise.reject(e)}return Promise.resolve(p).then(function(){busy=0;mine=1;lock();fit()},function(e){busy=0;block++;throw e})}
+function out(){unlock();if(!on())return Promise.resolve();try{return Promise.resolve((D.exitFullscreen||D.webkitExitFullscreen).call(D)).catch(function(){})}catch(e){return Promise.resolve()}}
+var SH=W.__SH={cb:[],can:can,on:on,wide:function(){return want==='wide'},rot:function(){return !!W.__rot},
+ game:function(g){G=g?1:0;D.documentElement.classList.toggle('g',!!G);fit();if(G){arm=1;SH.first()}else if(mine){mine=0;out()}},
+ go:go,exit:function(){arm=0;mine=0;return out()},
+ first:function(){if(!G||!arm||busy||on()||block>2||!can())return;try{var ua=navigator.userActivation;if(ua&&!ua.isActive)return}catch(e){}go().catch(function(){})},
+ turn:function(){want=want==='wide'?'tall':'wide';try{localStorage.setItem(KEY,want)}catch(e){}if(want==='tall')unlock();else if(on())lock();fit()},
+ open:function(u){var a=D.createElement('a');a.href=u;a.style.display='none';D.body.appendChild(a);a.click();setTimeout(function(){a.remove()},500)}};
+try{SH.sa=navigator.standalone===true||matchMedia('(display-mode: standalone)').matches}catch(e){}
+D.addEventListener('fullscreenchange',function(){if(!on())mine=0;fit();setTimeout(fit,250)});
+addEventListener('resize',function(){fit();setTimeout(fit,300)});
+fit();fr=D.createElement('iframe');fr.allow='fullscreen; autoplay; clipboard-write';fr.title=D.title;fr.src='play.html'+location.search+location.hash;st.appendChild(fr);fr.addEventListener('load',function(){try{if(fr.contentDocument.title)D.title=fr.contentDocument.title}catch(e){}try{fr.contentWindow.focus()}catch(e){}});
+addEventListener('hashchange',function(){try{fr.contentWindow.location.replace('play.html'+location.search+location.hash)}catch(e){}});
+})();
+</script></body></html>

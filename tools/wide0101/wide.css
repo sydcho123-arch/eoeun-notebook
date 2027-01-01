@@ -1,0 +1,29 @@
+
+/* 2027-01-01 선생님 「레벨 10~19도 가로로 … 똑같이」: 폰 가로 화면에서 창을 넓게·글씨를 크게. 세로 화면은 그대로 */
+@media (orientation:landscape) and (max-height:520px){
+html body #pwaTip{display:none!important}/* 아이폰 「홈 화면에 추가」 안내는 세로에서만 */
+/* 말풍선: 가운데로 */
+html body .vgsay{max-width:570px!important}html body .vgdlg{max-width:570px!important;padding:9px 16px 8px!important;line-height:1.5}
+/* 창: 작게 줄여 그리던 것(0.72배)을 크게 */
+html body .chpanel .chlb,html body .chlb{zoom:.9;max-height:calc(97vh / .9)!important;max-width:620px!important;padding:10px 16px 12px!important}
+html body .chpanel .chlh{position:sticky;top:-10px;z-index:4;background:var(--card);margin:-10px 0 4px;padding:8px 0 4px}
+html body .chpanel .chlb:has(.bplist){zoom:.84;max-height:calc(97vh / .84)!important;max-width:900px!important}html body .chpanel .chlb .bpok{position:sticky;bottom:-4px;z-index:3;padding:10px!important}html body .chpanel .chlb .bplist .bprow{padding-top:5px!important;padding-bottom:5px!important}
+html body .chpanel .chlb:has(.chslots){max-width:846px!important}html body .chpanel .chlb .chslots{grid-template-columns:repeat(6,minmax(0,1fr))!important}html body .chpanel .chlb .chslot{height:66px}html body .chpanel .chlb .chslot .chcnt{font-size:11px!important}
+html body .chpanel .chlb:has(.qlbody){max-width:846px!important}html body .chpanel .qlbody{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px;align-items:start}html body .chpanel .qlbody>:not(.qlr){grid-column:1/-1}html body .chpanel .chlb:has(.vglist>:nth-child(3)){max-width:846px!important}html body .chpanel .vglist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;align-items:stretch}html body .chpanel .vglist>*{margin:0!important}html body .chpanel .vglist>:not(.vgrow){grid-column:1/-1}
+/* 장비: 왼쪽 캐릭터와 능력치, 오른쪽 가방 */
+html body #vgeq{padding:4px!important}html body #vgeq .eqwin.ev2{zoom:1;width:100%!important;max-width:none!important;height:100%;max-height:100%!important;display:grid;grid-template-columns:minmax(0,45%) minmax(0,1fr);grid-template-rows:auto auto minmax(0,1fr) auto;column-gap:14px;row-gap:5px;padding:6px 12px 8px;overflow:hidden}
+html body #vgeq .ev2>.evh{grid-column:1/-1;grid-row:1}html body #vgeq .ev2>.evc{grid-column:1;grid-row:2/4;min-height:0;align-items:center}html body #vgeq .ev2>.evst{grid-column:1;grid-row:4}html body #vgeq .ev2>.evrt{grid-column:2;grid-row:2}html body #vgeq .ev2>.evg{grid-column:2;grid-row:3;overflow-y:auto;align-content:start;touch-action:pan-y;padding-top:6px}html body #vgeq .ev2>.evbar{grid-column:2;grid-row:4;min-height:50px}
+html body #vgeq .evfig{height:100%;min-height:150px}html body #vgeq .evc .evs{width:45px!important;height:45px!important}html body #vgeq .evcol{gap:5px!important}html body #vgeq .ev2>.evst{align-self:end}
+/* 두 사람일 때(나·단비 아빠) 사람 고르는 단추는 제목 줄 오른쪽으로 */
+html body #vgeq .ev2>.evt{grid-column:2;grid-row:1;margin:0 52px 0 0!important;z-index:2;align-self:center}html body #vgsk .skwin>.evt{grid-column:1/-1;grid-row:1;justify-self:end;width:300px;margin:0 50px 0 0!important;z-index:2;align-self:center}html body .chpanel .chlb:has(.bplist)>.evt{position:relative;z-index:5;width:46%;margin:-41px 50px 7px auto!important}
+/* 스킬 트리: 왼쪽 나무, 오른쪽 설명 */
+html body #vgsk{overflow:hidden}html body #vgsk .skwin{zoom:1;max-width:none;height:100vh;box-sizing:border-box;padding:6px 12px 6px;display:grid;grid-template-columns:minmax(0,1fr) 300px;grid-template-rows:auto auto minmax(0,1fr);column-gap:12px}
+html body #vgsk .sktop{grid-column:1/-1;grid-row:1;font-size:19px}html body #vgsk .tcls{grid-column:1;grid-row:2;align-self:center;margin:4px 0!important}html body #vgsk .skinfo{grid-column:1/-1;grid-row:2;justify-self:end;margin:4px 0;flex-wrap:nowrap;white-space:nowrap}
+html body #vgsk .tscroll{grid-column:1;grid-row:3;overflow-y:auto;touch-action:pan-y;min-height:0}html body #vgsk .ttree{zoom:.76;max-width:600px}html body #vgsk .ttree .tn b{font-size:14.5px}
+html body #vgsk .skfoot{grid-column:2;grid-row:3;margin:0;overflow-y:auto;min-height:0;touch-action:pan-y}
+html body #vgsk .skdet{left:auto;right:10px;top:86px;bottom:8px;transform:none;width:302px;box-sizing:border-box;overflow-y:auto;box-shadow:0 4px 0 #4a3418,0 6px 18px #000a}
+/* 캐릭터 메뉴: 왼쪽 상태, 오른쪽 단추 */
+html body .vgscr .vgmenu:not([hidden]){display:grid!important;grid-template-columns:262px minmax(0,1fr);column-gap:10px;width:min(690px,calc(100vw - 20px))!important;max-width:none!important;align-items:start}html body .vgscr .vgmenu .mngrid{grid-template-columns:repeat(4,minmax(0,1fr))!important;margin-top:0!important}html body .vgscr .vgmenu .mngrid>button{min-height:62px}html body .vgscr .vgmenu>:not(.mnst):not(.mngrid){grid-column:1/-1}
+/* 설명서 */
+html body .mnbook .mnw{width:min(740px,96vw)!important;max-width:none!important;height:96vh;max-height:96vh!important}html body .mnbook .mnhd{padding-top:5px!important;padding-bottom:5px!important}html body .mnbook .mnft{padding-top:5px!important;padding-bottom:5px!important}html body .mnbook .mnchd{display:grid;grid-template-columns:290px minmax(0,1fr);column-gap:16px;align-items:start}html body .mnbook .mnchd>.mna{grid-column:1;grid-row:1/12}html body .mnbook .mnchd>:not(.mna){grid-column:2}
+}
