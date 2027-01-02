@@ -7,10 +7,11 @@
 #   고2A(h2a)는 play.html 하나에 게임이 다 들어 있다.
 #   판 번호와 바뀐 내용은 이 저장소의 「판기록.md」. 올린 대화가 KEEP 과 판기록에 직접 적는다(선생님이 옮기지 않으시게, 2027-01-02)
 # 새로 고친 것이 있으면 KEEP에 한 줄을 더한다. 일부러 없앤 것이면 그 줄을 지우고 문서에 적는다.
-import sys, os
+import sys, os, re, hashlib
 STU = ['e5a', 'e5b', 'e6a', 'e6b', 'm1a', 'm1b', 'm1c']
 ALL = ['h2a'] + STU
 KEEP = [  # (반 목록, 파일, 있어야 하는 글자, 설명)
+ (ALL, 'game.js', '/* 2027-01-02 14:48 선생님: 스킬을 올릴 때도 행동력 1 */', '01-02 스킬 올릴 때도 행동력 1'),
  (STU, 'sets.js', 'NS0101', '2027-01-01 서술형 채점: 이름·명사+\'s 줄임말 정답, 줄여 쓰세요는 줄인 답만'),
  (ALL, 'game.js', 'function sgScene(', '12-31 21:03 첫돌 잔치 밤의 노래(맥주집 악단)'),
  (ALL, 'game.js', 'function sgHat(', '12-31 모자 쓴 아저씨를 마을 식당과 같은 모습으로'),
@@ -119,6 +120,12 @@ def main():
         if c not in who: continue
         for p in os.listdir(d):
             if p.endswith(('.js', '.html')) and k in open(os.path.join(d, p), encoding='utf-8', errors='ignore').read(): print(f'  ✗ 금지 {p}: {k} {why}'); bad += 1
+    # 01-02: play.html 의 game.js?v= 는 game.js sha256 앞 10자리와 같아야 함(다르면 학생 기기가 옛 game.js 를 계속 씀)
+    gp, pp = os.path.join(d, 'game.js'), os.path.join(d, 'play.html')
+    if c != 'h2a' and os.path.exists(gp) and os.path.exists(pp):
+        h = hashlib.sha256(open(gp, 'rb').read()).hexdigest()[:10]; v = re.findall(r'game\.js\?v=(\w+)', open(pp, encoding='utf-8').read())
+        if v and all(x == h for x in v): print('  있음   play.html: game.js?v= 짝')
+        else: print(f'  ✗ 짝 안 맞음 play.html 의 game.js?v={v} ≠ {h}'); bad += 1
     if len(T) == 0: print('올릴 폴더에 볼 파일이 없음'); sys.exit(2)
     print(f'{c}: ' + ('올리기 금지 — 최신판을 다시 받아 그 위에 고칠 것' if bad else '통과') + (f' (안 본 것 {skip}개)' if skip else ''))
     sys.exit(1 if bad else 0)
