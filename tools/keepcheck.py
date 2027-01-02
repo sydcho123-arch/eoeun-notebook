@@ -11,6 +11,8 @@ import sys, os, re, hashlib
 STU = ['e5a', 'e5b', 'e6a', 'e6b', 'm1a', 'm1b', 'm1c']
 ALL = ['h2a'] + STU
 KEEP = [  # (반 목록, 파일, 있어야 하는 글자, 설명)
+ (ALL, 'game.js', 'function keepIn(){', '01-02 긴 안내 글이 화면 밖으로 잘리지 않게'),
+ (ALL, 'play.html', 'var on=0,off=0,oc=0;', '01-02 느린 기기에서 전체화면이 풀렸다 켜지지 않게'),
  (ALL, 'game.js', '/* 2027-01-02 14:48 선생님: 스킬을 올릴 때도 행동력 1 */', '01-02 스킬 올릴 때도 행동력 1'),
  (STU, 'sets.js', 'NS0101', '2027-01-01 서술형 채점: 이름·명사+\'s 줄임말 정답, 줄여 쓰세요는 줄인 답만'),
  (ALL, 'game.js', 'function sgScene(', '12-31 21:03 첫돌 잔치 밤의 노래(맥주집 악단)'),
